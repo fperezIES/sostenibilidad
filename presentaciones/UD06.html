@@ -1,0 +1,1320 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UD6 · El plan de sostenibilidad</title>
+<link rel="icon" type="image/png" href="../img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="../reveal/dist/reveal.css">
+<link rel="stylesheet" href="../reveal/dist/theme/white.css" id="theme">
+<style>
+/* Colores del sitio (Material: light green / green) y de los ODS para cada sección */
+:root {
+  --g900: #1b5e20;
+  --g800: #2e7d32;
+  --g500: #4caf50;
+  --lg500: #8bc34a;
+  --lg100: #dcedc8;
+  --lg50: #f1f8e9;
+  --ink: #263238;
+  --muted: #607d8b;
+  --acc: var(--g800);
+  --r-background-color: #ffffff;
+  --r-main-font: Roboto, Helvetica, Arial, sans-serif;
+  --r-heading-font: Roboto, Helvetica, Arial, sans-serif;
+  --r-main-color: var(--ink);
+  --r-heading-color: var(--ink);
+  --r-link-color: var(--g800);
+  --r-link-color-hover: var(--g500);
+  --r-heading-text-transform: none;
+  --r-heading-font-weight: 700;
+  --r-main-font-size: 30px;
+}
+body { background: #ffffff; }
+.sec-ini { --acc: #2e7d32; }
+.sec-pla { --acc: #A21942; }   /* ODS 8 */
+.sec-dia { --acc: #3F7E44; }   /* ODS 13 */
+.sec-gru { --acc: #19486A; }   /* ODS 17 */
+.sec-mat { --acc: #BF8B2E; }   /* ODS 12 */
+.sec-obj { --acc: #DD1367; }   /* ODS 10 */
+.sec-ind { --acc: #FD6925; }   /* ODS 9 */
+.sec-seg { --acc: #00689D; }   /* ODS 16 */
+.sec-fin { --acc: #2e7d32; }
+/* Fichas de campos (objetivo, indicador) */
+.ficha { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.ficha div { background: var(--lg50); border-radius: 10px; padding: 10px 14px; border-left: 5px solid var(--acc); }
+.ficha b { display: block; font-size: 15px; text-transform: uppercase; letter-spacing: .05em; color: var(--acc); }
+.ficha span { font-size: 20px; }
+/* Matriz RACI */
+.raci { display: grid; grid-template-columns: 1.8fr repeat(5, 1fr); gap: 6px; text-align: center; }
+.raci div { background: var(--lg50); border-radius: 8px; padding: 8px 6px; font-size: 19px; }
+.raci .h { background: none; font-weight: 700; font-size: 16px; color: var(--acc); }
+.raci .t { text-align: left; font-weight: 500; }
+.raci .R, .raci .A { background: var(--acc); color: #fff; font-weight: 900; }
+
+.reveal .slides { text-align: left; }
+.reveal .controls { color: var(--g800); }
+.reveal .progress { color: var(--lg500); height: 6px; }
+.reveal .slide-number { background: transparent; color: var(--muted); font: 500 16px Roboto, sans-serif; right: 120px; bottom: 14px; }
+
+/* Cada diapositiva tiene un marco de 1280×720 */
+.frame { height: 720px; box-sizing: border-box; padding: 34px 56px 52px; display: flex; flex-direction: column; position: relative; }
+.frame > .body { flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0; }
+.kicker { font: 700 17px Roboto, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--acc); margin-bottom: 6px; }
+.reveal h2 { font-size: 46px; margin: 0 0 18px; padding-left: 18px; border-left: 10px solid var(--acc); line-height: 1.15; }
+.reveal h3 { font-size: 26px; margin: 0 0 8px; line-height: 1.2; }
+.reveal p, .reveal li { font-size: 24px; line-height: 1.4; }
+.reveal ul { display: block; margin: 0 0 0 1em; }
+.reveal li + li { margin-top: 6px; }
+.reveal strong { color: var(--acc); }
+.lead { font-size: 28px !important; color: var(--ink); margin: 0 0 18px; }
+.fuente { position: absolute; left: 56px; right: 56px; bottom: 14px; margin: 0; font-size: 15px !important; color: var(--muted); line-height: 1.3 !important; }
+.fuente a { color: var(--muted) !important; text-decoration: underline; }
+
+/* Rejillas y tarjetas */
+.grid { display: grid; gap: 22px; }
+.g2 { grid-template-columns: repeat(2, 1fr); }
+.g3 { grid-template-columns: repeat(3, 1fr); }
+.g4 { grid-template-columns: repeat(4, 1fr); }
+.g5 { grid-template-columns: repeat(5, 1fr); }
+.split { display: grid; grid-template-columns: 1.05fr .95fr; gap: 34px; align-items: center; }
+.split.wide-img { grid-template-columns: .9fr 1.1fr; }
+.card { background: #fff; border-radius: 16px; padding: 18px 20px; box-shadow: 0 6px 20px rgba(27, 94, 32, .13); border-top: 6px solid var(--acc); }
+.card p, .card li { font-size: 20px; margin: 0; }
+.card h3 { display: flex; align-items: center; gap: 10px; font-size: 23px; }
+.card.soft { background: var(--lg50); box-shadow: none; }
+.card .ic { width: 30px; height: 30px; fill: var(--acc); flex: none; }
+
+/* Iconos */
+.ic { width: 1em; height: 1em; fill: currentColor; vertical-align: -0.12em; }
+.badge { width: 72px; height: 72px; border-radius: 50%; background: var(--acc); display: grid; place-items: center; box-shadow: 0 4px 12px rgba(0,0,0,.15); border: 3px solid #fff; flex: none; }
+.badge .ic { width: 40px; height: 40px; fill: #fff; }
+.badge.sm { width: 54px; height: 54px; }
+.badge.sm .ic { width: 30px; height: 30px; }
+
+/* Datos destacados */
+.stat { text-align: center; }
+.stat .num { font-size: 76px; font-weight: 900; color: var(--acc); line-height: 1; letter-spacing: -1px; }
+.stat .num small { font-size: 40px; font-weight: 700; }
+.stat .lbl { font-size: 21px; margin-top: 8px; color: var(--ink); line-height: 1.3; }
+
+/* Imágenes */
+.im { display: block; margin: 0 auto; max-width: 100%; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,.14); object-fit: contain; }
+.cap { font-size: 17px !important; color: var(--muted); text-align: center; margin: 10px 0 0; }
+
+/* Chips */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0; }
+.chip { background: var(--lg50); border: 2px solid var(--acc); color: var(--ink); border-radius: 999px; padding: 6px 16px; font-size: 20px; font-weight: 500; }
+
+/* Portadas de sección */
+.cover { justify-content: center; color: #fff; padding: 56px 80px; }
+.cover .num { font-size: 120px; font-weight: 900; line-height: 1; opacity: .35; }
+.cover h1 { color: #fff; font-size: 70px; margin: 0 0 18px; line-height: 1.08; text-align: left; }
+.cover p { color: #fff; font-size: 28px; max-width: 900px; margin: 0; opacity: .95; }
+.cover .icons { display: flex; gap: 22px; margin-top: 38px; }
+.cover .icons .badge { background: rgba(255,255,255,.18); border: 2px solid rgba(255,255,255,.6); box-shadow: none; }
+.cover .icons span { display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 19px; font-weight: 500; width: 150px; text-align: center; }
+
+/* Pasos (flujo) */
+.steps { display: flex; align-items: stretch; gap: 0; }
+.steps .card { flex: 1; }
+.steps .arrow { display: grid; place-items: center; width: 48px; flex: none; }
+.steps .arrow .ic { width: 40px; height: 40px; fill: var(--acc); }
+
+/* Barras */
+.bars { display: flex; flex-direction: column; gap: 20px; }
+.bar-row { display: grid; grid-template-columns: 130px 1fr; align-items: center; gap: 16px; font-size: 22px; }
+.bar { height: 58px; border-radius: 10px; background: var(--acc); color: #fff; display: flex; align-items: center; padding: 0 18px; font-weight: 700; font-size: 24px; box-sizing: border-box; white-space: nowrap; }
+.bar.proj { background: repeating-linear-gradient(135deg, var(--acc) 0 14px, color-mix(in srgb, var(--acc) 75%, #fff) 14px 28px); }
+
+/* Anillo de porcentaje */
+.ring { width: 190px; height: 190px; border-radius: 50%; margin: 0 auto; display: grid; place-items: center;
+  background: conic-gradient(var(--acc) calc(var(--p) * 1%), #e0e0e0 0); }
+.ring span { width: 140px; height: 140px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 40px; font-weight: 900; color: var(--acc); }
+
+/* Medidas: qué hacer + indicadores */
+.measure { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.measure .todo { display: flex; flex-direction: column; gap: 14px; }
+.measure .todo .card { display: flex; gap: 14px; align-items: flex-start; border-top: 0; border-left: 6px solid var(--acc); }
+.measure .todo .card .badge { margin-top: 2px; }
+.ind h3 { font-size: 22px; margin: 0 0 6px; color: var(--acc); }
+.ind ul { margin: 0 0 14px 1em; }
+.ind li { font-size: 20px; }
+.tag { display: table; font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 3px 10px; border-radius: 6px; background: var(--acc); color: #fff; margin-bottom: 6px; }
+.tag.alt { background: #fff; color: var(--acc); border: 2px solid var(--acc); }
+
+/* Pregunta para la clase */
+.ask { background: var(--lg50); border-radius: 20px; padding: 30px 36px; border-left: 12px solid var(--acc); }
+.ask p { font-size: 30px; margin: 0; }
+
+/* Pie con la sección actual */
+#pie { position: fixed; left: 22px; bottom: 12px; z-index: 30; font: 500 15px Roboto, sans-serif; color: var(--muted); display: flex; align-items: center; gap: 8px; pointer-events: none; transition: opacity .3s; }
+#pie i { width: 12px; height: 12px; border-radius: 3px; background: var(--g800); display: inline-block; }
+.is-cover #pie { opacity: 0; }
+#ayuda { position: fixed; right: 190px; bottom: 12px; z-index: 30; font: 400 14px Roboto, sans-serif; color: var(--muted); pointer-events: none; }
+#ayuda kbd { border: 1px solid #b0bec5; border-radius: 4px; padding: 0 5px; font-family: inherit; background: #fff; }
+.is-cover #ayuda kbd { background: transparent; }
+.is-cover #ayuda, .is-cover .slide-number { color: rgba(255,255,255,.85) !important; }
+.reveal.overview .frame { background: #fff; }
+.reveal.overview .cover { background: var(--acc); }
+
+/* Cuadrados con el número y el color oficial de cada ODS */
+.ods { display: inline-grid; place-items: center; min-width: 48px; height: 48px; padding: 0 8px; box-sizing: border-box; border-radius: 6px; color: #fff; font-weight: 900; font-size: 22px; flex: none; }
+.ods.mini { min-width: 30px; height: 30px; font-size: 16px; padding: 0 5px; border-radius: 4px; margin-right: 4px; vertical-align: middle; }
+.o1 { background: #E5243B; } .o2 { background: #DDA63A; } .o3 { background: #4C9F38; } .o4 { background: #C5192D; }
+.o5 { background: #FF3A21; } .o6 { background: #26BDE2; } .o7 { background: #FCC30B; } .o8 { background: #A21942; }
+.o9 { background: #FD6925; } .o10 { background: #DD1367; } .o11 { background: #FD9D24; } .o12 { background: #BF8B2E; }
+.o13 { background: #3F7E44; } .o14 { background: #0A97D9; } .o15 { background: #56C02B; } .o16 { background: #00689D; }
+.o17 { background: #19486A; }
+
+/* Fichas de ODS: icono oficial + dato + acción */
+.odsgrid { gap: 16px; }
+.odsc { display: flex; gap: 14px; align-items: flex-start; border-top: 0; padding: 14px 16px; }
+.odsc img { width: 84px; height: 84px; border-radius: 6px; flex: none; margin: 0; }
+.odsc h3 { font-size: 21px; margin-bottom: 4px; }
+.odsc p { font-size: 17px; }
+.odsc .dato { font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+.g2.odsgrid .odsc img { width: 110px; height: 110px; }
+.g2.odsgrid .odsc p { font-size: 20px; }
+.g2.odsgrid .odsc h3 { font-size: 24px; }
+
+/* Tablas de tres columnas (riesgos y oportunidades, sinergias y conflictos) */
+.ro { display: grid; grid-template-columns: 130px 1fr 1fr; gap: 10px 22px; align-items: center; }
+.ro2 { grid-template-columns: 230px 1fr 1fr; }
+.ro p { font-size: 20px; margin: 0; padding: 10px 14px; background: var(--lg50); border-radius: 10px; height: 100%; box-sizing: border-box; display: flex; align-items: center; flex-wrap: wrap; gap: 4px; }
+.ro-h { font-weight: 700; font-size: 20px; color: var(--acc); display: flex; align-items: center; gap: 8px; }
+.ro-h .ic { fill: currentColor; }
+
+/* Resumen */
+.sum { display: flex; gap: 16px; align-items: center; border-top: 0; border-left: 8px solid var(--acc); padding: 14px 20px; }
+.sum p { font-size: 23px; }
+
+.is-portada #pie { opacity: 0; }
+/* Listas de casos más compactas */
+.compact { gap: 10px !important; }
+.compact .card { padding: 8px 16px; }
+.compact .badge.sm { width: 44px; height: 44px; }
+.compact .badge.sm .ic { width: 24px; height: 24px; }
+.reveal code { font-size: .9em; background: #eceff1; padding: 1px 6px; border-radius: 4px; }
+</style>
+</head>
+
+<body>
+<!-- ICONOS: generados con img/src/gen_iconos.py (Material Design Icons, licencia Apache 2.0) -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="i-account-group" viewBox="0 0 24 24"><path d="M12 5.5A3.5 3.5 0 0 1 15.5 9a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8.5 9 3.5 3.5 0 0 1 12 5.5M5 8c.56 0 1.08.15 1.53.42-.15 1.43.27 2.85 1.13 3.96C7.16 13.34 6.16 14 5 14a3 3 0 0 1-3-3 3 3 0 0 1 3-3m14 0a3 3 0 0 1 3 3 3 3 0 0 1-3 3c-1.16 0-2.16-.66-2.66-1.62a5.54 5.54 0 0 0 1.13-3.96c.45-.27.97-.42 1.53-.42M5.5 18.25c0-2.07 2.91-3.75 6.5-3.75s6.5 1.68 6.5 3.75V20h-13zM0 20v-1.5c0-1.39 1.89-2.56 4.45-2.9-.59.68-.95 1.62-.95 2.65V20zm24 0h-3.5v-1.75c0-1.03-.36-1.97-.95-2.65 2.56.34 4.45 1.51 4.45 2.9z"/></symbol>
+<symbol id="i-account-hard-hat" viewBox="0 0 24 24"><path d="M12 15c-4.42 0-8 1.79-8 4v2h16v-2c0-2.21-3.58-4-8-4M8 9a4 4 0 0 0 4 4 4 4 0 0 0 4-4m-4.5-7c-.3 0-.5.21-.5.5v3h-1V3s-2.25.86-2.25 3.75c0 0-.75.14-.75 1.25h10c-.05-1.11-.75-1.25-.75-1.25C16.25 3.86 14 3 14 3v2.5h-1v-3c0-.29-.19-.5-.5-.5z"/></symbol>
+<symbol id="i-account-heart" viewBox="0 0 24 24"><path d="M15 14c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4m0-2a4 4 0 0 0 4-4 4 4 0 0 0-4-4 4 4 0 0 0-4 4 4 4 0 0 0 4 4M5 15l-.6-.5C2.4 12.6 1 11.4 1 9.9c0-1.2 1-2.2 2.2-2.2.7 0 1.4.3 1.8.8.4-.5 1.1-.8 1.8-.8C8 7.7 9 8.6 9 9.9c0 1.5-1.4 2.7-3.4 4.6z"/></symbol>
+<symbol id="i-account-tie" viewBox="0 0 24 24"><path d="M12 3c2.21 0 4 1.79 4 4s-1.79 4-4 4-4-1.79-4-4 1.79-4 4-4m4 10.54c0 1.06-.28 3.53-2.19 6.29L13 15l.94-1.88c-.62-.07-1.27-.12-1.94-.12s-1.32.05-1.94.12L11 15l-.81 4.83C8.28 17.07 8 14.6 8 13.54c-2.39.7-4 1.96-4 3.46v4h16v-4c0-1.5-1.6-2.76-4-3.46"/></symbol>
+<symbol id="i-arrow-collapse-all" viewBox="0 0 24 24"><path d="m19.5 3.09 1.41 1.41-4.5 4.5H20v2h-7V4h2v3.59zm1.41 16.41-1.41 1.41-4.5-4.5V20h-2v-7h7v2h-3.59zM4.5 3.09 9 7.59V4h2v7H4V9h3.59l-4.5-4.5zM3.09 19.5l4.5-4.5H4v-2h7v7H9v-3.59l-4.5 4.5z"/></symbol>
+<symbol id="i-arrow-expand-all" viewBox="0 0 24 24"><path d="m9.5 13.09 1.41 1.41-4.5 4.5H10v2H3v-7h2v3.59zm1.41-3.59L9.5 10.91 5 6.41V10H3V3h7v2H6.41zm3.59 3.59 4.5 4.5V14h2v7h-7v-2h3.59l-4.5-4.5zM13.09 9.5l4.5-4.5H14V3h7v7h-2V6.41l-4.5 4.5z"/></symbol>
+<symbol id="i-arrow-right-bold" viewBox="0 0 24 24"><path d="M4 15V9h8V4.16L19.84 12 12 19.84V15z"/></symbol>
+<symbol id="i-autorenew" viewBox="0 0 24 24"><path d="M12 6v3l4-4-4-4v3a8 8 0 0 0-8 8c0 1.57.46 3.03 1.24 4.26L6.7 14.8A5.9 5.9 0 0 1 6 12a6 6 0 0 1 6-6m6.76 1.74L17.3 9.2c.44.84.7 1.8.7 2.8a6 6 0 0 1-6 6v-3l-4 4 4 4v-3a8 8 0 0 0 8-8c0-1.57-.46-3.03-1.24-4.26"/></symbol>
+<symbol id="i-bank" viewBox="0 0 24 24"><path d="M11.5 1 2 6v2h19V6m-5 4v7h3v-7M2 22h19v-3H2m8-9v7h3v-7m-9 0v7h3v-7z"/></symbol>
+<symbol id="i-book-open-variant" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></symbol>
+<symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M10 2h4a2 2 0 0 1 2 2v2h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8c0-1.11.89-2 2-2h4V4c0-1.11.89-2 2-2m4 4V4h-4v2z"/></symbol>
+<symbol id="i-bullhorn" viewBox="0 0 24 24"><path d="M12 8H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h1v4a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-4h3l5 4V4zm9.5 4c0 1.71-.96 3.26-2.5 4V8c1.53.75 2.5 2.3 2.5 4"/></symbol>
+<symbol id="i-card-account-details" viewBox="0 0 24 24"><path d="M2 3h20c1.05 0 2 .95 2 2v14c0 1.05-.95 2-2 2H2c-1.05 0-2-.95-2-2V5c0-1.05.95-2 2-2m12 3v1h8V6zm0 2v1h8V8zm0 2v1h7v-1zm-6 3.91C6 13.91 2 15 2 17v1h12v-1c0-2-4-3.09-6-3.09M8 6a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3"/></symbol>
+<symbol id="i-card-text" viewBox="0 0 24 24"><path d="M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2M5 13v2h11v-2zm0-4v2h14V9z"/></symbol>
+<symbol id="i-cash-multiple" viewBox="0 0 24 24"><path d="M5 6h18v12H5zm9 3a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3M9 8a2 2 0 0 1-2 2v4a2 2 0 0 1 2 2h10a2 2 0 0 1 2-2v-4a2 2 0 0 1-2-2zm-8 2h2v10h16v2H1z"/></symbol>
+<symbol id="i-cellphone" viewBox="0 0 24 24"><path d="M17 19H7V5h10m0-4H7c-1.11 0-2 .89-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2"/></symbol>
+<symbol id="i-certificate" viewBox="0 0 24 24"><path d="M4 3c-1.11 0-2 .89-2 2v10a2 2 0 0 0 2 2h8v5l3-3 3 3v-5h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H4m8 2 3 2 3-2v3.5l3 1.5-3 1.5V15l-3-2-3 2v-3.5L9 10l3-1.5zM4 5h5v2H4zm0 4h3v2H4zm0 4h5v2H4z"/></symbol>
+<symbol id="i-chart-box" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2M9 17H7v-7h2zm4 0h-2V7h2zm4 0h-2v-4h2z"/></symbol>
+<symbol id="i-chart-line" viewBox="0 0 24 24"><path d="m16 11.78 4.24-7.33 1.73 1-5.23 9.05-6.51-3.75L5.46 19H22v2H2V3h2v14.54L9.5 8z"/></symbol>
+<symbol id="i-chart-scatter-plot" viewBox="0 0 24 24"><path d="M2 2h2v18h18v2H2zm7 8a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3m4-8a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3m5 10a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3"/></symbol>
+<symbol id="i-check-circle" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></symbol>
+<symbol id="i-city" viewBox="0 0 24 24"><path d="M19 15h-2v-2h2m0 6h-2v-2h2M13 7h-2V5h2m0 6h-2V9h2m0 6h-2v-2h2m0 6h-2v-2h2m-6-6H5V9h2m0 6H5v-2h2m0 6H5v-2h2m8-6V5l-3-3-3 3v2H3v14h18V11z"/></symbol>
+<symbol id="i-clipboard-search" viewBox="0 0 24 24"><path d="M11.9 10.9a6.505 6.505 0 0 1 9.1-.08V5a2 2 0 0 0-2-2h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14a2 2 0 0 0 2 2h8.06c-.41-.26-.8-.55-1.16-.9a6.525 6.525 0 0 1 0-9.2M12 3c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1m8.31 14.9c.44-.69.69-1.52.69-2.4 0-2.5-2-4.5-4.5-4.5S12 13 12 15.5s2 4.5 4.5 4.5c.87 0 1.69-.25 2.38-.68L22 22.39 23.39 21zm-3.81.1a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5"/></symbol>
+<symbol id="i-close-circle" viewBox="0 0 24 24"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></symbol>
+<symbol id="i-compass" viewBox="0 0 24 24"><path d="M14.19 14.19 6 18l3.81-8.19L18 6m-6-4A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 8.9a1.1 1.1 0 0 0-1.1 1.1 1.1 1.1 0 0 0 1.1 1.1 1.1 1.1 0 0 0 1.1-1.1 1.1 1.1 0 0 0-1.1-1.1"/></symbol>
+<symbol id="i-content-cut" viewBox="0 0 24 24"><path d="m19 3-6 6 2 2 7-7V3m-10 9.5a.5.5 0 0 1-.5-.5.5.5 0 0 1 .5-.5.5.5 0 0 1 .5.5.5.5 0 0 1-.5.5M6 20a2 2 0 0 1-2-2 2 2 0 0 1 2-2 2 2 0 0 1 2 2 2 2 0 0 1-2 2M6 8a2 2 0 0 1-2-2 2 2 0 0 1 2-2 2 2 0 0 1 2 2 2 2 0 0 1-2 2m3.64-.36c.23-.5.36-1.05.36-1.64a4 4 0 0 0-4-4 4 4 0 0 0-4 4 4 4 0 0 0 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1z"/></symbol>
+<symbol id="i-domain" viewBox="0 0 24 24"><path d="M18 15h-2v2h2m0-6h-2v2h2m2 6h-8v-2h2v-2h-2v-2h2v-2h-2V9h8M10 7H8V5h2m0 6H8V9h2m0 6H8v-2h2m0 6H8v-2h2M6 7H4V5h2m0 6H4V9h2m0 6H4v-2h2m0 6H4v-2h2m6-10V3H2v18h20V7z"/></symbol>
+<symbol id="i-earth" viewBox="0 0 24 24"><path d="M17.9 17.39c-.26-.8-1.01-1.39-1.9-1.39h-1v-3a1 1 0 0 0-1-1H8v-2h2a1 1 0 0 0 1-1V7h2a2 2 0 0 0 2-2v-.41a7.984 7.984 0 0 1 2.9 12.8M11 19.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.22.21-1.79L9 15v1a2 2 0 0 0 2 2m1-16A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></symbol>
+<symbol id="i-file-document" viewBox="0 0 24 24"><path d="M13 9h5.5L13 3.5zM6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4c0-1.11.89-2 2-2m9 16v-2H6v2zm3-4v-2H6v2z"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M14.4 6 14 4H5v17h2v-7h5.6l.4 2h7V6z"/></symbol>
+<symbol id="i-format-list-bulleted" viewBox="0 0 24 24"><path d="M7 5h14v2H7zm0 8v-2h14v2zM4 4.5A1.5 1.5 0 0 1 5.5 6 1.5 1.5 0 0 1 4 7.5 1.5 1.5 0 0 1 2.5 6 1.5 1.5 0 0 1 4 4.5m0 6A1.5 1.5 0 0 1 5.5 12 1.5 1.5 0 0 1 4 13.5 1.5 1.5 0 0 1 2.5 12 1.5 1.5 0 0 1 4 10.5M7 19v-2h14v2zm-3-2.5A1.5 1.5 0 0 1 5.5 18 1.5 1.5 0 0 1 4 19.5 1.5 1.5 0 0 1 2.5 18 1.5 1.5 0 0 1 4 16.5"/></symbol>
+<symbol id="i-format-list-checks" viewBox="0 0 24 24"><path d="M3 5h6v6H3zm2 2v2h2V7zm6 0h10v2H11zm0 8h10v2H11zm-6 5-3.5-3.5 1.41-1.41L5 17.17l4.59-4.58L11 14z"/></symbol>
+<symbol id="i-gauge" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 2a8 8 0 0 1 8 8c0 2.4-1 4.5-2.7 6-1.4-1.3-3.3-2-5.3-2s-3.8.7-5.3 2C5 16.5 4 14.4 4 12a8 8 0 0 1 8-8m2 1.89c-.38.01-.74.26-.9.65l-1.29 3.23-.1.23c-.71.13-1.3.6-1.57 1.26-.41 1.03.09 2.19 1.12 2.6s2.19-.09 2.6-1.12c.26-.66.14-1.42-.29-1.98l.1-.26 1.29-3.21.01-.03c.2-.51-.05-1.09-.56-1.3-.13-.05-.26-.07-.41-.07M10 6a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1M7 9a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m10 0a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></symbol>
+<symbol id="i-gavel" viewBox="0 0 24 24"><path d="m2.3 20.28 9.6-9.6-1.4-1.42-.72.71a.996.996 0 0 1-1.41 0l-.71-.71a.996.996 0 0 1 0-1.41l5.66-5.66a.996.996 0 0 1 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.69 1.42 1.43a.996.996 0 0 1 1.41 0c.39.39.39 1.03 0 1.42l1.41 1.41.71-.71c.39-.39 1.03-.39 1.42 0l.7.71c.39.39.39 1.03 0 1.42l-5.65 5.65c-.39.39-1.03.39-1.42 0l-.7-.7a.99.99 0 0 1 0-1.42l.7-.71-1.41-1.41-9.61 9.61a.996.996 0 0 1-1.41 0c-.39-.39-.39-1.03 0-1.42M20 19a2 2 0 0 1 2 2v1H12v-1a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="i-hand-heart" viewBox="0 0 24 24"><path d="M20 17q.86 0 1.45.6t.58 1.4L14 22l-7-2v-9h1.95l7.27 2.69q.78.31.78 1.12 0 .47-.34.82t-.86.37H13l-1.75-.67-.33.94L13 17zM16 3.23Q17.06 2 18.7 2q1.36 0 2.3 1t1 2.3q0 1.03-1 2.46t-1.97 2.39T16 13q-2.08-1.89-3.06-2.85t-1.97-2.39T10 5.3q0-1.36.97-2.3t2.34-1q1.6 0 2.69 1.23M.984 11H5v11H.984z"/></symbol>
+<symbol id="i-handshake" viewBox="0 0 24 24"><path d="M11 6h3l3.29-3.3a1 1 0 0 1 1.42 0l2.58 2.59a1 1 0 0 1 0 1.41L19 9h-8v2a1 1 0 0 1-1 1 1 1 0 0 1-1-1V8a2 2 0 0 1 2-2m-6 5v4l-2.29 2.29a1 1 0 0 0 0 1.41l2.58 2.59a1 1 0 0 0 1.42 0L11 17h4a1 1 0 0 0 1-1v-1h1a1 1 0 0 0 1-1v-1h1a1 1 0 0 0 1-1v-1h-7v1a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9Z"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="m12 21.35-1.45-1.32C5.4 15.36 2 12.27 2 8.5 2 5.41 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.08C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.41 22 8.5c0 3.77-3.4 6.86-8.55 11.53z"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><path d="M10 19h3v3h-3zm2-17c5.35.22 7.68 5.62 4.5 9.67-.83 1-2.17 1.66-2.83 2.5C13 15 13 16 13 17h-3c0-1.67 0-3.08.67-4.08.66-1 2-1.59 2.83-2.25C15.92 8.43 15.32 5.26 12 5a3 3 0 0 0-3 3H6a6 6 0 0 1 6-6"/></symbol>
+<symbol id="i-lightning-bolt" viewBox="0 0 24 24"><path d="M11 15H6l7-14v8h5l-7 14z"/></symbol>
+<symbol id="i-link-variant" viewBox="0 0 24 24"><path d="M10.59 13.41c.41.39.41 1.03 0 1.42-.39.39-1.03.39-1.42 0a5.003 5.003 0 0 1 0-7.07l3.54-3.54a5.003 5.003 0 0 1 7.07 0 5.003 5.003 0 0 1 0 7.07l-1.49 1.49c.01-.82-.12-1.64-.4-2.42l.47-.48a2.98 2.98 0 0 0 0-4.24 2.98 2.98 0 0 0-4.24 0l-3.53 3.53a2.98 2.98 0 0 0 0 4.24m2.82-4.24c.39-.39 1.03-.39 1.42 0a5.003 5.003 0 0 1 0 7.07l-3.54 3.54a5.003 5.003 0 0 1-7.07 0 5.003 5.003 0 0 1 0-7.07l1.49-1.49c-.01.82.12 1.64.4 2.43l-.47.47a2.98 2.98 0 0 0 0 4.24 2.98 2.98 0 0 0 4.24 0l3.53-3.53a2.98 2.98 0 0 0 0-4.24.973.973 0 0 1 0-1.42"/></symbol>
+<symbol id="i-magnify" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></symbol>
+<symbol id="i-map-marker-path" viewBox="0 0 24 24"><path d="M18 15a3 3 0 0 1 3 3 3 3 0 0 1-3 3 2.99 2.99 0 0 1-2.83-2H14v-2h1.17c.41-1.17 1.52-2 2.83-2m0 2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0-9a1.43 1.43 0 0 0 1.43-1.43 1.43 1.43 0 1 0-2.86 0A1.43 1.43 0 0 0 18 8m0-5.43a4 4 0 0 1 4 4C22 9.56 18 14 18 14s-4-4.44-4-7.43a4 4 0 0 1 4-4M8.83 17H10v2H8.83A2.99 2.99 0 0 1 6 21a3 3 0 0 1-3-3c0-1.31.83-2.42 2-2.83V14h2v1.17c.85.3 1.53.98 1.83 1.83M6 17a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1M6 3a3 3 0 0 1 3 3c0 1.31-.83 2.42-2 2.83V10H5V8.83A2.99 2.99 0 0 1 3 6a3 3 0 0 1 3-3m0 2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m5 14v-2h2v2zm-4-6H5v-2h2z"/></symbol>
+<symbol id="i-piggy-bank" viewBox="0 0 24 24"><path d="m19.83 7.5-2.27-2.27c.07-.42.18-.81.32-1.15A1.498 1.498 0 0 0 16.5 2c-1.64 0-3.09.79-4 2h-5C4.46 4 2 6.46 2 9.5S4.5 21 4.5 21H10v-2h2v2h5.5l1.68-5.59 2.82-.94V7.5zM13 9H8V7h5zm3 2c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1"/></symbol>
+<symbol id="i-school" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17z"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24"><path d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9zm0 8h1v-2H9zm0 8h1v-2H9zM5 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2z"/></symbol>
+<symbol id="i-shield-account" viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5zm0 4a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3m5.13 12A9.7 9.7 0 0 1 12 20.92 9.7 9.7 0 0 1 6.87 17c-.34-.5-.63-1-.87-1.53 0-1.65 2.71-3 6-3s6 1.32 6 3c-.24.53-.53 1.03-.87 1.53"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.62L12 2 9.19 8.62 2 9.24l5.45 4.73L5.82 21z"/></symbol>
+<symbol id="i-star-circle-outline" viewBox="0 0 24 24"><path d="m8.58 17.25.92-3.89-3-2.58 3.95-.37L12 6.8l1.55 3.65 3.95.33-3 2.58.92 3.89L12 15.19zM12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10A10 10 0 0 1 2 12 10 10 0 0 1 12 2m0 2a8 8 0 0 0-8 8 8 8 0 0 0 8 8 8 8 0 0 0 8-8 8 8 0 0 0-8-8"/></symbol>
+<symbol id="i-star-half-full" viewBox="0 0 24 24"><path d="M12 15.4V6.1l1.71 4.03 4.38.37-3.32 2.89.99 4.28M22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.45 4.73L5.82 21 12 17.27 18.18 21l-1.64-7.03z"/></symbol>
+<symbol id="i-swap-horizontal" viewBox="0 0 24 24"><path d="m21 9-4-4v3h-7v2h7v3M7 11l-4 4 4 4v-3h7v-2H7z"/></symbol>
+<symbol id="i-table-account" viewBox="0 0 24 24"><path d="M4 3h14a2 2 0 0 1 2 2v7.08a6 6 0 0 0-4.32.92H12v4h1.08c-.11.68-.11 1.35 0 2H4a2 2 0 0 1-2-2V5c0-1.1.9-2 2-2m0 4v4h6V7zm8 0v4h6V7zm-8 6v4h6v-4zm19 9v-1c0-1.33-2.67-2-4-2s-4 .67-4 2v1zm-4-8c-1.1 0-2 .9-2 2s.9 2 2 2 2-.89 2-2-.89-2-2-2"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><path d="M11 2v2.07A8 8 0 0 0 4.07 11H2v2h2.07A8 8 0 0 0 11 19.93V22h2v-2.07A8 8 0 0 0 19.93 13H22v-2h-2.07A8 8 0 0 0 13 4.07V2m-2 4.08V8h2V6.09c2.5.41 4.5 2.41 4.92 4.91H16v2h1.91c-.41 2.5-2.41 4.5-4.91 4.92V16h-2v1.91C8.5 17.5 6.5 15.5 6.08 13H8v-2H6.09C6.5 8.5 8.5 6.5 11 6.08M12 11a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></symbol>
+<symbol id="i-telescope" viewBox="0 0 24 24"><path d="m21.9 8.9-1.7 1-4-6.9 1.7-1zm-12.1-1 3 5.2 6.1-3.5-3-5.2zm1.6 4.8-2-3.5-4.3 2.5 2 3.5zm-9.3 1.9 1 1.7 2.6-1.5-1-1.7zm10-.6-.3-.4-4.3 2.5.3.4c.2.3.5.6.8.8L7 22h2l1.4-4.3h.1L12 22h2l-1.9-5.6c.5-.7.5-1.6 0-2.4"/></symbol>
+<symbol id="i-tools" viewBox="0 0 24 24"><path d="m21.71 20.29-1.42 1.42a1 1 0 0 1-1.41 0L7 9.85A3.8 3.8 0 0 1 6 10a4 4 0 0 1-3.78-5.3l2.54 2.54.53-.53 1.42-1.42.53-.53L4.7 2.22A4 4 0 0 1 10 6a3.8 3.8 0 0 1-.15 1l11.86 11.88a1 1 0 0 1 0 1.41M2.29 18.88a1 1 0 0 0 0 1.41l1.42 1.42a1 1 0 0 0 1.41 0l5.47-5.46-2.83-2.83M20 2l-4 2v2l-2.17 2.17 2 2L18 8h2l2-4Z"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M18 2c-.9 0-2 1-2 2H8c0-1-1.1-2-2-2H2v9c0 1 1 2 2 2h2.2c.4 2 1.7 3.7 4.8 4v2.08C8 19.54 8 22 8 22h8s0-2.46-3-2.92V17c3.1-.3 4.4-2 4.8-4H20c1 0 2-1 2-2V2zM6 11H4V4h2zm14 0h-2V4h2z"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M18 18.5a1.5 1.5 0 0 1-1.5-1.5 1.5 1.5 0 0 1 1.5-1.5 1.5 1.5 0 0 1 1.5 1.5 1.5 1.5 0 0 1-1.5 1.5m1.5-9 1.96 2.5H17V9.5m-11 9A1.5 1.5 0 0 1 4.5 17 1.5 1.5 0 0 1 6 15.5 1.5 1.5 0 0 1 7.5 17 1.5 1.5 0 0 1 6 18.5M20 8h-3V4H3c-1.11 0-2 .89-2 2v11h2a3 3 0 0 0 3 3 3 3 0 0 0 3-3h6a3 3 0 0 0 3 3 3 3 0 0 0 3-3h2v-5z"/></symbol>
+<symbol id="i-view-grid" viewBox="0 0 24 24"><path d="M3 11h8V3H3m0 18h8v-8H3m10 8h8v-8h-8m0-10v8h8V3"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24"><path d="M16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2m-5.15 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56M14.34 14H9.66c-.1-.66-.16-1.32-.16-2s.06-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2M12 19.96c-.83-1.2-1.5-2.53-1.91-3.96h3.82c-.41 1.43-1.08 2.76-1.91 3.96M8 8H5.08A7.92 7.92 0 0 1 9.4 4.44C8.8 5.55 8.35 6.75 8 8m-2.92 8H8c.35 1.25.8 2.45 1.4 3.56A8 8 0 0 1 5.08 16m-.82-2C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2M12 4.03c.83 1.2 1.5 2.54 1.91 3.97h-3.82c.41-1.43 1.08-2.77 1.91-3.97M18.92 8h-2.95a15.7 15.7 0 0 0-1.38-3.56c1.84.63 3.37 1.9 4.33 3.56M12 2C6.47 2 2 6.5 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="m22.7 19-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4"/></symbol>
+</svg>
+<!-- /ICONOS -->
+
+<div class="reveal">
+<div class="slides">
+<!-- ============================================================ -->
+<!-- 0. INICIO -->
+<!-- ============================================================ -->
+<section class="sec-ini" data-seccion="Inicio">
+
+  <section data-state="is-portada" data-background-gradient="linear-gradient(135deg, #f1f8e9 0%, #e0f2f1 100%)">
+    <div class="frame" style="justify-content:center">
+      <div class="kicker">Sostenibilidad aplicada al sistema productivo · UD6</div>
+      <h1 style="font-size:64px;margin:0 0 18px;text-align:left;color:var(--g900)">El plan de sostenibilidad</h1>
+      <img src="../UD06/img/portada-ud06.svg" alt="Una diana, una lista de comprobación con una hoja y un gráfico de barras que sube hasta una bandera, junto a un grupo de personas" style="width:1060px;margin:0 auto;display:block">
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Índice</div>
+      <h2>¿Qué veremos?</h2>
+      <div class="body">
+        <div class="grid g4" style="gap:16px">
+          <div class="card sec-pla"><h3><svg class="ic"><use href="#i-flag"/></svg>1. Plan y Dirección</h3><p>Qué es un plan, la estrategia y el compromiso de la Dirección.</p></div>
+          <div class="card sec-dia"><h3><svg class="ic"><use href="#i-magnify"/></svg>2. Diagnóstico</h3><p>Dónde está la empresa en A, S y G. El DAFO.</p></div>
+          <div class="card sec-gru"><h3><svg class="ic"><use href="#i-account-group"/></svg>3. Grupos de interés</h3><p>Cadena de valor, matriz de poder e interés y alianzas.</p></div>
+          <div class="card sec-mat"><h3><svg class="ic"><use href="#i-chart-scatter-plot"/></svg>4. Materialidad</h3><p>Qué temas importan más: la doble materialidad.</p></div>
+          <div class="card sec-obj"><h3><svg class="ic"><use href="#i-target"/></svg>5. Objetivos y responsables</h3><p>Objetivos SMART, medidas y matriz RACI.</p></div>
+          <div class="card sec-ind"><h3><svg class="ic"><use href="#i-gauge"/></svg>6. Indicadores</h3><p>La ficha del indicador y los estándares.</p></div>
+          <div class="card sec-seg"><h3><svg class="ic"><use href="#i-autorenew"/></svg>7. Seguimiento y comunicación</h3><p>Mejora continua, informe, certificaciones e inversores.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu proyecto final</div>
+      <h2>El plan de sostenibilidad de una empresa TIC</h2>
+      <div class="body">
+        <div class="split">
+          <div class="stat"><div class="ring" style="--p:50;width:260px;height:260px"><span style="width:190px;height:190px;font-size:56px">50 %</span></div><div class="lbl" style="margin-top:14px">de la nota del módulo</div></div>
+          <div>
+            <p class="lead">Cada página de la unidad es un paso del plan. Los ejercicios <strong>«Para tu plan»</strong> son borradores de sus apartados.</p>
+            <div class="chips"><span class="chip">3.T1</span><span class="chip">4.T1</span><span class="chip">4.T2</span><span class="chip">5.T1</span></div>
+            <p style="margin-top:12px">Si las hiciste con la misma empresa, buena parte ya está en tu <strong>plan en construcción</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 1. PLAN, ESTRATEGIA Y DIRECCIÓN -->
+<!-- ============================================================ -->
+<section class="sec-pla" data-seccion="1. Plan, estrategia y Dirección">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #A21942 0%, #5c0d25 100%)">
+    <div class="frame cover">
+      <div class="num">1</div>
+      <h1>El plan, la estrategia y el compromiso de la Dirección</h1>
+      <p>Qué es un plan, cómo se conecta con la estrategia de la empresa y por qué empieza siempre por la Dirección.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-map-marker-path"/></svg></div>Qué es un plan</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-compass"/></svg></div>Misión, visión y valores</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-account-tie"/></svg></div>Compromiso</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.1 · Qué es un plan de sostenibilidad</div>
+      <h2>La hoja de ruta de la empresa</h2>
+      <div class="body">
+        <p class="lead">Define los <strong>objetivos</strong> a corto, medio y largo plazo y las <strong>acciones</strong> para conseguirlos. ¿Por qué hacerlo?</p>
+        <div class="grid g5" style="text-align:center">
+          <div><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-star"/></svg></div><p><b>Imagen</b> ante clientes y proveedores</p></div>
+          <div><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-trophy"/></svg></div><p><b>Competitividad</b></p></div>
+          <div><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-piggy-bank"/></svg></div><p><b>Ahorro</b> a medio y largo plazo</p></div>
+          <div><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-gavel"/></svg></div><p><b>Cumplimiento</b> legal</p></div>
+          <div><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-format-list-checks"/></svg></div><p><b>Orden</b>: medir y mejorar, no iniciativas sueltas</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.1 · Los pasos del plan</div>
+      <h2>Nueve pasos, una página de la unidad para cada uno</h2>
+      <div class="body">
+        <img src="../UD06/img/pasos-plan.svg" alt="Compromiso de la Dirección, diagnóstico, grupos de interés, materialidad, objetivos, responsabilidades, indicadores, seguimiento y comunicación" style="width:1040px;display:block;margin:0 auto">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.1 · De las tareas a tu plan</div>
+      <h2>Lo que ya tienes hecho</h2>
+      <div class="body">
+        <div class="ro" style="grid-template-columns:360px 1fr;gap:6px 16px">
+          <div class="ro-h">Apartado del plan (6.T1)</div><div class="ro-h">Tareas que puedes reutilizar</div>
+          <p><b>1. Presentación</b></p><p>ODS prioritarios y ficha de la empresa (3.T1)</p>
+          <p><b>3. Diagnóstico inicial</b></p><p>Riesgos y oportunidades (3.T1), prácticas lineales (4.T1), huella de carbono (5.T1)</p>
+          <p><b>6. Objetivos y medidas</b></p><p>Propuestas (3.T1), alternativas circulares (4.T1), objetivo SMART (4.T2), medidas de reducción (5.T1)</p>
+          <p><b>8. Indicadores</b></p><p>Indicadores de 3.T1, 4.T2 y 5.T1</p>
+          <p><b>9. Normativa y certificaciones</b></p><p>Parte C de 5.T1</p>
+          <p><b>2, 4, 5, 7 y 10</b></p><p>Los preparas con los ejercicios de esta unidad</p>
+        </div>
+      </div>
+      <p class="fuente">La tabla completa, con los ejercicios de cada unidad, está en el apartado 1.1 de los apuntes</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.2 · La estrategia empresarial</div>
+      <h2>Misión, visión y valores</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card"><h3><svg class="ic"><use href="#i-briefcase"/></svg>Misión</h3><p style="color:var(--muted)">¿Qué hacemos y para quién?</p><p style="margin-top:10px"><i>«Mantenemos los equipos y redes de las pymes de nuestra comarca para que funcionen bien durante muchos años.»</i></p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-telescope"/></svg>Visión</h3><p style="color:var(--muted)">¿Dónde queremos estar?</p><p style="margin-top:10px"><i>«Ser en 2030 la empresa de referencia de la comarca, sin que ningún equipo de nuestros clientes acabe como residuo antes de 6 años.»</i></p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-heart"/></svg>Valores</h3><p style="color:var(--muted)">¿Cómo trabajamos?</p><p style="margin-top:10px"><i>«Cercanía, reparar antes que sustituir, seguridad de los datos y cuidado de las personas.»</i></p></div>
+        </div>
+        <div class="ask" style="margin-top:22px"><p style="font-size:23px"><strong>Conecta con los ODS</strong>: si tu empresa eligió el ODS 7, la eficiencia energética debería aparecer en su estrategia.</p></div>
+      </div>
+      <p class="fuente">Ejemplo de una empresa de soporte informático para pymes</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>Misión, visión y valores de tu empresa</h2>
+      <div class="body">
+        <div class="ask"><p>Escribe la <strong>misión</strong>, la <strong>visión</strong> y <strong>tres valores</strong> de la empresa de tu proyecto. Deben reflejar al menos <strong>dos de tus ODS prioritarios</strong> de la 3.T1.</p></div>
+        <div class="grid g2" style="margin-top:26px">
+          <div class="card"><span class="tag">ASIR · Levante Hosting</span><p style="margin-top:8px;font-size:21px"><i>Visión: «En 2030, nuestro CPD funcionará con electricidad 100 % renovable y un PUE inferior a 1,3.»</i></p></div>
+          <div class="card"><span class="tag">DAM/DAW · AppBarrio</span><p style="margin-top:8px;font-size:21px"><i>Visión: «Ser en 2030 la app de gestión de referencia del pequeño comercio, con todas nuestras apps accesibles.»</i></p></div>
+        </div>
+      </div>
+      <p class="fuente">Para tu plan: apartado 1 (presentación de la empresa)</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.3 · El compromiso de la Dirección</div>
+      <h2>Sin la Dirección, el plan no se cumple</h2>
+      <div class="body">
+        <div class="grid g4" style="gap:14px">
+          <div class="card soft"><p><b>Alinear</b> el plan con la estrategia</p></div>
+          <div class="card soft"><p><b>Priorizar</b> las medidas</p></div>
+          <div class="card soft"><p><b>Formar el equipo</b>: el comité de sostenibilidad</p></div>
+          <div class="card soft"><p><b>Ofrecer formación</b> a la plantilla</p></div>
+          <div class="card soft"><p><b>Incentivar y reconocer</b> los logros</p></div>
+          <div class="card soft"><p><b>Invertir en tecnología</b>: medidores, paneles</p></div>
+          <div class="card soft"><p><b>Contar con asesoramiento</b> experto</p></div>
+          <div class="card soft"><p>Firmar una <b>política de sostenibilidad</b></p></div>
+        </div>
+        <div class="ask" style="margin-top:22px"><p style="font-size:23px"><strong>Un compromiso sin recursos no es compromiso</strong>: sin presupuesto, responsables ni plazos es <i>greenwashing</i> interno.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>La carta de compromiso de la Dirección</h2>
+      <div class="body">
+        <p class="lead">Seis líneas como máximo. Debe incluir:</p>
+        <div class="grid g3">
+          <div class="card"><span class="tag">1</span><p style="margin-top:8px"><b>Por qué</b> la empresa hace el plan.</p></div>
+          <div class="card"><span class="tag">2</span><p style="margin-top:8px"><b>Dos compromisos</b> concretos.</p></div>
+          <div class="card"><span class="tag">3</span><p style="margin-top:8px"><b>Quién coordinará</b> el plan y con qué recursos.</p></div>
+        </div>
+        <div class="card soft" style="margin-top:22px"><p style="font-size:20px"><i>AppBarrio: «… Un comité de tres personas de desarrollo, sistemas y administración coordinará el plan, con 4 horas semanales y 6.000 euros al año para formación y herramientas.»</i></p></div>
+      </div>
+      <p class="fuente">Para tu plan: apartado 2 (compromiso de la Dirección)</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.4 · Planes reales</div>
+      <h2>Analiza el plan de una empresa tecnológica</h2>
+      <div class="body">
+        <div class="ask"><p>Busca el plan o la estrategia de sostenibilidad de una empresa tecnológica, por ejemplo <a href="https://www.telefonica.com/es/sostenibilidad-innovacion/como-trabajamos/estrategia-sostenibilidad/">la de Telefónica</a>.</p></div>
+        <div class="grid g3" style="margin-top:26px">
+          <div class="card"><span class="tag">1</span><p style="margin-top:8px">¿Qué <b>tres temas</b> prioriza?</p></div>
+          <div class="card"><span class="tag">2</span><p style="margin-top:8px">Un <b>objetivo</b> con su cifra y su plazo.</p></div>
+          <div class="card"><span class="tag">3</span><p style="margin-top:8px">¿Con qué <b>indicador</b> lo mide?</p></div>
+        </div>
+        <p style="margin-top:18px;color:var(--muted)">Si solo publica declaraciones generales sin datos, eso también es un hallazgo.</p>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 2. DIAGNÓSTICO INICIAL -->
+<!-- ============================================================ -->
+<section class="sec-dia" data-seccion="2. Diagnóstico inicial">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #3F7E44 0%, #1b3d1f 100%)">
+    <div class="frame cover">
+      <div class="num">2</div>
+      <h1>Análisis de diagnóstico inicial</h1>
+      <p>Antes de proponer soluciones hay que saber dónde está la empresa en las tres dimensiones ASG.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-clipboard-search"/></svg></div>Cómo se hace</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-format-list-checks"/></svg></div>Lista de comprobación</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-view-grid"/></svg></div>DAFO</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">2.1 · Cómo se hace</div>
+      <h2>Tres pasos para el diagnóstico</h2>
+      <div class="body">
+        <div class="steps">
+          <div class="card"><span class="tag">1</span><h3 style="margin-top:8px">Identificar las fuentes</h3><p>Facturas eléctricas, inventario, informes, datos de personal, contratos.</p></div>
+          <div class="arrow"><svg class="ic"><use href="#i-arrow-right-bold"/></svg></div>
+          <div class="card"><span class="tag">2</span><h3 style="margin-top:8px">Recopilar</h3><p>Encuestas, entrevistas, mediciones y estimaciones razonables.</p></div>
+          <div class="arrow"><svg class="ic"><use href="#i-arrow-right-bold"/></svg></div>
+          <div class="card"><span class="tag">3</span><h3 style="margin-top:8px">Ordenar y analizar</h3><p>Comparar con referencias (el PUE medio del sector) y detectar puntos débiles.</p></div>
+        </div>
+        <div class="ask" style="margin-top:28px"><p style="font-size:24px"><strong>En tu proyecto inventarás los datos</strong>, pero deben ser realistas y coherentes: con un CPD propio, su consumo y su PUE deben tener sentido.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">2.2 · Qué analizar en una empresa TIC</div>
+      <h2>Lista de comprobación ASG</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card" style="border-top-color:#3F7E44"><h3><svg class="ic" style="fill:#3F7E44"><use href="#i-earth"/></svg>Ambiental</h3><ul><li>Electricidad: kWh y % renovable</li><li>Eficiencia del CPD: PUE, WUE</li><li>Huella por alcance</li><li>Vida de los equipos, RAEE</li><li>Software: MB, g CO₂ por visita</li></ul></div>
+          <div class="card" style="border-top-color:#DD1367"><h3><svg class="ic" style="fill:#DD1367"><use href="#i-account-group"/></svg>Social</h3><ul><li>Igualdad y diversidad</li><li>Horas de formación</li><li>Teletrabajo, guardias</li><li>Accesibilidad: nivel WCAG</li></ul></div>
+          <div class="card" style="border-top-color:#00689D"><h3><svg class="ic" style="fill:#00689D"><use href="#i-shield-account"/></svg>Gobernanza</h3><ul><li>Protección de datos (RGPD)</li><li>ISO 27001 o ENS</li><li>Ética de algoritmos e IA</li><li>Normativa ambiental</li><li>Transparencia</li></ul></div>
+        </div>
+        <div class="card soft" style="margin-top:18px"><p style="font-size:21px"><b>Reutiliza tus tareas</b>: riesgos y oportunidades (3.T1), prácticas lineales (4.T1) y huella de carbono (5.T1).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">2.3 · Resumir el diagnóstico</div>
+      <h2>El DAFO de sostenibilidad</h2>
+      <div class="body">
+        <div class="split" style="grid-template-columns:.6fr 1.4fr">
+          <div>
+            <p><b>Interno</b> (depende de la empresa): <strong>fortalezas</strong> y <strong>debilidades</strong>.</p>
+            <p style="margin-top:14px"><b>Externo</b> (depende del entorno): <strong>oportunidades</strong> y <strong>amenazas</strong>.</p>
+          </div>
+          <img src="../UD06/img/dafo-hosting.svg" alt="DAFO de una empresa de hosting: fortalezas, debilidades, oportunidades y amenazas" style="width:100%;display:block">
+        </div>
+      </div>
+      <p class="fuente">Ejemplo de una empresa de <i>hosting</i>. Cada empresa hace el suyo a partir de su diagnóstico</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>El diagnóstico de tu empresa</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card"><span class="tag">1</span><p style="margin-top:8px">Para cada dimensión (A, S y G), <b>dos hallazgos</b> con un dato inventado pero realista.</p></div>
+          <div class="card"><span class="tag">2</span><p style="margin-top:8px">Resúmelo en un <b>DAFO</b> con al menos dos elementos por cuadro.</p></div>
+        </div>
+        <div class="ro" style="grid-template-columns:70px 1fr 1fr;gap:8px 14px;margin-top:22px">
+          <div class="ro-h"></div><div class="ro-h">Levante Hosting</div><div class="ro-h">AppBarrio</div>
+          <p><b>A</b></p><p>CPD poco eficiente: PUE 1,8</p><p>Web de 4,2 MB la página de inicio</p>
+          <p><b>S</b></p><p>12 % de mujeres en sistemas</p><p>60 % de pantallas con errores WCAG</p>
+          <p><b>G</b></p><p>Sin ISO 27001 ni ENS</p><p>15 vulnerabilidades críticas en librerías</p>
+        </div>
+      </div>
+      <p class="fuente">Datos inventados de las empresas de ejemplo. Para tu plan: apartado 3 (diagnóstico inicial)</p>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 3. GRUPOS DE INTERÉS -->
+<!-- ============================================================ -->
+<section class="sec-gru" data-seccion="3. Grupos de interés">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #19486A 0%, #0b2338 100%)">
+    <div class="frame cover">
+      <div class="num">3</div>
+      <h1>Análisis de los grupos de interés</h1>
+      <p>Cómo genera valor la empresa y a quién afecta.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-link-variant"/></svg></div>Cadena de valor</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-account-group"/></svg></div>Grupos de interés</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-view-grid"/></svg></div>Poder e interés</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-handshake"/></svg></div>Alianzas</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">3.1 · La cadena de valor</div>
+      <h2>Dónde se producen los impactos</h2>
+      <div class="body">
+        <img src="../UD06/img/cadena-valor-tic.svg" alt="Suministro, operaciones y desarrollo, despliegue y entrega, soporte y mantenimiento, fin de vida, con el impacto a vigilar en cada fase" style="width:1100px;display:block;margin:0 auto">
+        <div class="grid g2" style="margin-top:16px">
+          <div class="card soft"><p><b>ASIR</b>: ¿nube renovable?, virtualizar, borrado seguro y RAEE.</p></div>
+          <div class="card soft"><p><b>DAM/DAW</b>: librerías ligeras, <i>green coding</i>, refactorizar, exportar datos al cerrar.</p></div>
+        </div>
+      </div>
+      <p class="fuente">Modelo de cadena de valor propuesto por Michael Porter</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">3.2 · Los grupos de interés</div>
+      <h2>¿Qué esperan de una empresa TIC?</h2>
+      <div class="body">
+        <div class="grid g3" style="gap:16px">
+          <div class="card"><h3><svg class="ic"><use href="#i-account-heart"/></svg>Clientes y usuarios</h3><p>Servicio continuo, privacidad, accesibilidad.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-account-hard-hat"/></svg>Plantilla</h3><p>Condiciones dignas, formación, conciliación.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-truck"/></svg>Proveedores</h3><p>Relación estable; a cambio, transparencia y normas ambientales.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-cash-multiple"/></svg>Inversores</h3><p>Rentabilidad a largo plazo y criterios ASG.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-city"/></svg>Sociedad</h3><p>Menos emisiones y residuos, inclusión digital.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-bank"/></svg>Administraciones</h3><p>RGPD, accesibilidad, RAEE, fiscalidad.</p></div>
+        </div>
+        <p style="margin-top:18px"><b>Internos</b>: Dirección, plantilla, accionistas. <b>Externos</b>: clientes, proveedores, administraciones, comunidad local, medios, ONG.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">3.3 · La matriz de poder e interés</div>
+      <h2>Cómo dialogar con cada grupo</h2>
+      <div class="body">
+        <div class="split">
+          <img src="../UD06/img/matriz-poder-interes.svg" alt="Matriz de poder e interés con cuatro cuadrantes: gestionar de cerca, mantener satisfechos, mantener informados y vigilar" style="width:100%;display:block">
+          <div class="grid" style="gap:10px">
+            <div class="card soft"><p><b>Gestionar de cerca</b>: reuniones periódicas, participar en el comité.</p></div>
+            <div class="card soft"><p><b>Mantener satisfechos</b>: informes cuando lo pidan, cumplimiento estricto.</p></div>
+            <div class="card soft"><p><b>Mantener informados</b>: encuestas, boletines, intranet, informe anual.</p></div>
+            <div class="card soft"><p><b>Vigilar</b>: información pública en la web.</p></div>
+          </div>
+        </div>
+      </div>
+      <p class="fuente">Ejemplo de clasificación. Cada empresa debe hacer la suya</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>Los grupos de interés de tu empresa</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card"><span class="tag">1</span><p style="margin-top:8px">Identifica <b>al menos cinco</b> grupos y lo que esperan en sostenibilidad.</p></div>
+          <div class="card"><span class="tag">2</span><p style="margin-top:8px">Sitúalos en la <b>matriz</b> de poder e interés.</p></div>
+          <div class="card"><span class="tag">3</span><p style="margin-top:8px">Indica <b>un canal de diálogo</b> para cada uno.</p></div>
+        </div>
+        <div class="card soft" style="margin-top:22px"><p style="font-size:21px"><i>Levante Hosting: clientes (pymes) → gestionar de cerca → reunión trimestral y encuesta anual. Ayuntamiento y vecinos → mantener informados → web y contacto directo.</i></p></div>
+      </div>
+      <p class="fuente">Para tu plan: apartado 4 (grupos de interés)</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">3.4 · Del diálogo a la colaboración</div>
+      <h2>Con algunos grupos se puede trabajar juntos</h2>
+      <div class="body">
+        <div class="grid g5" style="gap:14px">
+          <div class="card"><h3><svg class="ic"><use href="#i-truck"/></svg>Proveedores</h3><p>Fijar con el proveedor de nube un objetivo de reducción.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-account-heart"/></svg>Clientes</h3><p>Diseñar juntos una web más ligera.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-bank"/></svg>Administración</h3><p>Formación digital con el ayuntamiento.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-school"/></svg>Centros y ONG</h3><p>Prácticas de FP, donar equipos reacondicionados.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-domain"/></svg>Sector</h3><p>Adherirse a un pacto o código de conducta.</p></div>
+        </div>
+        <div class="ask" style="margin-top:24px"><p style="font-size:24px"><strong>Tu turno</strong>: elige un grupo para una alianza. ¿Objetivo medible? ¿Qué aporta cada parte? ¿Cómo comprobaréis el resultado?</p></div>
+      </div>
+      <p class="fuente">Dentro de la empresa, el comité de sostenibilidad y la matriz RACI (página 5) organizan la colaboración. Para tu plan: apartados 4 y 6</p>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 4. MATERIALIDAD -->
+<!-- ============================================================ -->
+<section class="sec-mat" data-seccion="4. Análisis de materialidad">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #BF8B2E 0%, #7a5418 100%)">
+    <div class="frame cover">
+      <div class="num">4</div>
+      <h1>Análisis de materialidad</h1>
+      <p>Una empresa no puede ocuparse de todo a la vez: ¿qué temas son los más importantes para ella y para sus grupos de interés?</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-swap-horizontal"/></svg></div>Doble materialidad</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-format-list-bulleted"/></svg></div>Temas TIC</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-chart-scatter-plot"/></svg></div>La matriz</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">4.1 · Doble materialidad</div>
+      <h2>Mirar cada tema desde dos lados</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card" style="text-align:center"><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-arrow-expand-all"/></svg></div><h3 style="justify-content:center">De impacto</h3><p style="color:var(--muted)">De dentro hacia fuera</p><p style="margin-top:8px">Cómo afecta la empresa a las personas y al medio ambiente.</p><p style="margin-top:8px"><b>El consumo eléctrico del CPD.</b></p></div>
+          <div class="card" style="text-align:center"><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-arrow-collapse-all"/></svg></div><h3 style="justify-content:center">Financiera</h3><p style="color:var(--muted)">De fuera hacia dentro</p><p style="margin-top:8px">Cómo afecta la sostenibilidad a las finanzas de la empresa.</p><p style="margin-top:8px"><b>Una multa por una brecha de datos.</b></p></div>
+        </div>
+        <div class="ask" style="margin-top:22px"><p style="font-size:23px">Un tema es <strong>material</strong> si importa desde al menos un lado. Los que importan desde <strong>los dos</strong> son la prioridad del plan.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">4.2 · Temas habituales en TIC</div>
+      <h2>Temas materiales y estándares europeos (ESRS)</h2>
+      <div class="body">
+        <div class="ro" style="grid-template-columns:1.3fr 60px 1.4fr 1fr;gap:6px 14px">
+          <div class="ro-h">Tema</div><div class="ro-h"></div><div class="ro-h">Por qué importa en TIC</div><div class="ro-h">ESRS</div>
+          <p><b>Energía y clima</b></p><p>A</p><p>CPD, nube y dispositivos</p><p>E1</p>
+          <p><b>Residuos y recursos</b></p><p>A</p><p>Renovación de equipos, RAEE</p><p>E5</p>
+          <p><b>Agua</b></p><p>A</p><p>Refrigeración de CPD</p><p>E3</p>
+          <p><b>Trabajo, igualdad, formación</b></p><p>S</p><p>Guardias, <i>burnout</i>, poca diversidad</p><p>S1</p>
+          <p><b>Privacidad y accesibilidad</b></p><p>S</p><p>Datos personales, WCAG</p><p>S4</p>
+          <p><b>Ética y ciberseguridad</b></p><p>G</p><p>Seguridad, IA, cumplimiento</p><p>G1</p>
+        </div>
+      </div>
+      <p class="fuente">ESRS: estándares europeos de EFRAG. En GRI, los temas materiales se tratan en el GRI 3. <a href="https://www.efrag.org/en/sustainability-reporting">EFRAG</a> · <a href="https://www.globalreporting.org/standards/">GRI</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">4.3 · 4.4 · La matriz de materialidad</div>
+      <h2>Arriba a la derecha: los temas del plan</h2>
+      <div class="body">
+        <div class="split" style="grid-template-columns:.75fr 1.25fr">
+          <div>
+            <ol style="margin-left:1em">
+              <li>Analizar a los grupos de interés.</li>
+              <li>Comparar con el sector (<i>benchmarking</i>).</li>
+              <li>Consultar: encuestas, entrevistas.</li>
+              <li>Puntuar cada tema en las dos materialidades.</li>
+              <li>Dibujar la matriz e informar.</li>
+            </ol>
+            <p style="margin-top:12px;font-size:21px">Los temas materiales deben tener <strong>objetivos e indicadores</strong>.</p>
+          </div>
+          <img src="../UD06/img/matriz-materialidad.svg" alt="Matriz con materialidad financiera en horizontal y de impacto en vertical; arriba a la derecha, energía y clima, ciberseguridad, residuos, talento y agua" style="width:100%;display:block">
+        </div>
+      </div>
+      <p class="fuente">Ejemplo ilustrativo de una empresa de <i>hosting</i></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>La matriz de materialidad de tu empresa</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card"><span class="tag">1</span><p style="margin-top:8px">Elige <b>ocho temas</b> y puntúalos de 1 a 5 en impacto y en financiera. Justifica.</p></div>
+          <div class="card"><span class="tag">2</span><p style="margin-top:8px"><b>Dibuja la matriz</b>: a mano o con una hoja de cálculo.</p></div>
+          <div class="card"><span class="tag">3</span><p style="margin-top:8px">¿Qué <b>tres o cuatro temas</b> tendrán objetivos?</p></div>
+        </div>
+        <div class="card soft" style="margin-top:22px"><p style="font-size:21px"><i>AppBarrio: accesibilidad (impacto 5, financiera 4), ciberseguridad (4, 5), eficiencia del software (4, 3), talento (3, 4), residuos electrónicos (2, 1).</i></p></div>
+      </div>
+      <p class="fuente">Para tu plan: apartado 5 (análisis de materialidad)</p>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 5. OBJETIVOS Y RESPONSABILIDADES -->
+<!-- ============================================================ -->
+<section class="sec-obj" data-seccion="5. Objetivos y responsabilidades">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #DD1367 0%, #8a0b40 100%)">
+    <div class="frame cover">
+      <div class="num">5</div>
+      <h1>Objetivos, metas y responsabilidades</h1>
+      <p>Qué se quiere conseguir, cómo y quién se encarga: la parte operativa del plan.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-target"/></svg></div>Objetivos SMART</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-tools"/></svg></div>Medidas</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-card-account-details"/></svg></div>Ficha del objetivo</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-table-account"/></svg></div>Matriz RACI</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5.1 · Objetivos y metas</div>
+      <h2>Objetivos SMART</h2>
+      <div class="body">
+        <p class="lead">El <strong>objetivo</strong> dice qué mejorar; la <strong>meta</strong>, qué valor alcanzar y cuándo.</p>
+        <img src="../UD06/img/smart.svg" alt="Específico, medible, alcanzable, relevante y temporal, con el ejemplo del PUE del CPD de 1,8 a 1,4 antes de diciembre de 2027" style="width:1000px;display:block;margin:0 auto">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5.1 · Objetivos y metas</div>
+      <h2>De vago a SMART</h2>
+      <div class="body">
+        <div class="ro" style="grid-template-columns:300px 1fr;gap:10px 18px">
+          <div class="ro-h" style="color:#E5243B"><svg class="ic"><use href="#i-close-circle"/></svg> Objetivo vago</div><div class="ro-h"><svg class="ic"><use href="#i-check-circle"/></svg> Objetivo SMART</div>
+          <p>«Ser más verdes»</p><p>Reducir el PUE del CPD de 1,8 a 1,4 antes de diciembre de 2027</p>
+          <p>«Mejorar la web»</p><p>Reducir el peso de la página de inicio de 4 MB a menos de 1 MB en 6 meses</p>
+          <p>«Ser más inclusivos»</p><p>Cumplir el nivel AA de las WCAG 2.2 en todo el software antes de junio de 2027</p>
+          <p>«Más diversidad»</p><p>Llegar al 30 % de mujeres en el equipo técnico en 3 años</p>
+        </div>
+        <div class="ask" style="margin-top:22px"><p style="font-size:23px"><strong>Tu turno</strong>: convierte en SMART «Queremos reciclar más», «Vamos a formar a la plantilla» y «Usaremos energía limpia».</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5.2 · Medidas y acciones</div>
+      <h2>No hace falta inventarlas desde cero</h2>
+      <div class="body">
+        <div class="split">
+          <div>
+            <h3>Dónde encontrarlas</h3>
+            <ul>
+              <li><b>Energía y clima</b>: UD04-2, UD05-3.</li>
+              <li><b>Residuos</b>: UD04-3, UD04-6, UD05 3.3.</li>
+              <li><b>Trabajo y formación</b>: UD03 2.4, UD05 3.5.</li>
+              <li><b>Privacidad, accesibilidad, ética</b>: UD03 2.4.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Cómo elegir</h3>
+            <div class="grid" style="gap:10px">
+              <div class="card soft"><p>¿Cuánto <b>mejora el indicador</b>?</p></div>
+              <div class="card soft"><p>¿Cuánto <b>cuesta</b> y cuánto <b>ahorra</b>?</p></div>
+              <div class="card soft"><p>¿<b>Cuándo</b> da resultados? Combina rápidas y de largo plazo.</p></div>
+            </div>
+          </div>
+        </div>
+        <p style="margin-top:16px;font-size:21px">Las medidas de tus tareas son <strong>candidatas</strong>: quédate con las que respondan a tus temas materiales.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5.2 · Gobernanza</div>
+      <h2>La dimensión que menos has trabajado</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card"><span class="tag">ASIR</span><ul style="margin-top:8px"><li>Implantar la <b>ISO 27001</b> o el <b>ENS</b>.</li><li>Procedimiento escrito de <b>borrado seguro</b>.</li><li><b>Registro de accesos</b> a los sistemas críticos.</li></ul></div>
+          <div class="card"><span class="tag">DAM / DAW</span><ul style="margin-top:8px"><li>Seguridad y privacidad <b>desde el diseño</b> (DevSecOps).</li><li>Revisión periódica de <b>dependencias</b>.</li><li>Revisión de <b>sesgos</b> en los algoritmos.</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5.3 · Documentar cada objetivo</div>
+      <h2>La ficha del objetivo</h2>
+      <div class="body">
+        <div class="ficha">
+          <div><b>Objetivo</b><span>Reducir el PUE del CPD de 1,8 a 1,4</span></div>
+          <div><b>Tema material</b><span>Energía y cambio climático</span></div>
+          <div><b>Medidas</b><span><i>Free cooling</i>, pasillos fríos y calientes, consolidar</span></div>
+          <div><b>Responsable</b><span>Responsable de sistemas</span></div>
+          <div><b>Recursos</b><span>25.000 € y sensores</span></div>
+          <div><b>Plazo</b><span>Diciembre de 2027</span></div>
+          <div><b>Indicador</b><span>PUE medio mensual</span></div>
+          <div><b>Control</b><span>Revisión trimestral en el comité</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5.4 · Asignar responsabilidades</div>
+      <h2>La matriz RACI</h2>
+      <div class="body">
+        <div class="grid g4" style="gap:12px;margin-bottom:20px">
+          <div class="card soft"><p><b>R</b>: quien <b>hace</b> el trabajo</p></div>
+          <div class="card soft"><p><b>A</b>: quien <b>responde</b>. Solo una persona</p></div>
+          <div class="card soft"><p><b>C</b>: a quien se <b>consulta</b></p></div>
+          <div class="card soft"><p><b>I</b>: a quien se <b>informa</b></p></div>
+        </div>
+        <div class="raci">
+          <div class="h"></div><div class="h">Dirección</div><div class="h">Comité</div><div class="h">Resp. sistemas</div><div class="h">Equipo técnico</div><div class="h">Administración</div>
+          <div class="t">Mejorar el PUE</div><div>I</div><div>C</div><div class="A">A</div><div class="R">R</div><div>I</div>
+          <div class="t">Electricidad renovable</div><div class="A">A</div><div>C</div><div>C</div><div>I</div><div class="R">R</div>
+          <div class="t">Medir la huella</div><div>I</div><div class="A">A</div><div>C</div><div class="R">R</div><div>C</div>
+          <div class="t">Publicar el informe</div><div class="A">A</div><div class="R">R</div><div>C</div><div>I</div><div>C</div>
+        </div>
+      </div>
+      <p class="fuente">Ejemplo de una empresa de <i>hosting</i></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>Objetivos y responsables de tu empresa</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card"><span class="tag">1</span><p style="margin-top:8px"><b>Un objetivo SMART por cada tema material</b> (al menos tres), con su ficha completa.</p></div>
+          <div class="card"><span class="tag">2</span><p style="margin-top:8px">Una <b>matriz RACI</b> con las tareas principales de esos objetivos.</p></div>
+        </div>
+        <div class="card soft" style="margin-top:22px"><p style="font-size:21px"><i>AppBarrio: cumplir el nivel AA de las WCAG 2.2 en todas las apps antes de junio de 2027. Responsable (A): responsable de </i>frontend<i>; equipo de desarrollo (R).</i></p></div>
+      </div>
+      <p class="fuente">Para tu plan: apartados 6 (objetivos y medidas) y 7 (responsabilidades)</p>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 6. INDICADORES -->
+<!-- ============================================================ -->
+<section class="sec-ind" data-seccion="6. Indicadores de desempeño">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD6925 0%, #bf360c 100%)">
+    <div class="frame cover">
+      <div class="num">6</div>
+      <h1>Indicadores de desempeño</h1>
+      <p>Un plan que no se mide es solo una declaración de intenciones.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-card-text"/></svg></div>Ficha del indicador</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-book-open-variant"/></svg></div>Estándares</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-chart-box"/></svg></div>Indicadores ASG</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-wrench"/></svg></div>Herramientas</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">6 · Del tema al indicador</div>
+      <h2>Cada objetivo se mide con un indicador</h2>
+      <div class="body">
+        <img src="../UD06/img/tema-indicador.svg" alt="Tema material, objetivo SMART, indicador y seguimiento, con el PUE de 1,8 a 1,4 y un valor actual de 1,6" style="width:1080px;display:block;margin:0 auto">
+      </div>
+      <p class="fuente">Datos de ejemplo</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">6.1 · Qué es un buen indicador</div>
+      <h2>La ficha del indicador</h2>
+      <div class="body">
+        <div class="chips" style="margin-bottom:18px"><span class="chip">Mide un objetivo</span><span class="chip">Unidad y fórmula</span><span class="chip">Línea base y objetivo</span><span class="chip">Datos reales, frecuencia fija</span></div>
+        <div class="ficha">
+          <div><b>Nombre</b><span>PUE del CPD</span></div>
+          <div><b>Fórmula</b><span>Energía total ÷ energía de los equipos TI</span></div>
+          <div><b>Unidad</b><span>Sin unidad (cociente)</span></div>
+          <div><b>Fuente</b><span>Contadores del CPD y de los SAI</span></div>
+          <div><b>Frecuencia</b><span>Mensual</span></div>
+          <div><b>Responsable</b><span>Responsable de sistemas</span></div>
+          <div><b>Línea base</b><span>1,8 (2026)</span></div>
+          <div><b>Objetivo</b><span>1,4 (diciembre de 2027)</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">6.2 · Estándares de referencia</div>
+      <h2>Comparables y creíbles</h2>
+      <div class="body">
+        <div class="grid g4" style="gap:16px">
+          <div class="card"><h3>GRI</h3><p>El marco internacional de informes más extendido.</p><p style="margin-top:8px;color:var(--muted)">Cualquier organización</p></div>
+          <div class="card"><h3>ESRS</h3><p>Estándares europeos obligatorios con la CSRD.</p><p style="margin-top:8px;color:var(--muted)">Grandes empresas de la UE</p></div>
+          <div class="card" style="border-top-width:10px"><h3>VSME</h3><p>Voluntario y <b>simplificado</b>, recomendado por la Comisión en 2025.</p><p style="margin-top:8px;color:var(--muted)">Pymes, como la de tu proyecto</p></div>
+          <div class="card"><h3>SCI</h3><p>Emisiones de un software por unidad de uso (ISO/IEC 21031:2024).</p><p style="margin-top:8px;color:var(--muted)">Desarrollo de software</p></div>
+        </div>
+        <div class="ask" style="margin-top:24px"><p style="font-size:23px">Los grandes clientes piden datos de sostenibilidad a sus proveedores pymes: el <strong>VSME</strong> está pensado para responderles.</p></div>
+      </div>
+      <p class="fuente">Enlaces: <a href="https://www.globalreporting.org/standards/">GRI</a> · <a href="https://www.efrag.org/en/sustainability-reporting">ESRS</a> · <a href="https://eur-lex.europa.eu/eli/reco/2025/1710/oj">Recomendación (UE) 2025/1710 (VSME)</a> · <a href="https://sci.greensoftware.foundation/">SCI</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">6.3 · Indicadores ASG en una empresa TIC</div>
+      <h2>Ejemplos por perfil</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card"><span class="tag">ASIR</span><ul style="margin-top:8px"><li><b>A</b>: PUE, % renovable, t CO₂e de alcances 1 y 2, % de RAEE a gestor</li><li><b>S</b>: horas de formación, % de guardias compensadas</li><li><b>G</b>: horas para parchear vulnerabilidades críticas, auditorías superadas</li></ul></div>
+          <div class="card"><span class="tag">DAM / DAW</span><ul style="margin-top:8px"><li><b>A</b>: MB por página, g CO₂e por visita o SCI, horas de nube</li><li><b>S</b>: % de pantallas sin errores de accesibilidad, Lighthouse, % de mujeres</li><li><b>G</b>: vulnerabilidades críticas en dependencias, % de proyectos con revisión de privacidad</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">6.4 · Herramientas</div>
+      <h2>¿De dónde salen los datos?</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card"><span class="tag">ASIR</span><ul style="margin-top:8px"><li><b>Monitorización</b>: Zabbix, Prometheus y Grafana.</li><li><b>Energía</b>: contadores del CPD, SAI con medición, facturas.</li><li><b>Inventario</b>: gestión de activos para saber la edad de los equipos.</li></ul></div>
+          <div class="card"><span class="tag">DAM / DAW</span><ul style="margin-top:8px"><li><b>Lighthouse</b> en la integración continua.</li><li><b>SonarQube</b> y revisión de dependencias.</li><li><b>Website Carbon Calculator</b>.</li><li>Calculadoras de huella de los proveedores de nube.</li></ul></div>
+        </div>
+      </div>
+      <p class="fuente">Enlaces: <a href="https://developer.chrome.com/docs/lighthouse/overview/">Lighthouse</a> · <a href="https://www.websitecarbon.com/">Website Carbon Calculator</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>¿Es un buen indicador?</h2>
+      <div class="body">
+        <div class="grid g2" style="gap:16px">
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-help"/></svg></div><p style="font-size:23px">«Ser una empresa comprometida»</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-help"/></svg></div><p style="font-size:23px">«kWh consumidos por el CPD al mes»</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-help"/></svg></div><p style="font-size:23px">«Número de árboles plantados»</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-help"/></svg></div><p style="font-size:23px">«Mejorar la accesibilidad»</p></div>
+        </div>
+        <div class="ask" style="margin-top:26px"><p style="font-size:24px">Después, haz <strong>tres fichas de indicador</strong> para tu plan, una por dimensión (A, S y G).</p></div>
+      </div>
+      <p class="fuente">Para tu plan: apartado 8 (indicadores)</p>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 7. SEGUIMIENTO Y COMUNICACIÓN -->
+<!-- ============================================================ -->
+<section class="sec-seg" data-seccion="7. Seguimiento y comunicación">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #00689D 0%, #01385a 100%)">
+    <div class="frame cover">
+      <div class="num">7</div>
+      <h1>Seguimiento, mejora, comunicación e integración</h1>
+      <p>El plan no termina cuando se escribe: hay que comprobarlo, corregirlo, contarlo e integrarlo en el día a día.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-autorenew"/></svg></div>PDCA</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-file-document"/></svg></div>Informe</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-certificate"/></svg></div>Certificaciones ASG</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-bullhorn"/></svg></div>Comunicación</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-cash-multiple"/></svg></div>Inversores</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">7.1 · Seguimiento, evaluación y mejora</div>
+      <h2>El ciclo de mejora continua</h2>
+      <div class="body">
+        <div class="split">
+          <img src="../UD06/img/pdca.svg" alt="Ciclo PDCA: planificar, hacer, verificar y actuar alrededor del plan de sostenibilidad" style="width:100%;max-height:520px;display:block">
+          <div class="grid" style="gap:10px">
+            <div class="card soft"><p><b>Seguimiento</b>: medir los indicadores con su frecuencia.</p></div>
+            <div class="card soft"><p><b>Evaluación</b>: ¿vamos bien? ¿Por qué no?</p></div>
+            <div class="card soft"><p><b>Auditoría</b>: interna o externa, da credibilidad.</p></div>
+            <div class="card soft"><p><b>Mejora</b>: corregir y fijar nuevos objetivos.</p></div>
+            <p style="font-size:20px;margin-top:6px"><strong>No escondas lo que no se cumple</strong>: dilo, explica el motivo y propón medidas.</p>
+          </div>
+        </div>
+      </div>
+      <p class="fuente">Cada vuelta del ciclo suele ser un año del plan. Es el mismo ciclo de la ISO 14001</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>El calendario de seguimiento</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card"><span class="tag">1</span><p style="margin-top:8px">¿Con qué <b>frecuencia</b> se mide cada indicador?</p></div>
+          <div class="card"><span class="tag">2</span><p style="margin-top:8px">¿<b>Quién y cuándo</b> revisa los resultados?</p></div>
+          <div class="card"><span class="tag">3</span><p style="margin-top:8px">¿Qué <b>auditoría</b> harías y cada cuánto?</p></div>
+        </div>
+        <div class="grid g2" style="margin-top:22px">
+          <div class="card soft"><p style="font-size:20px"><b>ASIR</b>: paneles de Grafana con el PUE revisados cada mes en el comité.</p></div>
+          <div class="card soft"><p style="font-size:20px"><b>DAM/DAW</b>: pruebas de rendimiento y accesibilidad en cada despliegue.</p></div>
+        </div>
+      </div>
+      <p class="fuente">Para tu plan: apartado 10 (seguimiento)</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">7.2 · El informe de sostenibilidad</div>
+      <h2>¿Quién está obligado a publicarlo?</h2>
+      <div class="body">
+        <div class="grid compact" style="gap:12px !important">
+          <div class="card" style="display:flex;gap:16px;align-items:center;border-top:0;border-left:8px solid var(--acc)"><div class="badge sm"><svg class="ic"><use href="#i-bank"/></svg></div><p><b>Ley 11/2018</b> (España): grandes empresas, en general desde 250 trabajadores. <b>Estado de información no financiera</b>.</p></div>
+          <div class="card" style="display:flex;gap:16px;align-items:center;border-top:0;border-left:8px solid var(--acc)"><div class="badge sm"><svg class="ic"><use href="#i-star-circle-outline"/></svg></div><p><b>Directiva (UE) 2022/2464 (CSRD)</b>: informar con los <b>ESRS</b> y verificación externa.</p></div>
+          <div class="card" style="display:flex;gap:16px;align-items:center;border-top:0;border-left:8px solid var(--acc)"><div class="badge sm"><svg class="ic"><use href="#i-content-cut"/></svg></div><p><b>Directiva (UE) 2026/470 (Ómnibus I)</b>: reduce la CSRD a más de <b>1.000 trabajadores</b> y <b>450 M€</b>. Aplicable antes del 19 de marzo de 2027.</p></div>
+          <div class="card" style="display:flex;gap:16px;align-items:center;border-top:0;border-left:8px solid var(--acc)"><div class="badge sm"><svg class="ic"><use href="#i-hand-heart"/></svg></div><p><b>VSME</b>: ninguna obligación, estándar <b>voluntario</b> para pymes.</p></div>
+        </div>
+      </div>
+      <p class="fuente">Normativa: <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2018-17989">Ley 11/2018</a> · <a href="https://eur-lex.europa.eu/eli/dir/2022/2464/oj">Directiva 2022/2464</a> · <a href="https://eur-lex.europa.eu/eli/dir/2026/470/oj">Directiva 2026/470</a> · <a href="https://eur-lex.europa.eu/eli/reco/2025/1710/oj">Recomendación 2025/1710</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">7.2 · El informe de sostenibilidad</div>
+      <h2>El informe sale del plan</h2>
+      <div class="body">
+        <img src="../UD06/img/informe-estructura.svg" alt="Mensaje de la Dirección, la empresa, grupos de interés y materialidad, resultados, objetivos no cumplidos y próximos objetivos, con el apartado del plan de donde sale cada uno" style="max-height:560px;display:block;margin:0 auto">
+      </div>
+      <p class="fuente">Si el plan está completo, el informe breve es un resumen</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">7.3 · Certificaciones ASG</div>
+      <h2>Sellos que miran las tres dimensiones</h2>
+      <div class="body">
+        <div class="grid g5" style="gap:14px">
+          <div class="card"><h3>B Corp</h3><p>Impacto total en plantilla, clientes, comunidad y medio ambiente. Muy exigente.</p></div>
+          <div class="card"><h3>EcoVadis</h3><p>Puntuación de <b>proveedores</b> de grandes empresas.</p></div>
+          <div class="card"><h3>ISO 26000</h3><p>Guía de responsabilidad social. <b>No es certificable</b>.</p></div>
+          <div class="card"><h3>ISO 27001 y ENS</h3><p>Seguridad. El ENS, obligatorio para trabajar con la Administración.</p></div>
+          <div class="card"><h3>Código de la UE para CPD</h3><p>Eficiencia energética en centros de datos (ASIR).</p></div>
+        </div>
+        <p style="margin-top:22px">Revisa las dos certificaciones que elegiste en la 5.T1: ¿añades alguna ASG?</p>
+      </div>
+      <p class="fuente">Enlaces: <a href="https://www.bcorporation.net/es-es/">B Corp</a> · <a href="https://ecovadis.com/es/">EcoVadis</a> · <a href="https://www.iso.org/iso-26000-social-responsibility.html">ISO 26000</a> · <a href="https://ens.ccn.cni.es/es/que-es-el-ens">ENS</a> · <a href="https://e3p.jrc.ec.europa.eu/communities/data-centres-code-conduct">Código de Conducta para centros de datos</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">7.4 · Comunicación</div>
+      <h2>Datos verificables, no alegaciones genéricas</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card" style="border-top-color:#E5243B;text-align:center"><svg class="ic" style="width:44px;height:44px;fill:#E5243B"><use href="#i-close-circle"/></svg><p style="font-size:26px;margin-top:8px">«Somos una empresa verde»</p></div>
+          <div class="card" style="border-top-color:#3F7E44;text-align:center"><svg class="ic" style="width:44px;height:44px;fill:#3F7E44"><use href="#i-check-circle"/></svg><p style="font-size:26px;margin-top:8px">«Reducimos un 20 % el consumo del CPD en 2027»</p></div>
+        </div>
+        <div class="ask" style="margin-top:24px"><p style="font-size:24px">Desde el <strong>27 de septiembre de 2026</strong>, la UE prohíbe las alegaciones ambientales genéricas que no se puedan demostrar, como «ecológico» o «verde».</p></div>
+      </div>
+      <p class="fuente">Normativa: <a href="https://eur-lex.europa.eu/eli/dir/2024/825/oj">Directiva (UE) 2024/825</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>¿<i>Greenwashing</i> o dato?</h2>
+      <div class="body">
+        <div class="grid compact">
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-server"/></svg></div><p style="font-size:23px">«Somos un <i>hosting</i> 100 % ecológico».</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-lightning-bolt"/></svg></div><p style="font-size:23px">«En 2027 el 100 % de nuestra electricidad tuvo garantía de origen renovable».</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-cellphone"/></svg></div><p style="font-size:23px">«Nuestra app es sostenible».</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-web"/></svg></div><p style="font-size:23px">«Hemos reducido el peso de nuestra web de 4 MB a 0,9 MB».</p></div>
+        </div>
+        <p style="margin-top:14px;color:var(--muted)">Corrige las que no sean aceptables.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">7.4 · Comunicación e integración</div>
+      <h2>Contarlo a cada grupo e integrarlo en la cultura</h2>
+      <div class="body">
+        <div class="grid g4" style="gap:16px">
+          <div class="card"><h3><svg class="ic"><use href="#i-school"/></svg>Formación</h3><p>Toda la plantilla conoce el plan y su papel.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-target"/></svg>Objetivos</h3><p>En los objetivos de cada departamento.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-trophy"/></svg>Reconocer</h3><p>Los logros y las buenas ideas.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-account-group"/></svg>Comité</h3><p>Se reúne de forma periódica.</p></div>
+        </div>
+        <div class="ask" style="margin-top:24px"><p style="font-size:24px"><strong>Tu turno</strong>: plan de comunicación para tres grupos: qué, a quién, por qué canal y cada cuánto, con <strong>un dato verificable</strong> en cada mensaje.</p></div>
+      </div>
+      <p class="fuente">Usa los canales de tu matriz de poder e interés. Para tu plan: apartado 10 (comunicación e informe)</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">7.5 · Los inversores</div>
+      <h2>Inversión socialmente responsable</h2>
+      <div class="body">
+        <div class="grid g5" style="gap:14px">
+          <div class="card"><h3>Exclusión</h3><p>No invertir en ciertas actividades.</p></div>
+          <div class="card"><h3>Mejores de su clase</h3><p>Las de mejor puntuación ASG de cada sector.</p></div>
+          <div class="card"><h3>Integración ASG</h3><p>Datos ASG junto con las cuentas.</p></div>
+          <div class="card"><h3>Implicación</h3><p>Votar en la junta para pedir cambios.</p></div>
+          <div class="card"><h3>Impacto</h3><p>Impacto positivo medible y rentabilidad.</p></div>
+        </div>
+        <div class="grid g2" style="margin-top:20px">
+          <div class="card soft"><p style="font-size:20px"><b>Fondos «artículo 8» y «artículo 9»</b>: promueven características sostenibles o tienen la inversión sostenible como objetivo.</p></div>
+          <div class="card soft"><p style="font-size:20px"><b>Taxonomía europea</b>: qué actividad es ambientalmente sostenible.</p></div>
+        </div>
+      </div>
+      <p class="fuente">Normativa: <a href="https://eur-lex.europa.eu/eli/reg/2019/2088/oj">Reglamento (UE) 2019/2088</a> · <a href="https://eur-lex.europa.eu/eli/reg/2020/852/oj">Reglamento (UE) 2020/852</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">7.5 · Los inversores</div>
+      <h2>Calificaciones e índices de sostenibilidad</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card"><h3><svg class="ic"><use href="#i-star-half-full"/></svg>Agencias de calificación ASG</h3><p>MSCI, Sustainalytics, S&amp;P Global… Cada una usa su método: <b>la misma empresa puede recibir notas muy distintas</b>.</p><p style="margin-top:10px">Desde el 2 de julio de 2026 deben estar autorizadas y supervisadas por la ESMA y explicar sus métodos.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-chart-line"/></svg>Índices de sostenibilidad</h3><p><b>FTSE4Good</b> (y FTSE4Good IBEX) y <b>Dow Jones Sustainability Indices</b>.</p><p style="margin-top:10px">Estar en un índice mejora la reputación y atrae fondos. Si la información ASG empeora, se puede salir.</p></div>
+        </div>
+        <div class="ask" style="margin-top:22px"><p style="font-size:23px"><strong>¿Y una pyme?</strong> Bancos (préstamos verdes), fondos de capital riesgo y grandes clientes también piden datos ASG.</p></div>
+      </div>
+      <p class="fuente">Fuentes: <a href="https://eur-lex.europa.eu/eli/reg/2024/3005/oj">Reglamento (UE) 2024/3005</a> · <a href="https://www.lseg.com/en/ftse-russell/indices/ftse4good">FTSE4Good</a> · <a href="https://www.bolsasymercados.es/bme-exchange/es/Indices/Ibex/FTSE4Good-IBEX">FTSE4Good IBEX</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>Tu empresa ante un inversor</h2>
+      <div class="body">
+        <div class="ask"><p>Tu empresa busca financiación y se reúne con un fondo que aplica <strong>integración ASG</strong>.</p></div>
+        <div class="grid g2" style="margin-top:26px">
+          <div class="card"><span class="tag">1</span><p style="margin-top:8px">¿Qué <b>tres indicadores</b> de tu plan le enseñarías? ¿Por qué?</p></div>
+          <div class="card"><span class="tag">2</span><p style="margin-top:8px">¿Qué <b>riesgo ASG</b> detectaría un analista? ¿Qué medida de tu plan lo reduce?</p></div>
+        </div>
+      </div>
+      <p class="fuente">Para tu plan: apartado 10 (el informe breve debe responder a lo que preguntaría un inversor)</p>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- CIERRE -->
+<!-- ============================================================ -->
+<section class="sec-fin" data-seccion="Resumen">
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Resumen</div>
+      <h2>Ideas clave de la unidad</h2>
+      <div class="body">
+        <div class="grid compact" style="gap:8px !important">
+          <div class="card sec-pla sum"><div class="badge sm"><svg class="ic"><use href="#i-flag"/></svg></div><p>El plan forma parte de la <b>estrategia</b> y empieza por el <b>compromiso de la Dirección</b>, con recursos.</p></div>
+          <div class="card sec-dia sum"><div class="badge sm"><svg class="ic"><use href="#i-magnify"/></svg></div><p>El <b>diagnóstico</b> mide la situación en A, S y G y se resume en un <b>DAFO</b>.</p></div>
+          <div class="card sec-gru sum"><div class="badge sm"><svg class="ic"><use href="#i-account-group"/></svg></div><p>La matriz de <b>poder e interés</b> dice cómo dialogar con cada grupo.</p></div>
+          <div class="card sec-mat sum"><div class="badge sm"><svg class="ic"><use href="#i-chart-scatter-plot"/></svg></div><p>La <b>doble materialidad</b> elige los temas que tendrán objetivos.</p></div>
+          <div class="card sec-obj sum"><div class="badge sm"><svg class="ic"><use href="#i-target"/></svg></div><p>Objetivos <b>SMART</b>, con medidas y responsables (<b>RACI</b>).</p></div>
+          <div class="card sec-ind sum"><div class="badge sm"><svg class="ic"><use href="#i-gauge"/></svg></div><p>Cada objetivo, un <b>indicador</b> con línea base y valor objetivo.</p></div>
+          <div class="card sec-seg sum"><div class="badge sm"><svg class="ic"><use href="#i-autorenew"/></svg></div><p>Mejora continua (<b>PDCA</b>) y comunicación con <b>datos verificables</b>.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #8bc34a 0%, #2e7d32 100%)">
+    <div class="frame cover">
+      <div class="kicker" style="color:#f1f8e9">Y ahora…</div>
+      <h1>Tu plan de sostenibilidad</h1>
+      <p>En la tarea <b>6.T1</b> entregas el plan completo y lo presentas: en clase con preguntas (presencial) o en un vídeo de 3 minutos (semipresencial). Vale el <b>50 %</b> de la nota.</p>
+      <div class="chips" style="margin-top:30px;gap:10px">
+        <span class="chip" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.6)">1. Presentación</span>
+        <span class="chip" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.6)">2. Compromiso</span>
+        <span class="chip" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.6)">3. Diagnóstico</span>
+        <span class="chip" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.6)">4. Grupos de interés</span>
+        <span class="chip" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.6)">5. Materialidad</span>
+        <span class="chip" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.6)">6. Objetivos y medidas</span>
+        <span class="chip" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.6)">7. Responsabilidades</span>
+        <span class="chip" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.6)">8. Indicadores</span>
+        <span class="chip" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.6)">9. Normativa y certificaciones</span>
+        <span class="chip" style="background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.6)">10. Seguimiento, comunicación e informe</span>
+      </div>
+    </div>
+  </section>
+
+</section>
+</div>
+</div>
+
+<div id="pie"><i></i><span></span></div>
+<div id="ayuda"><kbd>←</kbd> <kbd>→</kbd> avanzar · <kbd>Esc</kbd> vista general</div>
+
+<script src="../reveal/dist/reveal.js"></script>
+<script src="../reveal/plugin/zoom/zoom.js"></script>
+<script src="../reveal/plugin/notes/notes.js"></script>
+<script>
+  // Fuera de la vista general: solo ← y → (recorren todas las diapositivas en orden).
+  // En la vista general (Esc): los cursores se mueven por la cuadrícula
+  // (← → entre secciones, ↑ ↓ dentro de cada sección).
+  const enVista = (dentro, fuera) => () => Reveal.isOverview() ? dentro() : fuera && fuera();
+
+  Reveal.initialize({
+    width: 1280,
+    height: 720,
+    margin: 0.03,
+    center: false,
+    hash: true,
+    controls: true,
+    controlsTutorial: false,
+    progress: true,
+    slideNumber: 'c/t',
+    navigationMode: 'linear',
+    transition: 'slide',
+    backgroundTransition: 'fade',
+    keyboard: {
+      37: enVista(() => Reveal.left(), () => Reveal.prev()),   // ←
+      39: enVista(() => Reveal.right(), () => Reveal.next()),  // →
+      38: enVista(() => Reveal.up()),                          // ↑
+      40: enVista(() => Reveal.down())                         // ↓
+    },
+    plugins: [RevealZoom, RevealNotes]
+  });
+
+  // Pie con el nombre y el color de la sección actual
+  const pie = document.getElementById('pie');
+  function actualizaPie() {
+    const slide = Reveal.getCurrentSlide();
+    if (!slide) return;
+    const seccion = slide.closest('section[data-seccion]');
+    if (!seccion) return;
+    pie.querySelector('span').textContent = 'UD6 · ' + seccion.dataset.seccion;
+    pie.querySelector('i').style.background = getComputedStyle(seccion).getPropertyValue('--acc');
+  }
+  Reveal.on('ready', actualizaPie);
+  Reveal.on('slidechanged', actualizaPie);
+</script>
+</body>
+</html>

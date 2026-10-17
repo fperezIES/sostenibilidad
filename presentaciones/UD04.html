@@ -1,0 +1,1266 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UD4 · Economía verde y circular</title>
+<link rel="icon" type="image/png" href="../img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="../reveal/dist/reveal.css">
+<link rel="stylesheet" href="../reveal/dist/theme/white.css" id="theme">
+<style>
+/* Colores del sitio (Material: light green / green) y de los ODS para cada sección */
+:root {
+  --g900: #1b5e20;
+  --g800: #2e7d32;
+  --g500: #4caf50;
+  --lg500: #8bc34a;
+  --lg100: #dcedc8;
+  --lg50: #f1f8e9;
+  --ink: #263238;
+  --muted: #607d8b;
+  --acc: var(--g800);
+  --r-background-color: #ffffff;
+  --r-main-font: Roboto, Helvetica, Arial, sans-serif;
+  --r-heading-font: Roboto, Helvetica, Arial, sans-serif;
+  --r-main-color: var(--ink);
+  --r-heading-color: var(--ink);
+  --r-link-color: var(--g800);
+  --r-link-color-hover: var(--g500);
+  --r-heading-text-transform: none;
+  --r-heading-font-weight: 700;
+  --r-main-font-size: 30px;
+}
+body { background: #ffffff; }
+.sec-ini { --acc: #2e7d32; }
+.sec-lin { --acc: #BF8B2E; }   /* ODS 12 */
+.sec-ver { --acc: #A21942; }   /* ODS 8 */
+.sec-cir { --acc: #56C02B; }   /* ODS 15 */
+.sec-ben { --acc: #3F7E44; }   /* ODS 13 */
+.sec-acv { --acc: #00689D; }   /* ODS 16 */
+.sec-eco { --acc: #FD6925; }   /* ODS 9 */
+.sec-fin { --acc: #2e7d32; }
+
+.reveal .slides { text-align: left; }
+.reveal .controls { color: var(--g800); }
+.reveal .progress { color: var(--lg500); height: 6px; }
+.reveal .slide-number { background: transparent; color: var(--muted); font: 500 16px Roboto, sans-serif; right: 120px; bottom: 14px; }
+
+/* Cada diapositiva tiene un marco de 1280×720 */
+.frame { height: 720px; box-sizing: border-box; padding: 34px 56px 52px; display: flex; flex-direction: column; position: relative; }
+.frame > .body { flex: 1; display: flex; flex-direction: column; justify-content: center; min-height: 0; }
+.kicker { font: 700 17px Roboto, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--acc); margin-bottom: 6px; }
+.reveal h2 { font-size: 46px; margin: 0 0 18px; padding-left: 18px; border-left: 10px solid var(--acc); line-height: 1.15; }
+.reveal h3 { font-size: 26px; margin: 0 0 8px; line-height: 1.2; }
+.reveal p, .reveal li { font-size: 24px; line-height: 1.4; }
+.reveal ul { display: block; margin: 0 0 0 1em; }
+.reveal li + li { margin-top: 6px; }
+.reveal strong { color: var(--acc); }
+.lead { font-size: 28px !important; color: var(--ink); margin: 0 0 18px; }
+.fuente { position: absolute; left: 56px; right: 56px; bottom: 14px; margin: 0; font-size: 15px !important; color: var(--muted); line-height: 1.3 !important; }
+.fuente a { color: var(--muted) !important; text-decoration: underline; }
+
+/* Rejillas y tarjetas */
+.grid { display: grid; gap: 22px; }
+.g2 { grid-template-columns: repeat(2, 1fr); }
+.g3 { grid-template-columns: repeat(3, 1fr); }
+.g4 { grid-template-columns: repeat(4, 1fr); }
+.g5 { grid-template-columns: repeat(5, 1fr); }
+.split { display: grid; grid-template-columns: 1.05fr .95fr; gap: 34px; align-items: center; }
+.split.wide-img { grid-template-columns: .9fr 1.1fr; }
+.card { background: #fff; border-radius: 16px; padding: 18px 20px; box-shadow: 0 6px 20px rgba(27, 94, 32, .13); border-top: 6px solid var(--acc); }
+.card p, .card li { font-size: 20px; margin: 0; }
+.card h3 { display: flex; align-items: center; gap: 10px; font-size: 23px; }
+.card.soft { background: var(--lg50); box-shadow: none; }
+.card .ic { width: 30px; height: 30px; fill: var(--acc); flex: none; }
+
+/* Iconos */
+.ic { width: 1em; height: 1em; fill: currentColor; vertical-align: -0.12em; }
+.badge { width: 72px; height: 72px; border-radius: 50%; background: var(--acc); display: grid; place-items: center; box-shadow: 0 4px 12px rgba(0,0,0,.15); border: 3px solid #fff; flex: none; }
+.badge .ic { width: 40px; height: 40px; fill: #fff; }
+.badge.sm { width: 54px; height: 54px; }
+.badge.sm .ic { width: 30px; height: 30px; }
+
+/* Datos destacados */
+.stat { text-align: center; }
+.stat .num { font-size: 76px; font-weight: 900; color: var(--acc); line-height: 1; letter-spacing: -1px; }
+.stat .num small { font-size: 40px; font-weight: 700; }
+.stat .lbl { font-size: 21px; margin-top: 8px; color: var(--ink); line-height: 1.3; }
+
+/* Imágenes */
+.im { display: block; margin: 0 auto; max-width: 100%; border-radius: 14px; box-shadow: 0 6px 20px rgba(0,0,0,.14); object-fit: contain; }
+.cap { font-size: 17px !important; color: var(--muted); text-align: center; margin: 10px 0 0; }
+
+/* Chips */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0; }
+.chip { background: var(--lg50); border: 2px solid var(--acc); color: var(--ink); border-radius: 999px; padding: 6px 16px; font-size: 20px; font-weight: 500; }
+
+/* Portadas de sección */
+.cover { justify-content: center; color: #fff; padding: 56px 80px; }
+.cover .num { font-size: 120px; font-weight: 900; line-height: 1; opacity: .35; }
+.cover h1 { color: #fff; font-size: 70px; margin: 0 0 18px; line-height: 1.08; text-align: left; }
+.cover p { color: #fff; font-size: 28px; max-width: 900px; margin: 0; opacity: .95; }
+.cover .icons { display: flex; gap: 22px; margin-top: 38px; }
+.cover .icons .badge { background: rgba(255,255,255,.18); border: 2px solid rgba(255,255,255,.6); box-shadow: none; }
+.cover .icons span { display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 19px; font-weight: 500; width: 150px; text-align: center; }
+
+/* Pasos (flujo) */
+.steps { display: flex; align-items: stretch; gap: 0; }
+.steps .card { flex: 1; }
+.steps .arrow { display: grid; place-items: center; width: 48px; flex: none; }
+.steps .arrow .ic { width: 40px; height: 40px; fill: var(--acc); }
+
+/* Barras */
+.bars { display: flex; flex-direction: column; gap: 20px; }
+.bar-row { display: grid; grid-template-columns: 130px 1fr; align-items: center; gap: 16px; font-size: 22px; }
+.bar { height: 58px; border-radius: 10px; background: var(--acc); color: #fff; display: flex; align-items: center; padding: 0 18px; font-weight: 700; font-size: 24px; box-sizing: border-box; white-space: nowrap; }
+.bar.proj { background: repeating-linear-gradient(135deg, var(--acc) 0 14px, color-mix(in srgb, var(--acc) 75%, #fff) 14px 28px); }
+
+/* Anillo de porcentaje */
+.ring { width: 190px; height: 190px; border-radius: 50%; margin: 0 auto; display: grid; place-items: center;
+  background: conic-gradient(var(--acc) calc(var(--p) * 1%), #e0e0e0 0); }
+.ring span { width: 140px; height: 140px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 40px; font-weight: 900; color: var(--acc); }
+
+/* Medidas: qué hacer + indicadores */
+.measure { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.measure .todo { display: flex; flex-direction: column; gap: 14px; }
+.measure .todo .card { display: flex; gap: 14px; align-items: flex-start; border-top: 0; border-left: 6px solid var(--acc); }
+.measure .todo .card .badge { margin-top: 2px; }
+.ind h3 { font-size: 22px; margin: 0 0 6px; color: var(--acc); }
+.ind ul { margin: 0 0 14px 1em; }
+.ind li { font-size: 20px; }
+.tag { display: table; font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 3px 10px; border-radius: 6px; background: var(--acc); color: #fff; margin-bottom: 6px; }
+.tag.alt { background: #fff; color: var(--acc); border: 2px solid var(--acc); }
+
+/* Pregunta para la clase */
+.ask { background: var(--lg50); border-radius: 20px; padding: 30px 36px; border-left: 12px solid var(--acc); }
+.ask p { font-size: 30px; margin: 0; }
+
+/* Pie con la sección actual */
+#pie { position: fixed; left: 22px; bottom: 12px; z-index: 30; font: 500 15px Roboto, sans-serif; color: var(--muted); display: flex; align-items: center; gap: 8px; pointer-events: none; transition: opacity .3s; }
+#pie i { width: 12px; height: 12px; border-radius: 3px; background: var(--g800); display: inline-block; }
+.is-cover #pie { opacity: 0; }
+#ayuda { position: fixed; right: 190px; bottom: 12px; z-index: 30; font: 400 14px Roboto, sans-serif; color: var(--muted); pointer-events: none; }
+#ayuda kbd { border: 1px solid #b0bec5; border-radius: 4px; padding: 0 5px; font-family: inherit; background: #fff; }
+.is-cover #ayuda kbd { background: transparent; }
+.is-cover #ayuda, .is-cover .slide-number { color: rgba(255,255,255,.85) !important; }
+.reveal.overview .frame { background: #fff; }
+.reveal.overview .cover { background: var(--acc); }
+
+/* Cuadrados con el número y el color oficial de cada ODS */
+.ods { display: inline-grid; place-items: center; min-width: 48px; height: 48px; padding: 0 8px; box-sizing: border-box; border-radius: 6px; color: #fff; font-weight: 900; font-size: 22px; flex: none; }
+.ods.mini { min-width: 30px; height: 30px; font-size: 16px; padding: 0 5px; border-radius: 4px; margin-right: 4px; vertical-align: middle; }
+.o1 { background: #E5243B; } .o2 { background: #DDA63A; } .o3 { background: #4C9F38; } .o4 { background: #C5192D; }
+.o5 { background: #FF3A21; } .o6 { background: #26BDE2; } .o7 { background: #FCC30B; } .o8 { background: #A21942; }
+.o9 { background: #FD6925; } .o10 { background: #DD1367; } .o11 { background: #FD9D24; } .o12 { background: #BF8B2E; }
+.o13 { background: #3F7E44; } .o14 { background: #0A97D9; } .o15 { background: #56C02B; } .o16 { background: #00689D; }
+.o17 { background: #19486A; }
+
+/* Fichas de ODS: icono oficial + dato + acción */
+.odsgrid { gap: 16px; }
+.odsc { display: flex; gap: 14px; align-items: flex-start; border-top: 0; padding: 14px 16px; }
+.odsc img { width: 84px; height: 84px; border-radius: 6px; flex: none; margin: 0; }
+.odsc h3 { font-size: 21px; margin-bottom: 4px; }
+.odsc p { font-size: 17px; }
+.odsc .dato { font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+.g2.odsgrid .odsc img { width: 110px; height: 110px; }
+.g2.odsgrid .odsc p { font-size: 20px; }
+.g2.odsgrid .odsc h3 { font-size: 24px; }
+
+/* Tablas de tres columnas (riesgos y oportunidades, sinergias y conflictos) */
+.ro { display: grid; grid-template-columns: 130px 1fr 1fr; gap: 10px 22px; align-items: center; }
+.ro2 { grid-template-columns: 230px 1fr 1fr; }
+.ro p { font-size: 20px; margin: 0; padding: 10px 14px; background: var(--lg50); border-radius: 10px; height: 100%; box-sizing: border-box; display: flex; align-items: center; flex-wrap: wrap; gap: 4px; }
+.ro-h { font-weight: 700; font-size: 20px; color: var(--acc); display: flex; align-items: center; gap: 8px; }
+.ro-h .ic { fill: currentColor; }
+
+/* Resumen */
+.sum { display: flex; gap: 16px; align-items: center; border-top: 0; border-left: 8px solid var(--acc); padding: 14px 20px; }
+.sum p { font-size: 23px; }
+
+.is-portada #pie { opacity: 0; }
+/* Listas de casos más compactas */
+.compact { gap: 10px !important; }
+.compact .card { padding: 8px 16px; }
+.compact .badge.sm { width: 44px; height: 44px; }
+.compact .badge.sm .ic { width: 24px; height: 24px; }
+.reveal code { font-size: .9em; background: #eceff1; padding: 1px 6px; border-radius: 4px; }
+</style>
+</head>
+
+<body>
+<!-- ICONOS: generados con img/src/gen_iconos.py (Material Design Icons, licencia Apache 2.0) -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="i-account-group" viewBox="0 0 24 24"><path d="M12 5.5A3.5 3.5 0 0 1 15.5 9a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8.5 9 3.5 3.5 0 0 1 12 5.5M5 8c.56 0 1.08.15 1.53.42-.15 1.43.27 2.85 1.13 3.96C7.16 13.34 6.16 14 5 14a3 3 0 0 1-3-3 3 3 0 0 1 3-3m14 0a3 3 0 0 1 3 3 3 3 0 0 1-3 3c-1.16 0-2.16-.66-2.66-1.62a5.54 5.54 0 0 0 1.13-3.96c.45-.27.97-.42 1.53-.42M5.5 18.25c0-2.07 2.91-3.75 6.5-3.75s6.5 1.68 6.5 3.75V20h-13zM0 20v-1.5c0-1.39 1.89-2.56 4.45-2.9-.59.68-.95 1.62-.95 2.65V20zm24 0h-3.5v-1.75c0-1.03-.36-1.97-.95-2.65 2.56.34 4.45 1.51 4.45 2.9z"/></symbol>
+<symbol id="i-account-hard-hat" viewBox="0 0 24 24"><path d="M12 15c-4.42 0-8 1.79-8 4v2h16v-2c0-2.21-3.58-4-8-4M8 9a4 4 0 0 0 4 4 4 4 0 0 0 4-4m-4.5-7c-.3 0-.5.21-.5.5v3h-1V3s-2.25.86-2.25 3.75c0 0-.75.14-.75 1.25h10c-.05-1.11-.75-1.25-.75-1.25C16.25 3.86 14 3 14 3v2.5h-1v-3c0-.29-.19-.5-.5-.5z"/></symbol>
+<symbol id="i-archive" viewBox="0 0 24 24"><path d="M3 3h18v4H3zm1 5h16v13H4zm5.5 3a.5.5 0 0 0-.5.5V13h6v-1.5a.5.5 0 0 0-.5-.5z"/></symbol>
+<symbol id="i-arrow-right-bold" viewBox="0 0 24 24"><path d="M4 15V9h8V4.16L19.84 12 12 19.84V15z"/></symbol>
+<symbol id="i-arrow-right-bold-box" viewBox="0 0 24 24"><path d="M3 19V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2m14-7-5-5v3H8v4h4v3z"/></symbol>
+<symbol id="i-autorenew" viewBox="0 0 24 24"><path d="M12 6v3l4-4-4-4v3a8 8 0 0 0-8 8c0 1.57.46 3.03 1.24 4.26L6.7 14.8A5.9 5.9 0 0 1 6 12a6 6 0 0 1 6-6m6.76 1.74L17.3 9.2c.44.84.7 1.8.7 2.8a6 6 0 0 1-6 6v-3l-4 4 4 4v-3a8 8 0 0 0 8-8c0-1.57-.46-3.03-1.24-4.26"/></symbol>
+<symbol id="i-bank" viewBox="0 0 24 24"><path d="M11.5 1 2 6v2h19V6m-5 4v7h3v-7M2 22h19v-3H2m8-9v7h3v-7m-9 0v7h3v-7z"/></symbol>
+<symbol id="i-battery-alert" viewBox="0 0 24 24"><path d="M13 14h-2V8h2m0 10h-2v-2h2m3.7-12H15V2H9v2H7.3C6.6 4 6 4.6 6 5.3v15.3c0 .8.6 1.4 1.3 1.4h9.3c.7 0 1.3-.6 1.3-1.3V5.3c.1-.7-.5-1.3-1.2-1.3"/></symbol>
+<symbol id="i-battery-sync" viewBox="0 0 24 24"><path d="M13.54 22H7.33C6.6 22 6 21.4 6 20.67V5.33C6 4.6 6.6 4 7.33 4H9V2h6v2h1.67C17.4 4 18 4.6 18 5.33V12c-3.31 0-6 2.69-6 6 0 1.54.58 2.94 1.54 4M18 13l2.25 2.25L18 17.5V16c-1.85 0-3.06 1.96-2.24 3.62l-1.09 1.09c-1.76-2.66.14-6.21 3.33-6.21zm0 11-2.25-2.25L18 19.5V21c1.85 0 3.06-1.96 2.24-3.62l1.09-1.09c1.76 2.66-.14 6.21-3.33 6.21z"/></symbol>
+<symbol id="i-butterfly" viewBox="0 0 24 24"><path d="M13 21h-2V6L9.03 3.97 10 3l2 2 2-2 1 1-2 2zM7 6a5.002 5.002 0 0 0-3 9v2c0 2.21 1.79 4 4 4 .72 0 1.39-.19 1.97-.5l.03-.04V7c-.84-.63-1.87-1-3-1m-.5 6.5L5 11l1.5-1.5L8 11zM22 11c0-2.76-2.24-5-5-5-1.12 0-2.15.37-3 1v13.46c.59.35 1.27.54 2 .54 2.21 0 4-1.79 4-4v-2c1.21-.91 2-2.36 2-4m-4.5 1.5L16 11l1.5-1.5L19 11z"/></symbol>
+<symbol id="i-cash" viewBox="0 0 24 24"><path d="M3 6h18v12H3zm9 3a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3M7 8a2 2 0 0 1-2 2v4a2 2 0 0 1 2 2h10a2 2 0 0 1 2-2v-4a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="i-cellphone" viewBox="0 0 24 24"><path d="M17 19H7V5h10m0-4H7c-1.11 0-2 .89-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2"/></symbol>
+<symbol id="i-cellphone-check" viewBox="0 0 24 24"><path d="M14.54 23H7a2 2 0 0 1-2-2V3c0-1.11.89-2 2-2h10a2 2 0 0 1 2 2v10c-.7 0-1.37.13-2 .35V5H7v14h6c0 1.54.58 2.94 1.54 4m3.21-.84-2.75-3L16.16 18l1.59 1.59L21.34 16l1.16 1.41z"/></symbol>
+<symbol id="i-cellphone-cog" viewBox="0 0 24 24"><path d="M9.82 12.5c.02-.17.04-.33.04-.5s-.02-.33-.04-.5l1.08-.81c.1-.07.1-.19.06-.32L9.93 8.64c-.06-.11-.2-.14-.31-.11l-1.28.5c-.27-.2-.56-.36-.87-.49l-.2-1.33c0-.12-.11-.21-.24-.21H5c-.15 0-.26.09-.28.21L4.5 8.53c-.29.12-.58.3-.85.47l-1.28-.5c-.12-.03-.25 0-.31.13l-1.03 1.73c-.06.14-.03.25.07.33l1.08.81c-.02.17-.03.34-.03.5 0 .17.02.33.04.5l-1.09.82c-.1.07-.1.21-.06.32l1.03 1.73c.06.13.2.13.31.13l1.28-.5c.27.18.56.34.87.47l.2 1.32c.01.12.12.21.27.21h2.04c.13 0 .24-.09.25-.21l.21-1.32c.3-.12.59-.3.86-.47l1.28.5c.12.03.25 0 .31-.13L11 13.64c.04-.11 0-.24-.08-.32zM6 13.75c-1 0-1.8-.78-1.8-1.75S5 10.25 6 10.25s1.8.78 1.8 1.75S7 13.75 6 13.75M17 1H7a2 2 0 0 0-2 2v3h2V4h10v16H7v-2H5v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2"/></symbol>
+<symbol id="i-chart-line" viewBox="0 0 24 24"><path d="m16 11.78 4.24-7.33 1.73 1-5.23 9.05-6.51-3.75L5.46 19H22v2H2V3h2v14.54L9.5 8z"/></symbol>
+<symbol id="i-chip" viewBox="0 0 24 24"><path d="M6 4h12v1h3v2h-3v2h3v2h-3v2h3v2h-3v2h3v2h-3v1H6v-1H3v-2h3v-2H3v-2h3v-2H3V9h3V7H3V5h3zm5 11v3h1v-3zm2 0v3h1v-3zm2 0v3h1v-3z"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M6.5 20q-2.28 0-3.89-1.57Q1 16.85 1 14.58q0-1.95 1.17-3.48 1.18-1.53 3.08-1.95.63-2.3 2.5-3.72Q9.63 4 12 4q2.93 0 4.96 2.04Q19 8.07 19 11q1.73.2 2.86 1.5 1.14 1.28 1.14 3 0 1.88-1.31 3.19T18.5 20Z"/></symbol>
+<symbol id="i-code-braces" viewBox="0 0 24 24"><path d="M8 3a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2H3v2h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h2v-2H8v-5a2 2 0 0 0-2-2 2 2 0 0 0 2-2V5h2V3m6 0a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1v2h-1a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2v-2h2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5h-2V3z"/></symbol>
+<symbol id="i-code-tags" viewBox="0 0 24 24"><path d="m14.6 16.6 4.6-4.6-4.6-4.6L16 6l6 6-6 6zm-5.2 0L4.8 12l4.6-4.6L8 6l-6 6 6 6z"/></symbol>
+<symbol id="i-cog" viewBox="0 0 24 24"><path d="M12 15.5A3.5 3.5 0 0 1 8.5 12 3.5 3.5 0 0 1 12 8.5a3.5 3.5 0 0 1 3.5 3.5 3.5 3.5 0 0 1-3.5 3.5m7.43-2.53c.04-.32.07-.64.07-.97s-.03-.66-.07-1l2.11-1.63c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.31-.61-.22l-2.49 1c-.52-.39-1.06-.73-1.69-.98l-.37-2.65A.506.506 0 0 0 14 2h-4c-.25 0-.46.18-.5.42l-.37 2.65c-.63.25-1.17.59-1.69.98l-2.49-1c-.22-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64L4.57 11c-.04.34-.07.67-.07 1s.03.65.07.97l-2.11 1.66c-.19.15-.25.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1.01c.52.4 1.06.74 1.69.99l.37 2.65c.04.24.25.42.5.42h4c.25 0 .46-.18.5-.42l.37-2.65c.63-.26 1.17-.59 1.69-.99l2.49 1.01c.22.08.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64z"/></symbol>
+<symbol id="i-delete" viewBox="0 0 24 24"><path d="M19 4h-3.5l-1-1h-5l-1 1H5v2h14M6 19a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7H6z"/></symbol>
+<symbol id="i-delete-variant" viewBox="0 0 24 24"><path d="M21.03 3 18 20.31c-.17.96-1 1.69-2 1.69H8c-1 0-1.83-.73-2-1.69L2.97 3zM5.36 5 8 20h8l2.64-15zM9 18v-4h4v4zm4-4.82L9.82 10 13 6.82 16.18 10z"/></symbol>
+<symbol id="i-diamond-stone" viewBox="0 0 24 24"><path d="M16 9h3l-5 7m-4-7h4l-2 8M5 9h3l2 7m5-12h2l2 3h-3m-5-3h2l1 3h-4M7 4h2L8 7H5m1-5L2 8l10 14L22 8l-4-6z"/></symbol>
+<symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M20.57 14.86 22 13.43 20.57 12 17 15.57 8.43 7 12 3.43 10.57 2 9.14 3.43 7.71 2 5.57 4.14 4.14 2.71 2.71 4.14l1.43 1.43L2 7.71l1.43 1.43L2 10.57 3.43 12 7 8.43 15.57 17 12 20.57 13.43 22l1.43-1.43L16.29 22l2.14-2.14 1.43 1.43 1.43-1.43-1.43-1.43L22 16.29z"/></symbol>
+<symbol id="i-earth" viewBox="0 0 24 24"><path d="M17.9 17.39c-.26-.8-1.01-1.39-1.9-1.39h-1v-3a1 1 0 0 0-1-1H8v-2h2a1 1 0 0 0 1-1V7h2a2 2 0 0 0 2-2v-.41a7.984 7.984 0 0 1 2.9 12.8M11 19.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.22.21-1.79L9 15v1a2 2 0 0 0 2 2m1-16A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></symbol>
+<symbol id="i-factory" viewBox="0 0 24 24"><path d="M4 18v2h4v-2zm0-4v2h10v-2zm6 4v2h4v-2zm6-4v2h4v-2zm0 4v2h4v-2zM2 22V8l5 4V8l5 4V8l5 4 1-10h3l1 10v10z"/></symbol>
+<symbol id="i-fire" viewBox="0 0 24 24"><path d="M17.66 11.2c-.23-.3-.51-.56-.77-.82-.67-.6-1.43-1.03-2.07-1.66C13.33 7.26 13 4.85 13.95 3c-.95.23-1.78.75-2.49 1.32-2.59 2.08-3.61 5.75-2.39 8.9.04.1.08.2.08.33 0 .22-.15.42-.35.5-.23.1-.47.04-.66-.12a.6.6 0 0 1-.14-.17c-1.13-1.43-1.31-3.48-.55-5.12C5.78 10 4.87 12.3 5 14.47c.06.5.12 1 .29 1.5.14.6.41 1.2.71 1.73 1.08 1.73 2.95 2.97 4.96 3.22 2.14.27 4.43-.12 6.07-1.6 1.83-1.66 2.47-4.32 1.53-6.6l-.13-.26c-.21-.46-.77-1.26-.77-1.26m-3.16 6.3c-.28.24-.74.5-1.1.6-1.12.4-2.24-.16-2.9-.82 1.19-.28 1.9-1.16 2.11-2.05.17-.8-.15-1.46-.28-2.23-.12-.74-.1-1.37.17-2.06.19.38.39.76.63 1.06.77 1 1.98 1.44 2.24 2.8.04.14.06.28.06.43.03.82-.33 1.72-.93 2.27"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24"><path d="M6 22a3 3 0 0 1-3-3c0-.6.18-1.16.5-1.63L9 7.81V6a1 1 0 0 1-1-1V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1v1.81l5.5 9.56c.32.47.5 1.03.5 1.63a3 3 0 0 1-3 3zm-1-3a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1c0-.21-.07-.41-.18-.57l-2.29-3.96L14 17l-5.07-5.07-3.75 6.5c-.11.16-.18.36-.18.57m8-9a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></symbol>
+<symbol id="i-function-variant" viewBox="0 0 24 24"><path d="M12.42 5.29c-1.1-.1-2.07.71-2.17 1.82L10 10h2.82v2h-3l-.44 5.07A4.001 4.001 0 0 1 2 18.83l1.5-1.5c.33 1.05 1.46 1.64 2.5 1.3.78-.24 1.33-.93 1.4-1.74L7.82 12h-3v-2H8l.27-3.07a4.01 4.01 0 0 1 4.33-3.65c1.26.11 2.4.81 3.06 1.89l-1.5 1.5c-.25-.77-.93-1.31-1.74-1.38M22 13.65l-1.41-1.41-2.83 2.83-2.83-2.83-1.43 1.41 2.85 2.85-2.85 2.81 1.43 1.41 2.83-2.83 2.83 2.83L22 19.31l-2.83-2.81z"/></symbol>
+<symbol id="i-gauge" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 2a8 8 0 0 1 8 8c0 2.4-1 4.5-2.7 6-1.4-1.3-3.3-2-5.3-2s-3.8.7-5.3 2C5 16.5 4 14.4 4 12a8 8 0 0 1 8-8m2 1.89c-.38.01-.74.26-.9.65l-1.29 3.23-.1.23c-.71.13-1.3.6-1.57 1.26-.41 1.03.09 2.19 1.12 2.6s2.19-.09 2.6-1.12c.26-.66.14-1.42-.29-1.98l.1-.26 1.29-3.21.01-.03c.2-.51-.05-1.09-.56-1.3-.13-.05-.26-.07-.41-.07M10 6a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1M7 9a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m10 0a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></symbol>
+<symbol id="i-gavel" viewBox="0 0 24 24"><path d="m2.3 20.28 9.6-9.6-1.4-1.42-.72.71a.996.996 0 0 1-1.41 0l-.71-.71a.996.996 0 0 1 0-1.41l5.66-5.66a.996.996 0 0 1 1.41 0l.71.71c.39.39.39 1.02 0 1.41l-.71.69 1.42 1.43a.996.996 0 0 1 1.41 0c.39.39.39 1.03 0 1.42l1.41 1.41.71-.71c.39-.39 1.03-.39 1.42 0l.7.71c.39.39.39 1.03 0 1.42l-5.65 5.65c-.39.39-1.03.39-1.42 0l-.7-.7a.99.99 0 0 1 0-1.42l.7-.71-1.41-1.41-9.61 9.61a.996.996 0 0 1-1.41 0c-.39-.39-.39-1.03 0-1.42M20 19a2 2 0 0 1 2 2v1H12v-1a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="i-help-circle" viewBox="0 0 24 24"><path d="m15.07 11.25-.9.92C13.45 12.89 13 13.5 13 15h-2v-.5c0-1.11.45-2.11 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41a2 2 0 0 0-2-2 2 2 0 0 0-2 2H8a4 4 0 0 1 4-4 4 4 0 0 1 4 4 3.2 3.2 0 0 1-.93 2.25M13 19h-2v-2h2M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10c0-5.53-4.5-10-10-10"/></symbol>
+<symbol id="i-lan" viewBox="0 0 24 24"><path d="M10 2c-1.11 0-2 .89-2 2v3c0 1.11.89 2 2 2h1v2H2v2h4v2H5c-1.11 0-2 .89-2 2v3c0 1.11.89 2 2 2h4c1.11 0 2-.89 2-2v-3c0-1.11-.89-2-2-2H8v-2h8v2h-1c-1.11 0-2 .89-2 2v3c0 1.11.89 2 2 2h4c1.11 0 2-.89 2-2v-3c0-1.11-.89-2-2-2h-1v-2h4v-2h-9V9h1c1.11 0 2-.89 2-2V4c0-1.11-.89-2-2-2zm0 2h4v3h-4zM5 17h4v3H5zm10 0h4v3h-4z"/></symbol>
+<symbol id="i-laptop" viewBox="0 0 24 24"><path d="M4 6h16v10H4m16 2a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4c-1.11 0-2 .89-2 2v10a2 2 0 0 0 2 2H0v2h24v-2z"/></symbol>
+<symbol id="i-layers-triple" viewBox="0 0 24 24"><path d="M12 0 3 7l1.63 1.27L12 14l7.36-5.73L21 7zm7.37 10.73L12 16.47l-7.38-5.73L3 12l9 7 9-7zm0 5L12 21.47l-7.38-5.73L3 17l9 7 9-7z"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8"/></symbol>
+<symbol id="i-magnify" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></symbol>
+<symbol id="i-map-marker-path" viewBox="0 0 24 24"><path d="M18 15a3 3 0 0 1 3 3 3 3 0 0 1-3 3 2.99 2.99 0 0 1-2.83-2H14v-2h1.17c.41-1.17 1.52-2 2.83-2m0 2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m0-9a1.43 1.43 0 0 0 1.43-1.43 1.43 1.43 0 1 0-2.86 0A1.43 1.43 0 0 0 18 8m0-5.43a4 4 0 0 1 4 4C22 9.56 18 14 18 14s-4-4.44-4-7.43a4 4 0 0 1 4-4M8.83 17H10v2H8.83A2.99 2.99 0 0 1 6 21a3 3 0 0 1-3-3c0-1.31.83-2.42 2-2.83V14h2v1.17c.85.3 1.53.98 1.83 1.83M6 17a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1M6 3a3 3 0 0 1 3 3c0 1.31-.83 2.42-2 2.83V10H5V8.83A2.99 2.99 0 0 1 3 6a3 3 0 0 1 3-3m0 2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m5 14v-2h2v2zm-4-6H5v-2h2z"/></symbol>
+<symbol id="i-memory" viewBox="0 0 24 24"><path d="M17 17H7V7h10m4 4V9h-2V7a2 2 0 0 0-2-2h-2V3h-2v2h-2V3H9v2H7c-1.11 0-2 .89-2 2v2H3v2h2v2H3v2h2v2a2 2 0 0 0 2 2h2v2h2v-2h2v2h2v-2h2a2 2 0 0 0 2-2v-2h2v-2h-2v-2m-6 2h-2v-2h2m2-2H9v6h6z"/></symbol>
+<symbol id="i-monitor" viewBox="0 0 24 24"><path d="M21 16H3V4h18m0-2H3c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h7v2H8v2h8v-2h-2v-2h7a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2"/></symbol>
+<symbol id="i-passport" viewBox="0 0 24 24"><path d="M6 2a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm6 3a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 1c-.41.62-.75 1.29-.96 2h1.92A7.2 7.2 0 0 0 12 6m-1.3.22C9.78 6.53 9 7.17 8.54 8H10c.18-.62.4-1.22.7-1.78m2.59 0c.3.56.53 1.16.71 1.78h1.46c-.46-.83-1.25-1.46-2.17-1.78M8.13 9c-.08.32-.13.65-.13 1s.05.68.13 1h1.69c-.04-.33-.07-.66-.07-1s.03-.67.07-1zm2.7 0c-.05.32-.08.66-.08 1s.03.67.08 1h2.34c.04-.33.08-.66.08-1s-.04-.68-.08-1zm3.35 0c.04.33.07.66.07 1s-.03.67-.07 1h1.69c.08-.32.13-.65.13-1s-.05-.68-.13-1zm-5.64 3c.46.83 1.24 1.46 2.16 1.78-.3-.56-.52-1.15-.7-1.78zm2.5 0c.21.72.55 1.38.96 2 .42-.62.75-1.28.96-2zM14 12c-.18.63-.41 1.22-.71 1.78.92-.32 1.71-.95 2.17-1.78zm-7 5h10v2H7z"/></symbol>
+<symbol id="i-pencil-ruler" viewBox="0 0 24 24"><path d="M3 17.25V21h3.75L17.81 9.93l-3.75-3.75zm19.61 1.11-4.25 4.25-5.2-5.2 1.77-1.77 1 1 2.47-2.48 1.42 1.42L18.36 17l1.06 1 1.42-1.4zm-16-7.53L1.39 5.64l4.25-4.25L7.4 3.16 4.93 5.64 6 6.7l2.46-2.48 1.42 1.42-1.42 1.41 1 1zM20.71 7c.39-.39.39-1 0-1.41l-2.34-2.3c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75z"/></symbol>
+<symbol id="i-pickaxe" viewBox="0 0 24 24"><path d="M14.79 10.62 3.5 21.9l-1.4-1.4L13.38 9.21zm4.48-2.89.59-.59-.79-.79.64-.64-1.42-1.42-.64.64-.79-.79-.59.59c-1.74-1.42-3.7-2.56-5.8-3.36l-.83 1.79c1.75.92 3.36 2.03 4.86 3.34L14 7l3 3 .5-.5c1.31 1.5 2.42 3.11 3.34 4.86l1.79-.83c-.8-2.1-1.94-4.06-3.36-5.8"/></symbol>
+<symbol id="i-pillar" viewBox="0 0 24 24"><path d="M6 5h12a1 1 0 0 1 1 1 1 1 0 0 1-1 1H6a1 1 0 0 1-1-1 1 1 0 0 1 1-1m15-3v2H3V2zm-6 6h2v14h-2zM7 8h2v14H7zm4 0h2v14h-2z"/></symbol>
+<symbol id="i-power-plug" viewBox="0 0 24 24"><path d="M16 7V3h-2v4h-4V3H8v4C7 7 6 8 6 9v5.5L9.5 18v3h5v-3l3.5-3.5V9c0-1-1-2-2-2"/></symbol>
+<symbol id="i-qrcode" viewBox="0 0 24 24"><path d="M3 11h2v2H3zm8-6h2v4h-2zm-2 6h4v4h-2v-2H9zm6 0h2v2h2v-2h2v2h-2v2h2v4h-2v2h-2v-2h-4v2h-2v-4h4v-2h2v-2h-2zm4 8v-4h-2v4zM15 3h6v6h-6zm2 2v2h2V5zM3 3h6v6H3zm2 2v2h2V5zM3 15h6v6H3zm2 2v2h2v-2z"/></symbol>
+<symbol id="i-recycle" viewBox="0 0 24 24"><path d="m21.82 15.42-2.5 4.33c-.49.86-1.4 1.31-2.32 1.25h-2v2l-2.5-4.5L15 14v2h2.82l-2.22-3.85 4.33-2.5 1.8 3.12c.52.77.59 1.8.09 2.65M9.21 3.06h5c.98 0 1.83.57 2.24 1.39l1 1.74 1.73-1-2.64 4.41-5.15.09 1.73-1-1.41-2.45-2.21 3.85-4.34-2.5 1.8-3.12c.41-.83 1.26-1.41 2.25-1.41m-4.16 16.7-2.5-4.33c-.49-.85-.42-1.87.09-2.64l1-1.73-1.73-1 5.14.08 2.65 4.42-1.73-1L6.56 16H11v5H7.4a2.51 2.51 0 0 1-2.35-1.24"/></symbol>
+<symbol id="i-ruler" viewBox="0 0 24 24"><path d="m1.39 18.36 1.77-1.76L4.58 18l1.06-1.05-1.42-1.41 1.42-1.42 2.47 2.48 1.06-1.06-2.47-2.48 1.41-1.41 1.42 1.41L10.59 12l-1.42-1.41 1.42-1.42 2.47 2.48 1.06-1.06-2.47-2.48 1.41-1.41 1.41 1.41 1.07-1.06-1.42-1.41 1.42-1.42L18 6.7l1.07-1.06-2.47-2.48 1.76-1.77 4.25 4.25L5.64 22.61z"/></symbol>
+<symbol id="i-scale-balance" viewBox="0 0 24 24"><path d="M12 3c-1.27 0-2.4.8-2.82 2H3v2h1.95L2 14c-.47 2 1 3 3.5 3s4.06-1 3.5-3L6.05 7h3.12c.33.85.98 1.5 1.83 1.83V20H2v2h20v-2h-9V8.82c.85-.32 1.5-.97 1.82-1.82h3.13L15 14c-.47 2 1 3 3.5 3s4.06-1 3.5-3l-2.95-7H21V5h-6.17C14.4 3.8 13.27 3 12 3m0 2a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1m-6.5 5.25L7 14H4zm13 0L20 14h-3z"/></symbol>
+<symbol id="i-school" viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17z"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24"><path d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9zm0 8h1v-2H9zm0 8h1v-2H9zM5 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2z"/></symbol>
+<symbol id="i-server-network" viewBox="0 0 24 24"><path d="M13 19h1a1 1 0 0 1 1 1h7v2h-7a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1H2v-2h7a1 1 0 0 1 1-1h1v-2H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-7zM4 3h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1m5 4h1V5H9zm0 8h1v-2H9zM5 5v2h2V5zm0 8v2h2v-2z"/></symbol>
+<symbol id="i-snowflake" viewBox="0 0 24 24"><path d="m20.79 13.95-2.33.62-2-1.13v-2.88l2-1.13 2.33.62.52-1.93-1.77-.47.46-1.77-1.93-.52-.62 2.33-2 1.13L13 7.38V5.12l1.71-1.71L13.29 2 12 3.29 10.71 2 9.29 3.41 11 5.12v2.26L8.5 8.82l-2-1.13-.58-2.33L4 5.88l.47 1.77-1.77.47.52 1.93 2.33-.62 2 1.13v2.89l-2 1.13-2.33-.62-.52 1.93 1.77.47L4 18.12l1.93.52.62-2.33 2-1.13L11 16.62v2.26l-1.71 1.71L10.71 22 12 20.71 13.29 22l1.41-1.41-1.7-1.71v-2.26l2.5-1.45 2 1.13.62 2.33 1.88-.51-.47-1.77 1.77-.47zM9.5 10.56 12 9.11l2.5 1.45v2.88L12 14.89l-2.5-1.45z"/></symbol>
+<symbol id="i-sprout" viewBox="0 0 24 24"><path d="M2 22v-2s5-2 10-2 10 2 10 2v2zm9.3-12.9c-1.2-3.9-7.3-3-7.3-3s.2 7.8 5.9 6.6C9.5 9.8 8 9 8 9c2.8 0 3 3.4 3 3.4V17h2v-4.2s0-3.9 3-4.9c0 0-2 3-2 5 7 .7 7-8.9 7-8.9s-8.9-1-9.7 5.1"/></symbol>
+<symbol id="i-stairs-down" viewBox="0 0 24 24"><path d="M15 6h7v3h-4v4h-4v4h-4v4H3v-3h4v-4h4v-4h4zM4.83 8.34l5.51-5.51 1.83 1.83-5.51 5.51L8.5 12H3V6.5z"/></symbol>
+<symbol id="i-star-shooting" viewBox="0 0 24 24"><path d="m18.09 11.77 1.47 6.33L14 14.74 8.44 18.1l1.46-6.33L5 7.5l6.47-.54L14 1l2.53 5.96L23 7.5zM2 12.43c.19 0 .38-.06.55-.17l3.2-2.11-1.57-1.36-2.73 1.8c-.461.3-.589.91-.29 1.41.2.27.52.43.84.43m-.84 9.12c.2.29.52.45.84.45.19 0 .38-.05.55-.16l4.11-2.71.34-1.37.31-1.45-5.86 3.85c-.461.31-.589.93-.29 1.39m.29-6.17a1 1 0 0 0-.29 1.38c.2.3.52.45.84.45.19 0 .38-.05.55-.16l5.42-3.55.27-1.19-.92-.81z"/></symbol>
+<symbol id="i-sync" viewBox="0 0 24 24"><path d="M12 18a6 6 0 0 1-6-6c0-1 .25-1.97.7-2.8L5.24 7.74A7.93 7.93 0 0 0 4 12a8 8 0 0 0 8 8v3l4-4-4-4m0-11V1L8 5l4 4V6a6 6 0 0 1 6 6c0 1-.25 1.97-.7 2.8l1.46 1.46A7.93 7.93 0 0 0 20 12a8 8 0 0 0-8-8"/></symbol>
+<symbol id="i-tag-heart" viewBox="0 0 24 24"><path d="m21.41 11.58-9-9C12.05 2.22 11.55 2 11 2H4a2 2 0 0 0-2 2v7c0 .55.22 1.05.59 1.42l9 9c.36.36.86.58 1.41.58s1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41s-.23-1.06-.59-1.42M5.5 7A1.5 1.5 0 0 1 4 5.5 1.5 1.5 0 0 1 5.5 4 1.5 1.5 0 0 1 7 5.5 1.5 1.5 0 0 1 5.5 7m11.77 8.27L13 19.54l-4.27-4.27A2.52 2.52 0 0 1 8 13.5a2.5 2.5 0 0 1 2.5-2.5c.69 0 1.32.28 1.77.74l.73.72.73-.73c.45-.45 1.08-.73 1.77-.73a2.5 2.5 0 0 1 2.5 2.5c0 .69-.28 1.32-.73 1.77"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><path d="M11 2v2.07A8 8 0 0 0 4.07 11H2v2h2.07A8 8 0 0 0 11 19.93V22h2v-2.07A8 8 0 0 0 19.93 13H22v-2h-2.07A8 8 0 0 0 13 4.07V2m-2 4.08V8h2V6.09c2.5.41 4.5 2.41 4.92 4.91H16v2h1.91c-.41 2.5-2.41 4.5-4.91 4.92V16h-2v1.91C8.5 17.5 6.5 15.5 6.08 13H8v-2H6.09C6.5 8.5 8.5 6.5 11 6.08M12 11a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></symbol>
+<symbol id="i-timer-sand-complete" viewBox="0 0 24 24"><path d="M18 22H6v-6l4-4-4-4V2h12v6l-4 4 4 4M8 7.5l4 4 4-4V4H8m4 8.5-4 4V20h8v-3.5M14 18h-4v-.8l2-2 2 2Z"/></symbol>
+<symbol id="i-tools" viewBox="0 0 24 24"><path d="m21.71 20.29-1.42 1.42a1 1 0 0 1-1.41 0L7 9.85A3.8 3.8 0 0 1 6 10a4 4 0 0 1-3.78-5.3l2.54 2.54.53-.53 1.42-1.42.53-.53L4.7 2.22A4 4 0 0 1 10 6a3.8 3.8 0 0 1-.15 1l11.86 11.88a1 1 0 0 1 0 1.41M2.29 18.88a1 1 0 0 0 0 1.41l1.42 1.42a1 1 0 0 0 1.41 0l5.47-5.46-2.83-2.83M20 2l-4 2v2l-2.17 2.17 2 2L18 8h2l2-4Z"/></symbol>
+<symbol id="i-trending-up" viewBox="0 0 24 24"><path d="m16 6 2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></symbol>
+<symbol id="i-triangle-outline" viewBox="0 0 24 24"><path d="M12 2 1 21h22M12 6l7.53 13H4.47"/></symbol>
+<symbol id="i-update" viewBox="0 0 24 24"><path d="M21 10.12h-6.78l2.74-2.82c-2.73-2.7-7.15-2.8-9.88-.1a6.887 6.887 0 0 0 0 9.8c2.73 2.7 7.15 2.7 9.88 0 1.36-1.35 2.04-2.92 2.04-4.9h2c0 1.98-.88 4.55-2.64 6.29-3.51 3.48-9.21 3.48-12.72 0-3.5-3.47-3.53-9.11-.02-12.58a8.987 8.987 0 0 1 12.65 0L21 3zM12.5 8v4.25l3.5 2.08-.72 1.21L11 13V8z"/></symbol>
+<symbol id="i-wall-fire" viewBox="0 0 24 24"><path d="m22.14 15.34-.02.01c.23.28.43.59.58.92l.09.19c.71 1.69.21 3.64-1.1 4.86-1.19 1.09-2.85 1.38-4.39 1.18-1.46-.18-2.8-1.1-3.57-2.37-.23-.39-.43-.83-.53-1.28-.13-.35-.17-.73-.2-1.1-.09-1.6.55-3.3 1.76-4.3-.55 1.21-.42 2.72.39 3.77l.11.13c.14.12.31.15.47.09.15-.06.27-.21.27-.37l-.07-.24c-.88-2.33-.14-5.03 1.73-6.56.51-.42 1.14-.8 1.8-.97-.68 1.36-.46 3.14.63 4.2.46.5 1.02.79 1.49 1.23zM19.86 20l-.01-.03c.45-.39.7-1.06.68-1.66L20.5 18c-.2-1-1.07-1.34-1.63-2.07l-.43-.78c-.22.5-.24.97-.15 1.51.1.57.32 1.06.21 1.65-.16.65-.67 1.3-1.56 1.51.5.49 1.31.88 2.12.6.26-.07.59-.26.8-.42M3 16h8.06L11 17c0 1.41.36 2.73 1 3.88V21H3zm-1-6h6v5H2zm7 0h6v.07A8.03 8.03 0 0 0 11.25 15H9zM3 4h8v5H3zm9 0h9v5h-9z"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24"><path d="M16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2m-5.15 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56M14.34 14H9.66c-.1-.66-.16-1.32-.16-2s.06-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2M12 19.96c-.83-1.2-1.5-2.53-1.91-3.96h3.82c-.41 1.43-1.08 2.76-1.91 3.96M8 8H5.08A7.92 7.92 0 0 1 9.4 4.44C8.8 5.55 8.35 6.75 8 8m-2.92 8H8c.35 1.25.8 2.45 1.4 3.56A8 8 0 0 1 5.08 16m-.82-2C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2M12 4.03c.83 1.2 1.5 2.54 1.91 3.97h-3.82c.41-1.43 1.08-2.77 1.91-3.97M18.92 8h-2.95a15.7 15.7 0 0 0-1.38-3.56c1.84.63 3.37 1.9 4.33 3.56M12 2C6.47 2 2 6.5 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="m22.7 19-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4"/></symbol>
+</svg>
+<!-- /ICONOS -->
+
+<div class="reveal">
+<div class="slides">
+<!-- ============================================================ -->
+<!-- 0. INICIO -->
+<!-- ============================================================ -->
+<section class="sec-ini" data-seccion="Inicio">
+
+  <section data-state="is-portada" data-background-gradient="linear-gradient(135deg, #f1f8e9 0%, #e0f2f1 100%)">
+    <div class="frame" style="justify-content:center">
+      <div class="kicker">Sostenibilidad aplicada al sistema productivo · UD4</div>
+      <h1 style="font-size:64px;margin:0 0 18px;text-align:left;color:var(--g900)">Economía verde y circular</h1>
+      <img src="../UD04/img/portada-ud04.svg" alt="Un portátil con una hoja en la pantalla, rodeado por flechas circulares que conectan memoria, chip, batería y servidor" style="width:1060px;margin:0 auto;display:block">
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Índice</div>
+      <h2>¿Qué veremos?</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card sec-lin"><h3><svg class="ic"><use href="#i-arrow-right-bold-box"/></svg>1. La economía lineal</h3><p>Extraer, fabricar, usar y tirar. La obsolescencia en la tecnología.</p></div>
+          <div class="card sec-ver"><h3><svg class="ic"><use href="#i-leaf"/></svg>2. Economía verde</h3><p>Crecer con menos emisiones. <i>Green IT</i> y PUE.</p></div>
+          <div class="card sec-cir"><h3><svg class="ic"><use href="#i-recycle"/></svg>3. Economía circular</h3><p>Que no haya residuos: la jerarquía de las R.</p></div>
+          <div class="card sec-ben"><h3><svg class="ic"><use href="#i-trending-up"/></svg>4. Beneficios</h3><p>Ahorro, desacoplamiento, servitización y normativa.</p></div>
+          <div class="card sec-acv"><h3><svg class="ic"><use href="#i-sync"/></svg>5. Análisis del ciclo de vida</h3><p>Carbono embebido y operacional: ¿alargar o cambiar?</p></div>
+          <div class="card sec-eco"><h3><svg class="ic"><use href="#i-pencil-ruler"/></svg>6. Ecodiseño</h3><p>Reducir el impacto desde el diseño del hardware y del software.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Para empezar</div>
+      <h2>¿Dónde están tus móviles antiguos?</h2>
+      <div class="body">
+        <div class="ask"><p>¿Cuántos móviles has tenido? ¿Por qué cambiaste cada uno? ¿Qué pasó con los que ya no usas?</p></div>
+        <div class="grid g4" style="margin-top:34px;text-align:center">
+          <div><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-battery-alert"/></svg></div><p>Se estropeó</p></div>
+          <div><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-update"/></svg></div><p>Dejó de actualizarse</p></div>
+          <div><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-star-shooting"/></svg></div><p>Salió uno nuevo</p></div>
+          <div><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-archive"/></svg></div><p>Está en un cajón</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 1. ECONOMÍA LINEAL -->
+<!-- ============================================================ -->
+<section class="sec-lin" data-seccion="1. La economía lineal">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #BF8B2E 0%, #7a5418 100%)">
+    <div class="frame cover">
+      <div class="num">1</div>
+      <h1>El modelo actual: la economía lineal</h1>
+      <p>Un móvil o un servidor también «nacen» en una mina y suelen acabar como residuo.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-pickaxe"/></svg></div>Extraer, fabricar, usar y tirar</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-timer-sand-complete"/></svg></div>Obsolescencia</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-account-hard-hat"/></svg></div>Qué puede hacer cada perfil</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.1 · El modelo lineal</div>
+      <h2>Extraer, fabricar, usar y tirar</h2>
+      <div class="body">
+        <img src="../UD04/img/economia-lineal.svg" alt="Cuatro pasos: extraer, fabricar, usar y tirar. 62 Mt de residuos electrónicos en 2022, 22,3 % reciclado, 6,9 % de los materiales procede del reciclaje" style="width:1080px;display:block;margin:0 auto">
+        <p style="margin-top:14px">En móviles y portátiles, <strong>fabricar</strong> es la etapa que más emisiones genera de todo su ciclo de vida.</p>
+      </div>
+      <p class="fuente">Fuentes: <a href="https://ewastemonitor.info/the-global-e-waste-monitor-2024/">Global E-waste Monitor 2024</a> · <a href="https://circulareconomy.europa.eu/platform/en/knowledge/circularity-gap-report-2025">Circularity Gap Report 2025</a> · <a href="https://eeb.org/?p=99997">Oficina Europea de Medio Ambiente (2019)</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.1 · El modelo lineal</div>
+      <h2>Un modelo que no se puede mantener</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card stat"><div class="num">×3</div><div class="lbl">La extracción de recursos naturales se ha <b>triplicado</b> en 50 años</div></div>
+          <div class="card stat"><div class="num">+55<small> %</small></div><div class="lbl">de las emisiones de gases de efecto invernadero viene de <b>extraer y procesar</b> materiales</div></div>
+          <div class="card stat"><div class="num">6,9<small> %</small></div><div class="lbl">de los materiales de la economía mundial procede del <b>reciclaje</b> (2021)</div></div>
+        </div>
+      </div>
+      <p class="fuente">Fuentes: <a href="https://www.resourcepanel.org/reports/global-resources-outlook-2024">Panel Internacional de Recursos de la ONU, Global Resources Outlook 2024</a> · <a href="https://circulareconomy.europa.eu/platform/en/knowledge/circularity-gap-report-2025">Circularity Gap Report 2025</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.1 · En datos</div>
+      <h2>Huella material por persona en el mundo</h2>
+      <div class="body">
+        <iframe data-src="https://ourworldindata.org/grapher/material-footprint-per-capita?tab=chart&country=OWID_WRL" title="Huella material por persona" style="width:100%;height:520px;border:0"></iframe>
+      </div>
+      <p class="fuente">Toneladas de materias primas extraídas para producir lo que se consume. Fuente: <a href="https://ourworldindata.org/grapher/material-footprint-per-capita">Our World in Data</a>, con datos del PNUMA</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.1 · Impactos</div>
+      <h2>Impactos ambientales y sociales</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card" style="border-top-color:#3F7E44"><h3><svg class="ic" style="fill:#3F7E44"><use href="#i-earth"/></svg>Ambientales</h3><ul><li><b>Agotamiento</b>: minerales escasos para chips y baterías.</li><li><b>Contaminación</b>: residuos con plomo o mercurio mal gestionados.</li><li><b>Emisiones</b>: fabricar chips y alimentar centros de datos.</li></ul></div>
+          <div class="card" style="border-top-color:#DD1367"><h3><svg class="ic" style="fill:#DD1367"><use href="#i-account-group"/></svg>Sociales</h3><ul><li><b>Trabajo en las minas</b> de cobalto o tantalio en zonas de conflicto.</li><li><b>Exportación de residuos</b> a vertederos de países con menos control.</li></ul></div>
+        </div>
+        <div class="card soft" style="margin-top:22px;display:flex;gap:16px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-diamond-stone"/></svg></div><p style="font-size:22px"><b>Minerales de conflicto (3TG)</b>: estaño, tantalio, wolframio y oro. La UE obliga a los importadores a comprobar su origen.</p></div>
+      </div>
+      <p class="fuente">Normativa: <a href="https://eur-lex.europa.eu/eli/reg/2017/821/oj">Reglamento (UE) 2017/821</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>El ciclo lineal de tu móvil</h2>
+      <div class="body">
+        <p class="lead">Escribe un ejemplo concreto de impacto en cada paso:</p>
+        <div class="steps">
+          <div class="card" style="text-align:center"><div class="badge sm" style="margin:0 auto 8px"><svg class="ic"><use href="#i-pickaxe"/></svg></div><h3 style="justify-content:center">Extraer</h3></div>
+          <div class="arrow"><svg class="ic"><use href="#i-arrow-right-bold"/></svg></div>
+          <div class="card" style="text-align:center"><div class="badge sm" style="margin:0 auto 8px"><svg class="ic"><use href="#i-factory"/></svg></div><h3 style="justify-content:center">Fabricar</h3></div>
+          <div class="arrow"><svg class="ic"><use href="#i-arrow-right-bold"/></svg></div>
+          <div class="card" style="text-align:center"><div class="badge sm" style="margin:0 auto 8px"><svg class="ic"><use href="#i-cellphone"/></svg></div><h3 style="justify-content:center">Usar</h3></div>
+          <div class="arrow"><svg class="ic"><use href="#i-arrow-right-bold"/></svg></div>
+          <div class="card" style="text-align:center"><div class="badge sm" style="margin:0 auto 8px"><svg class="ic"><use href="#i-delete"/></svg></div><h3 style="justify-content:center">Tirar</h3></div>
+        </div>
+        <div class="ask" style="margin-top:34px"><p>¿En qué paso puedes influir <strong>tú directamente</strong>?</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.2 · Obsolescencia</div>
+      <h2>Tres formas de quedarse anticuado antes de tiempo</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card"><div class="badge sm" style="margin-bottom:10px"><svg class="ic"><use href="#i-chip"/></svg></div><h3>Programada</h3><p>Diseñado para durar poco o ser difícil de reparar.</p><p style="margin-top:10px;color:var(--muted)">RAM o SSD soldados, baterías pegadas, fin de soporte de un <i>switch</i> que funciona.</p></div>
+          <div class="card"><div class="badge sm" style="margin-bottom:10px"><svg class="ic"><use href="#i-code-braces"/></svg></div><h3>De software</h3><p>El software exige cada vez más o deja de ser compatible.</p><p style="margin-top:10px;color:var(--muted)"><i>Frameworks</i> que rompen la compatibilidad, apps cada vez más pesadas (<i>software bloat</i>).</p></div>
+          <div class="card"><div class="badge sm" style="margin-bottom:10px"><svg class="ic"><use href="#i-tag-heart"/></svg></div><h3>Percibida</h3><p>Funciona, pero se cambia por moda o marketing.</p><p style="margin-top:10px;color:var(--muted)">Cambiar de móvil cada año por un diseño nuevo.</p></div>
+        </div>
+        <div class="ask" style="margin-top:26px"><p style="font-size:24px"><strong>Fin de soporte no significa equipo inútil</strong>: sigue funcionando, pero sin actualizaciones de seguridad es un riesgo usarlo en producción.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.2 · Vídeo</div>
+      <h2><i>Comprar, tirar, comprar</i></h2>
+      <div class="body">
+        <iframe data-src="https://www.youtube-nocookie.com/embed/TUALXSZL2ww" title="Comprar, tirar, comprar" style="width:900px;height:506px;border:0;margin:0 auto;display:block;border-radius:14px" allowfullscreen></iframe>
+      </div>
+      <p class="fuente">Fragmento del documental de Cosima Dannoritzer (2010) sobre la historia de la obsolescencia programada: <a href="https://youtu.be/TUALXSZL2ww">RTVE Play (4:01)</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>¿Programada, de software o percibida?</h2>
+      <div class="body">
+        <div class="grid compact">
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-memory"/></svg></div><p style="font-size:23px">Un portátil con la memoria RAM soldada a la placa.</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-bank"/></svg></div><p style="font-size:23px">Una app bancaria que deja de funcionar en móviles con un Android de hace 5 años.</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-monitor"/></svg></div><p style="font-size:23px">La empresa renueva todos los monitores porque los nuevos «son más modernos».</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-wall-fire"/></svg></div><p style="font-size:23px">Un <i>firewall</i> que deja de recibir actualizaciones de seguridad del fabricante.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">1.3 · Qué puede hacer cada perfil</div>
+      <h2>Lo que verás en el resto de la unidad</h2>
+      <div class="body">
+        <div class="ro" style="grid-template-columns:330px 1fr 1fr;gap:8px 18px">
+          <div class="ro-h">Problema</div><div class="ro-h"><svg class="ic"><use href="#i-server"/></svg> ASIR</div><div class="ro-h"><svg class="ic"><use href="#i-code-tags"/></svg> DAM/DAW</div>
+          <p><b>Mucha energía</b> <span class="tag" style="margin:0 0 0 6px">2</span></p><p>Virtualizar, mejorar el PUE, renovables</p><p><i>Green coding</i>, menos datos, <i>hosting</i> verde</p>
+          <p><b>Equipos que duran poco</b> <span class="tag" style="margin:0 0 0 6px">3</span></p><p>Ampliar y reacondicionar, sistemas ligeros</p><p>Software que funcione en equipos antiguos</p>
+          <p><b>«Ser sostenible es caro»</b> <span class="tag" style="margin:0 0 0 6px">4</span></p><p>Menos electricidad y menos compras</p><p>Menos coste de nube</p>
+          <p><b>¿Qué contamina menos?</b> <span class="tag" style="margin:0 0 0 6px">5</span></p><p>Servidor nuevo o alargar el viejo</p><p>Medir el CO₂ de una web o una app</p>
+          <p><b>Difícil de reparar</b> <span class="tag" style="margin:0 0 0 6px">6</span></p><p>Comprar equipos reparables y ampliables</p><p>Apps ligeras, modulares y compatibles</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 2. ECONOMÍA VERDE -->
+<!-- ============================================================ -->
+<section class="sec-ver" data-seccion="2. Economía verde">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #A21942 0%, #5c0d25 100%)">
+    <div class="frame cover">
+      <div class="num">2</div>
+      <h1>Economía verde</h1>
+      <p>Que el crecimiento económico y el empleo vayan de la mano de menos emisiones y menos contaminación.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-pillar"/></svg></div>Tres pilares</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-server-network"/></svg></div>Green IT en ASIR</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-code-tags"/></svg></div>Green IT en DAM/DAW</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">2 · El sector TIC</div>
+      <h2>«La nube» no es inmaterial</h2>
+      <div class="body">
+        <div class="split">
+          <div class="grid g2">
+            <div class="card stat"><div class="num" style="font-size:64px">567<small> Mt</small></div><div class="lbl">de CO₂ equivalente emitió el sector TIC en 2022</div></div>
+            <div class="card stat"><div class="num" style="font-size:64px">1,7<small> %</small></div><div class="lbl">de las emisiones mundiales</div></div>
+          </div>
+          <div>
+            <p class="lead">Son edificios llenos de servidores, redes y dispositivos.</p>
+            <p>Otros estudios dan cifras entre el <strong>1,5 %</strong> y el <strong>4 %</strong>.</p>
+          </div>
+        </div>
+      </div>
+      <p class="fuente">Fuente: <a href="https://openknowledge.worldbank.org/entities/publication/a8feecdd-5f79-412a-834f-6f45903e18a5">Banco Mundial e ITU, Measuring the Emissions and Energy Footprint of the ICT Sector (2024)</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">2.1 · Conceptos clave</div>
+      <h2>Los tres pilares de la economía verde</h2>
+      <div class="body">
+        <img src="../UD04/img/economia-verde-pilares.svg" alt="Baja en carbono, eficiente en recursos y socialmente inclusiva, con ejemplos TIC de cada pilar" style="width:1120px;display:block;margin:0 auto">
+      </div>
+      <p class="fuente">Pilares según el Programa de las Naciones Unidas para el Medio Ambiente (PNUMA)</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">2.1 · Conceptos clave</div>
+      <h2>Economía verde y economía circular: ¿lo mismo?</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card sec-ver"><h3><svg class="ic"><use href="#i-earth"/></svg>Economía verde</h3><p><span class="tag alt">Nivel macro</span></p><p>Políticas, impuestos y estrategia de país: transición energética, menos emisiones, finanzas sostenibles.</p><p style="margin-top:12px"><b>TIC:</b> una directiva europea que obliga a los CPD a informar de su eficiencia.</p></div>
+          <div class="card sec-cir"><h3><svg class="ic"><use href="#i-recycle"/></svg>Economía circular</h3><p><span class="tag alt">Nivel micro</span></p><p>Diseño de productos y su ciclo de vida: eliminar los residuos con la jerarquía de las R.</p><p style="margin-top:12px"><b>TIC:</b> servidores modulares o software que no obliga a cambiar de móvil.</p></div>
+        </div>
+        <div class="card soft" style="margin-top:22px"><p style="font-size:22px"><b>¿Cómo se mide?</b> El <b>PIB verde</b> resta al PIB el coste de agotar recursos y degradar el medio ambiente. Los <b>criterios ASG</b> valoran a las empresas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">2.2 · Green IT en sistemas (ASIR)</div>
+      <h2>Menos máquinas, mejor refrigeradas</h2>
+      <div class="body">
+        <div class="grid g2" style="gap:18px">
+          <div class="card"><h3><svg class="ic"><use href="#i-layers-triple"/></svg>Virtualización y contenedores</h3><p>Un servidor casi sin carga sigue consumiendo. Proxmox, VMware, Docker o Kubernetes concentran servicios en menos máquinas.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-gauge"/></svg>Eficiencia del CPD (PUE)</h3><p>Energía total del CPD ÷ energía de los equipos informáticos. Lo que pasa de 1 es refrigeración, luz y pérdidas.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-snowflake"/></svg>Refrigeración eficiente</h3><p><i>Free cooling</i> con aire exterior, pasillos fríos y calientes, refrigeración líquida.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-lan"/></svg>Redes eficientes</h3><p>IEEE 802.3az pone en reposo los enlaces sin tráfico. Con PoE se apagan puntos de acceso por la noche.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">2.2 · El PUE</div>
+      <h2>¿Cuánta energía se va fuera de los equipos?</h2>
+      <div class="body">
+        <img src="../UD04/img/pue-comparativa.svg" alt="Con PUE 2,0 se gasta 1 kWh extra por cada kWh de los equipos; con 1,56 (media del sector), 0,56; con 1,09 (Google), 0,09" style="width:1120px;display:block;margin:0 auto">
+      </div>
+      <p class="fuente">Fuentes: <a href="https://intelligence.uptimeinstitute.com/resource/uptime-institute-global-data-center-survey-2024">Uptime Institute (2024)</a>, media del sector · <a href="https://www.datacenters.google/efficiency">Google (2024)</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">2.2 · Green IT en desarrollo</div>
+      <h2>Menos datos, menos cálculo, menos batería</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card"><span class="tag">DAW</span><ul style="margin-top:8px"><li><b>Menos peso</b>: minificar, comprimir, WebP o AVIF, <i>lazy loading</i>.</li><li><b>Menos peticiones</b>: caché y CDN.</li><li><b>Renderizado</b> en servidor o en navegador según los dispositivos.</li><li><b><i>Hosting</i> verde</b>: compruébalo con The Green Web Foundation.</li></ul></div>
+          <div class="card"><span class="tag">DAM</span><ul style="margin-top:8px"><li><b>Algoritmos eficientes</b>: O(n log n) frente a O(n²).</li><li><b>Agrupar peticiones</b> o usar <i>push</i> en vez de consultar cada pocos segundos.</li><li><b>Sensores</b> como el GPS, solo cuando hacen falta.</li><li><b>Apps ligeras</b> que funcionen en móviles antiguos.</li></ul></div>
+        </div>
+      </div>
+      <p class="fuente">Herramientas: <a href="https://www.thegreenwebfoundation.org/">The Green Web Foundation</a> · <a href="https://www.websitecarbon.com/">Website Carbon Calculator</a> · <a href="https://greensoftware.foundation/">Green Software Foundation</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>Calcula el PUE de Levante Hosting</h2>
+      <div class="body">
+        <div class="split">
+          <div>
+            <img src="../img/empresas/levante-hosting.svg" alt="Logotipo de Levante Hosting" style="width:280px;display:block;margin-bottom:18px">
+            <div class="grid g2" style="gap:14px">
+              <div class="card stat"><div class="num" style="font-size:44px">180.000</div><div class="lbl">kWh al mes, todo el CPD</div></div>
+              <div class="card stat"><div class="num" style="font-size:44px">100.000</div><div class="lbl">kWh al mes, servidores y red</div></div>
+            </div>
+          </div>
+          <div class="ask"><p style="font-size:26px">1. Calcula el <strong>PUE</strong>.<br>2. ¿Qué % de la energía no llega a los equipos?<br>3. Si el PUE baja a <strong>1,4</strong>, ¿cuántos kWh al mes se ahorran?</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 3. ECONOMÍA CIRCULAR -->
+<!-- ============================================================ -->
+<section class="sec-cir" data-seccion="3. Economía circular">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #56C02B 0%, #2e7d32 100%)">
+    <div class="frame cover">
+      <div class="num">3</div>
+      <h1>Economía circular</h1>
+      <p>No consiste solo en reciclar: busca diseñar el sistema para que no haya residuos.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-butterfly"/></svg></div>Dos ciclos</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-stairs-down"/></svg></div>Jerarquía de las R</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-tools"/></svg></div>Estrategias TIC</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">3 · Economía circular</div>
+      <h2>Los materiales vuelven al ciclo</h2>
+      <div class="body">
+        <div class="split">
+          <img src="../UD04/img/eco_circular.jpg" alt="Rueda de la economía circular: materias primas, ecodiseño, fabricación, distribución, consumo, reutilización y reparación, reciclaje y remanufactura" style="max-height:500px;display:block;margin:0 auto">
+          <div>
+            <div class="stat" style="text-align:left"><div class="num">11,8<small> %</small></div><div class="lbl">de los materiales usados en la UE procedía del reciclaje en 2023, el valor más alto registrado</div></div>
+            <p style="margin-top:22px">Países Bajos llegó al <strong>30,6 %</strong>.</p>
+          </div>
+        </div>
+      </div>
+      <p class="fuente">Fuente: <a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20241113-1">Eurostat (2024)</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">3 · Vídeo</div>
+      <h2>¿Qué es la economía circular?</h2>
+      <div class="body">
+        <iframe data-src="https://www.youtube-nocookie.com/embed/zCRKvDyyHmI" title="Explaining the Circular Economy" style="width:900px;height:506px;border:0;margin:0 auto;display:block;border-radius:14px" allowfullscreen></iframe>
+      </div>
+      <p class="fuente">Vídeo: <a href="https://youtu.be/zCRKvDyyHmI">Fundación Ellen MacArthur, <i>Explaining the Circular Economy</i> (3:49, en inglés con subtítulos)</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">3.1 · Los dos metabolismos</div>
+      <h2>El diagrama de la mariposa</h2>
+      <div class="body">
+        <div class="split" style="grid-template-columns:.8fr 1.2fr">
+          <div class="grid" style="gap:16px">
+            <div class="card" style="border-top-color:#56C02B"><h3><svg class="ic"><use href="#i-sprout"/></svg>Ciclo biológico</h3><p>Materiales biodegradables (alimentos, madera, algodón) que vuelven a la naturaleza como nutrientes.</p></div>
+            <div class="card" style="border-top-color:#0A97D9"><h3><svg class="ic" style="fill:#0A97D9"><use href="#i-chip"/></svg>Ciclo técnico</h3><p>Metales, plásticos y componentes electrónicos: mantener, reutilizar, reacondicionar y, al final, reciclar. <b>Aquí trabajan ASIR, DAM y DAW.</b></p></div>
+          </div>
+          <img src="../UD04/img/butterfly-diagram.png" alt="Diagrama de la mariposa de la Fundación Ellen MacArthur, con el ciclo biológico a la izquierda y el técnico a la derecha" style="width:100%;max-height:560px;display:block;margin:0 auto;background:#fff">
+        </div>
+      </div>
+      <p class="fuente">Diagrama: © <a href="https://ellenmacarthurfoundation.org/circular-economy-diagram">Fundación Ellen MacArthur</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">3.1 · La jerarquía de las R</div>
+      <h2>Reciclar es la última opción, no la primera</h2>
+      <div class="body">
+        <img src="../UD04/img/jerarquia-r.svg" alt="Jerarquía de las R: repensar, reducir, reutilizar, reparar, reacondicionar y reciclar, con ejemplos de sistemas y de desarrollo" style="max-height:560px;display:block;margin:0 auto">
+      </div>
+      <p class="fuente">Cuanto más arriba, más valor se conserva y menos energía se gasta</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">3.1 · Reciclaje</div>
+      <h2>Tipos de reciclaje</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card"><h3><svg class="ic"><use href="#i-cog"/></svg>Mecánico</h3><p>Triturar y separar sin cambiar la química.</p><p style="margin-top:10px;color:var(--muted)">Carcasas convertidas en granza para nuevas piezas.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-flask"/></svg>Químico</h3><p>Descomponer el material en sus componentes.</p><p style="margin-top:10px;color:var(--muted)">Recuperar oro, cobre o paladio de las placas.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-fire"/></svg>Valorización energética</h3><p>Quemar lo que no se puede reciclar.</p><p style="margin-top:10px;color:var(--muted)">Última opción para plásticos mezclados.</p></div>
+        </div>
+        <div class="grid g2" style="margin-top:22px">
+          <div class="card soft"><p><b><i>Upcycling</i></b> (supra-reciclaje): vale más que el original. Una torre antigua convertida en NAS.</p></div>
+          <div class="card soft"><p><b><i>Downcycling</i></b> (infra-reciclaje): pierde calidad en cada vuelta. Plásticos para piezas menos exigentes.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">3.1 · Diseño</div>
+      <h2>De la cuna a la tumba o de la cuna a la cuna</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card" style="border-top-color:#E5243B"><h3><svg class="ic" style="fill:#E5243B"><use href="#i-arrow-right-bold"/></svg>Cuna a la tumba</h3><p>Diseño lineal: pensado para acabar en el vertedero.</p><p style="margin-top:12px"><b>Software:</b> código tan acoplado que un cambio en una dependencia lo deja inservible.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-autorenew"/></svg>Cuna a la cuna</h3><p>Diseño circular: pensado para desmontarse y que las piezas vuelvan a la industria.</p><p style="margin-top:12px"><b>Software:</b> módulos desacoplados que se actualizan o sustituyen sin rehacerlo todo.</p></div>
+        </div>
+      </div>
+      <p class="fuente">Más información: <a href="https://c2ccertified.org">Cradle to Cradle Certified</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>Ordena de más a menos prioritaria</h2>
+      <div class="body">
+        <div class="grid compact">
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-delete-variant"/></svg></div><p style="font-size:23px">Enviar los portátiles rotos a un gestor autorizado de RAEE.</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-help-circle"/></svg></div><p style="font-size:23px">Preguntarse si hace falta un servidor nuevo o basta una máquina virtual.</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-battery-sync"/></svg></div><p style="font-size:23px">Cambiar la batería de un portátil en vez de sustituirlo.</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-monitor"/></svg></div><p style="font-size:23px">Comprar monitores reacondicionados.</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-school"/></svg></div><p style="font-size:23px">Pasar los PCs de la oficina a un aula de formación al renovarlos.</p></div>
+        </div>
+        <p style="margin-top:14px;color:var(--muted)">Indica qué R aplica cada una. ¿Cuál de las R no aparece?</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">3.2 · Estrategias circulares en TIC</div>
+      <h2>Contra la obsolescencia: sistemas y desarrollo juntos</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card"><span class="tag">ASIR</span><ul style="margin-top:8px"><li><b>Sistemas ligeros</b>: Linux ligero o clientes ligeros en PCs antiguos.</li><li><b>Firmware libre</b>: OpenWrt en <i>routers</i> sin soporte.</li><li><b>Reacondicionado</b>: servidores y red <i>refurbished</i>.</li><li><b>Supra-reciclaje</b>: NAS, laboratorio, pruebas.</li></ul></div>
+          <div class="card"><span class="tag">DAM / DAW</span><ul style="margin-top:8px"><li><b>Software ligero</b> que funcione bien en hardware antiguo.</li><li><b>Compatibilidad hacia atrás</b> con sistemas y navegadores antiguos mientras sea seguro.</li><li><b>Modularidad</b>: cambiar una parte sin reescribirlo todo.</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>25 PCs que «van lentos»</h2>
+      <div class="body">
+        <div class="ask"><p>Una academia tiene <strong>25 PCs de 7 años</strong>. El director quiere tirarlos y comprar nuevos.</p></div>
+        <div class="grid g2" style="margin-top:28px">
+          <div class="card"><h3><svg class="ic"><use href="#i-server"/></svg>Una medida de sistemas</h3><p>¿Qué cambiarías en el hardware o en el sistema operativo?</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-code-tags"/></svg>Una medida de software</h3><p>¿Qué aplicaciones usarías para que sigan sirviendo?</p></div>
+        </div>
+        <p style="margin-top:18px;color:var(--muted)">¿A qué R corresponde cada medida?</p>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 4. BENEFICIOS -->
+<!-- ============================================================ -->
+<section class="sec-ben" data-seccion="4. Beneficios">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #3F7E44 0%, #1b3d1f 100%)">
+    <div class="frame cover">
+      <div class="num">4</div>
+      <h1>Beneficios de la economía verde y circular</h1>
+      <p>«Ser sostenible es caro». En TIC suele ser al revés: el desperdicio es dinero perdido.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-triangle-outline"/></svg></div>Tres dimensiones</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-chart-line"/></svg></div>Desacoplamiento</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-cloud"/></svg></div>Servitización</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-gavel"/></svg></div>Normativa</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">4.1 · Las tres dimensiones</div>
+      <h2>Del modelo lineal al circular</h2>
+      <div class="body">
+        <img src="../UD04/img/beneficios-lineal-circular.svg" alt="Qué cambia en las dimensiones económica, ambiental y social al pasar del modelo lineal a la economía verde y circular" style="max-height:580px;display:block;margin:0 auto">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">4.1 · Las tres dimensiones</div>
+      <h2>¿Qué gana una empresa TIC?</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card" style="border-top-color:#A21942"><h3><svg class="ic" style="fill:#A21942"><use href="#i-cash"/></svg>Económicos</h3><ul><li>Menos electricidad y menos nube pagada por hora.</li><li>Menos compras de hardware.</li><li><b>Resiliencia</b>: la escasez de chips de 2020-2022 mostró lo frágil que es la cadena de suministro.</li></ul></div>
+          <div class="card" style="border-top-color:#3F7E44"><h3><svg class="ic" style="fill:#3F7E44"><use href="#i-earth"/></svg>Ambientales</h3><ul><li>Menos emisiones: se fabrica menos y se consume menos.</li><li>Menos residuos.</li><li>Menos extracción de minerales escasos.</li></ul></div>
+          <div class="card" style="border-top-color:#DD1367"><h3><svg class="ic" style="fill:#DD1367"><use href="#i-account-group"/></svg>Sociales</h3><ul><li><b>Empleo local</b>: reparar y reacondicionar se hace cerca del cliente.</li><li><b>Inclusión</b>: tecnología para quien no puede pagar lo último.</li><li><b>Reputación</b>.</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>Servidores que duran 7 años en vez de 4</h2>
+      <div class="body">
+        <div class="split">
+          <div>
+            <img src="../img/empresas/levante-hosting.svg" alt="Logotipo de Levante Hosting" style="width:280px;display:block;margin-bottom:18px">
+            <p class="lead">Levante Hosting pasa de renovar sus servidores cada <strong>4 años</strong> a ampliarlos y renovarlos cada <strong>7</strong>.</p>
+          </div>
+          <div class="grid" style="gap:14px">
+            <div class="card" style="display:flex;gap:14px;align-items:center;border-top:0;border-left:8px solid #A21942"><svg class="ic" style="width:36px;height:36px;fill:#A21942"><use href="#i-cash"/></svg><p>Un beneficio <b>económico</b></p></div>
+            <div class="card" style="display:flex;gap:14px;align-items:center;border-top:0;border-left:8px solid #3F7E44"><svg class="ic" style="width:36px;height:36px;fill:#3F7E44"><use href="#i-earth"/></svg><p>Un beneficio <b>ambiental</b></p></div>
+            <div class="card" style="display:flex;gap:14px;align-items:center;border-top:0;border-left:8px solid #DD1367"><svg class="ic" style="width:36px;height:36px;fill:#DD1367"><use href="#i-account-group"/></svg><p>Un beneficio <b>social</b></p></div>
+          </div>
+        </div>
+        <p style="margin-top:18px;color:var(--muted)">¿Y si los servidores viejos consumen mucho más que los nuevos?</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">4.2 · El desacoplamiento</div>
+      <h2>Crecer usando menos recursos</h2>
+      <div class="body">
+        <div class="split" style="grid-template-columns:.75fr 1.25fr">
+          <div>
+            <div class="card soft" style="margin-bottom:14px"><p><b>Relativo</b>: los recursos crecen, pero menos que el PIB. Lo más habitual.</p></div>
+            <div class="card soft" style="margin-bottom:14px"><p><b>Absoluto</b>: los recursos bajan aunque el PIB sube. El objetivo.</p></div>
+            <p style="font-size:21px"><b>En un CPD:</b> más clientes cada año con el mismo consumo eléctrico gracias a la virtualización y a un mejor PUE.</p>
+          </div>
+          <img src="../UD04/img/desacoplamiento.svg" alt="Esquema conceptual: el PIB sube, los recursos suben menos (relativo) o bajan (absoluto)" style="width:100%;display:block;margin:0 auto">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">4.2 · ¿Ocurre en la realidad?</div>
+      <h2>España, 2005–2024: desacoplamiento absoluto</h2>
+      <div class="body">
+        <div class="grid g2" style="margin-bottom:18px">
+          <div class="card stat"><div class="num" style="font-size:56px">+24<small> %</small></div><div class="lbl">el PIB</div></div>
+          <div class="card stat"><div class="num" style="font-size:56px">−40<small> %</small></div><div class="lbl">las emisiones de CO₂</div></div>
+        </div>
+        <iframe data-src="https://ourworldindata.org/grapher/co2-emissions-and-gdp?tab=chart&country=~ESP" title="Cambio en las emisiones de CO2 y el PIB en España" style="width:100%;height:380px;border:0"></iframe>
+      </div>
+      <p class="fuente">Fuente: <a href="https://ourworldindata.org/grapher/co2-emissions-and-gdp?country=~ESP">Our World in Data</a>, con datos del Global Carbon Project y el Banco Mundial (2024). Cifras aproximadas</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">4.3 · Servitización</div>
+      <h2>De poseer a usar</h2>
+      <div class="body">
+        <div class="grid g4" style="gap:16px">
+          <div class="card"><h3><svg class="ic"><use href="#i-laptop"/></svg>HaaS</h3><p>Alquiler de portátiles o servidores.</p><p style="margin-top:8px;color:var(--muted)">El proveedor los recupera, reacondiciona y vuelve a alquilar.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-server"/></svg>IaaS</h3><p>Máquinas virtuales en la nube.</p><p style="margin-top:8px;color:var(--muted)">El proveedor aprovecha mejor sus servidores.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-function-variant"/></svg>PaaS y <i>serverless</i></h3><p>Plataforma para desplegar el código.</p><p style="margin-top:8px;color:var(--muted)">Escala con la demanda, incluso a cero.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-web"/></svg>SaaS</h3><p>Aplicación desde el navegador.</p><p style="margin-top:8px;color:var(--muted)">El puesto necesita menos potencia y dura más.</p></div>
+        </div>
+        <div class="ask" style="margin-top:26px"><p style="font-size:24px"><strong>La nube no es gratis para el planeta</strong>: solo es más sostenible con un proveedor eficiente y si se <strong>apagan</strong> los recursos que no se usan.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">4.3 · Vídeo</div>
+      <h2>¿Y si compramos servicios en vez de productos?</h2>
+      <div class="body">
+        <iframe data-src="https://www.youtube-nocookie.com/embed/Cd_isKtGaf8" title="What If We Don't Buy Products and We Buy Service?" style="width:900px;height:506px;border:0;margin:0 auto;display:block;border-radius:14px" allowfullscreen></iframe>
+      </div>
+      <p class="fuente">Vídeo: <a href="https://youtu.be/Cd_isKtGaf8">Fundación Ellen MacArthur, <i>What If We Don't Buy Products and We Buy Service?</i> (3:11, en inglés con subtítulos)</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">4.4 · Estrategias europeas y españolas</div>
+      <h2>La normativa empuja hacia lo circular</h2>
+      <div class="body">
+        <div class="grid compact" style="gap:12px">
+          <div class="card" style="display:flex;gap:16px;align-items:center;border-top:0;border-left:8px solid var(--acc)"><div class="badge sm"><svg class="ic"><use href="#i-map-marker-path"/></svg></div><p><b>Plan de acción de economía circular de la UE (2020)</b>: la electrónica y las TIC, sector prioritario.</p></div>
+          <div class="card" style="display:flex;gap:16px;align-items:center;border-top:0;border-left:8px solid var(--acc)"><div class="badge sm"><svg class="ic"><use href="#i-passport"/></svg></div><p><b>Reglamento (UE) 2024/1781 de ecodiseño</b>: durabilidad, reparabilidad y <b>pasaporte digital de producto</b>.</p></div>
+          <div class="card" style="display:flex;gap:16px;align-items:center;border-top:0;border-left:8px solid var(--acc)"><div class="badge sm"><svg class="ic"><use href="#i-cellphone-cog"/></svg></div><p><b>Reglamento (UE) 2023/1670</b>: ecodiseño de móviles y tabletas desde junio de 2025.</p></div>
+          <div class="card" style="display:flex;gap:16px;align-items:center;border-top:0;border-left:8px solid var(--acc)"><div class="badge sm"><svg class="ic"><use href="#i-wrench"/></svg></div><p><b>Directiva (UE) 2024/1799 de derecho a reparar</b>: aplicable desde el 31 de julio de 2026.</p></div>
+        </div>
+      </div>
+      <p class="fuente">EUR-Lex: <a href="https://environment.ec.europa.eu/strategy/circular-economy-action-plan_en">Plan de acción</a> · <a href="https://eur-lex.europa.eu/eli/reg/2024/1781/oj">2024/1781</a> · <a href="https://eur-lex.europa.eu/eli/reg/2023/1670/oj">2023/1670</a> · <a href="https://eur-lex.europa.eu/eli/dir/2024/1799/oj">2024/1799</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">4.4 · España Circular 2030</div>
+      <h2>Los objetivos de España para 2030</h2>
+      <div class="body">
+        <div class="grid g4">
+          <div class="card stat"><div class="num" style="font-size:60px">−30<small> %</small></div><div class="lbl">consumo de materiales en relación con el PIB</div></div>
+          <div class="card stat"><div class="num" style="font-size:60px">−15<small> %</small></div><div class="lbl">generación de residuos</div></div>
+          <div class="card stat"><div class="num" style="font-size:60px">+10<small> %</small></div><div class="lbl">eficiencia en el uso del agua</div></div>
+          <div class="card stat"><div class="num" style="font-size:60px">10<small> %</small></div><div class="lbl">de residuos municipales preparados para reutilizar</div></div>
+        </div>
+        <p style="margin-top:24px;color:var(--muted)">Respecto a 2010. Estrategia aprobada en 2020.</p>
+      </div>
+      <p class="fuente">Fuente: <a href="https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/economia-circular/estrategia.html">MITECO, Estrategia España Circular 2030</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">4.4 · Vídeo</div>
+      <h2>Derecho a la reparación y lucha contra el <i>greenwashing</i></h2>
+      <div class="body">
+        <iframe data-src="https://www.youtube-nocookie.com/embed/CMFu6hK8zws" title="Derecho a la reparación y lucha contra el greenwashing" style="width:900px;height:506px;border:0;margin:0 auto;display:block;border-radius:14px" allowfullscreen></iframe>
+      </div>
+      <p class="fuente">Vídeo: <a href="https://youtu.be/CMFu6hK8zws">Comisión Europea en España (2:32)</a>. Es de cuando eran propuestas: la directiva se aprobó en 2024</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>¿Qué norma se aplica?</h2>
+      <div class="body">
+        <p class="lead">Trabajas en una empresa que vende y repara móviles y portátiles.</p>
+        <div class="grid compact">
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-update"/></svg></div><p style="font-size:23px">Un cliente pregunta cuántos años tendrá actualizaciones de seguridad el móvil que va a comprar.</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-qrcode"/></svg></div><p style="font-size:23px">¿Tendrán los productos un código con información sobre materiales y reparación?</p></div>
+          <div class="card soft" style="display:flex;gap:14px;align-items:center"><div class="badge sm"><svg class="ic"><use href="#i-wrench"/></svg></div><p style="font-size:23px">Un cliente quiere reparar su móvil fuera de garantía y el fabricante pone dificultades.</p></div>
+        </div>
+      </div>
+      <p class="fuente">Para tu plan: apartado 9 (normativa y certificaciones)</p>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 5. ANÁLISIS DEL CICLO DE VIDA -->
+<!-- ============================================================ -->
+<section class="sec-acv" data-seccion="5. Análisis del ciclo de vida">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #00689D 0%, #01385a 100%)">
+    <div class="frame cover">
+      <div class="num">5</div>
+      <h1>Análisis del ciclo de vida</h1>
+      <p>Calcular el impacto de un producto o servicio en todas sus etapas, de la mina al residuo.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-sync"/></svg></div>Etapas</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-scale-balance"/></svg></div>Embebido u operacional</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-ruler"/></svg></div>Herramientas</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5 · ¿Para qué sirve?</div>
+      <h2>Preguntas sin respuesta intuitiva</h2>
+      <div class="body">
+        <p class="lead">El <strong>ACV</strong> es un método normalizado (ISO 14040 e ISO 14044) para responder preguntas como:</p>
+        <div class="grid g3">
+          <div class="card"><span class="tag">ASIR</span><p style="margin-top:8px;font-size:22px">¿Mantengo este servidor dos años más o lo cambio por uno más eficiente?</p></div>
+          <div class="card"><span class="tag">DAM</span><p style="margin-top:8px;font-size:22px">¿Cuánta energía consume que la app funcione en segundo plano?</p></div>
+          <div class="card"><span class="tag">DAW</span><p style="margin-top:8px;font-size:22px">¿Qué impacto tiene el peso de la web en los dispositivos de los usuarios?</p></div>
+        </div>
+      </div>
+      <p class="fuente">Normas: <a href="https://www.iso.org/standard/37456.html">ISO 14040</a> · <a href="https://www.iso.org/standard/38498.html">ISO 14044</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5.1 · Etapas</div>
+      <h2>Etapas y límites del análisis</h2>
+      <div class="body">
+        <img src="../UD04/img/acv-etapas.svg" alt="Extracción, fabricación, transporte, uso y fin de vida; límites de la cuna a la puerta, de puerta a puerta y de la cuna a la tumba" style="width:1080px;display:block;margin:0 auto">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5.1 · Dos conceptos clave</div>
+      <h2>Carbono embebido y carbono operacional</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card" style="text-align:center"><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-factory"/></svg></div><h3 style="justify-content:center">Embebido</h3><p>Emisiones de <b>extraer, fabricar y transportar</b>. Ya están emitidas cuando lo compras.</p></div>
+          <div class="card" style="text-align:center"><div class="badge" style="margin:0 auto 12px"><svg class="ic"><use href="#i-power-plug"/></svg></div><h3 style="justify-content:center">Operacional</h3><p>Emisiones de <b>usarlo</b>: la electricidad que consume.</p></div>
+        </div>
+        <div class="card soft" style="margin-top:24px"><p style="font-size:22px"><b>Más allá del CO₂</b>: el ACV también mide el <b>agua</b>, el <b>agotamiento de minerales</b> (litio, cobalto, oro) y la <b>toxicidad</b>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5.1 · Metodología</div>
+      <h2>Las cuatro fases de un estudio de ACV</h2>
+      <div class="body">
+        <div class="steps">
+          <div class="card"><span class="tag">1</span><h3>Objetivo y alcance</h3><p>Qué se analiza, para qué y hasta dónde.</p></div>
+          <div class="arrow"><svg class="ic"><use href="#i-arrow-right-bold"/></svg></div>
+          <div class="card"><span class="tag">2</span><h3>Inventario</h3><p>Qué entra (materiales, electricidad) y qué sale (CO₂, residuos).</p></div>
+          <div class="arrow"><svg class="ic"><use href="#i-arrow-right-bold"/></svg></div>
+          <div class="card"><span class="tag">3</span><h3>Evaluación del impacto</h3><p>kg CO₂ equivalente, agua, minerales, toxicidad.</p></div>
+          <div class="arrow"><svg class="ic"><use href="#i-arrow-right-bold"/></svg></div>
+          <div class="card"><span class="tag">4</span><h3>Interpretación</h3><p>Conclusiones y mejoras.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5.2 · Depende del equipo</div>
+      <h2>¿Qué etapa pesa más?</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card"><h3><svg class="ic"><use href="#i-cellphone"/></svg>Móviles y portátiles</h3><p>La <b>fabricación</b> es la etapa con más emisiones.</p><p style="margin-top:12px">La medida más eficaz: <b>alargar su vida útil</b>.</p></div>
+          <div class="card"><h3><svg class="ic"><use href="#i-server"/></svg>Servidores y red</h3><p>Encendidos las 24 horas: el <b>uso</b> puede pesar más, sobre todo sin electricidad renovable.</p><p style="margin-top:12px">Puede compensar cambiar un equipo viejo por otro que <b>consuma mucho menos</b>.</p></div>
+        </div>
+        <p style="margin-top:22px">Los fabricantes publican la huella de carbono de muchos modelos: consúltala antes de comprar.</p>
+      </div>
+      <p class="fuente">Fuente: <a href="https://eeb.org/?p=99997">Oficina Europea de Medio Ambiente (2019)</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5.2 · Por perfiles</div>
+      <h2>Cada perfil influye en una parte del ciclo</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card"><span class="tag">ASIR</span><ul style="margin-top:8px"><li>Comparar la huella embebida antes de comprar.</li><li>Virtualizar: menos equipos ociosos.</li><li>Electricidad renovable en el CPD.</li></ul></div>
+          <div class="card"><span class="tag">DAM</span><ul style="margin-top:8px"><li>Abusar del GPS o de la red sube el carbono <b>operacional</b>.</li><li>Exigir cada vez más RAM obliga a cambiar de móvil: sube el <b>embebido</b>.</li></ul></div>
+          <div class="card"><span class="tag">DAW</span><ul style="margin-top:8px"><li>Cada MB consume en el servidor, la red y el dispositivo.</li><li>Imágenes optimizadas, minificar y CDN.</li><li><i>Hosting</i> renovable.</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>¿Alargar o cambiar el portátil?</h2>
+      <div class="body">
+        <div class="split">
+          <div>
+            <img src="../img/empresas/appbarrio.svg" alt="Logotipo de AppBarrio" style="width:260px;display:block;margin-bottom:16px">
+            <div class="ro" style="grid-template-columns:150px 1fr 1fr;gap:8px 12px">
+              <div class="ro-h"></div><div class="ro-h">Fabricación</div><div class="ro-h">Uso al año</div>
+              <p><b>Actual</b></p><p>0 kg CO₂e (ya emitido)</p><p>30 kg CO₂e</p>
+              <p><b>Nuevo</b></p><p>250 kg CO₂e</p><p>20 kg CO₂e</p>
+            </div>
+          </div>
+          <div class="ask"><p style="font-size:26px">1. Emisiones de cada opción en los próximos <strong>4 años</strong>.<br>2. ¿Qué opción es mejor para el clima?<br>3. ¿Cuántos años tendría que usarse el nuevo para <strong>compensar</strong> su fabricación?</p></div>
+        </div>
+      </div>
+      <p class="fuente">Datos simplificados del ejercicio de los apuntes</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">5.3 · Herramientas</div>
+      <h2>¿Con qué se mide?</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card"><span class="tag">ASIR</span><ul style="margin-top:8px"><li><b>OpenLCA</b>: software libre de referencia para estudios de ACV.</li><li>Informes de huella de carbono de los fabricantes (Dell, HP, Lenovo, Apple…).</li></ul></div>
+          <div class="card"><span class="tag">DAM / DAW</span><ul style="margin-top:8px"><li><b>Website Carbon Calculator</b>: CO₂ por visita de una página.</li><li><b>EcoIndex</b>: peso, DOM y peticiones de una web.</li><li><b>Scaphandre y Kepler</b>: consumo por proceso o por contenedor.</li></ul></div>
+        </div>
+      </div>
+      <p class="fuente">Enlaces: <a href="https://www.openlca.org">OpenLCA</a> · <a href="https://www.websitecarbon.com/">Website Carbon Calculator</a> · <a href="https://www.ecoindex.fr/">EcoIndex</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>Mide una web</h2>
+      <div class="body">
+        <div class="ask"><p>Analiza con <strong>Website Carbon Calculator</strong> una web parecida al producto de tu empresa (o una que uses a menudo).</p></div>
+        <div class="grid g3" style="margin-top:26px">
+          <div class="card"><span class="tag">1</span><p style="margin-top:8px">Anota los <b>gramos de CO₂ por visita</b> y si el <i>hosting</i> es verde.</p></div>
+          <div class="card"><span class="tag">2</span><p style="margin-top:8px">Con <b>10.000 visitas al mes</b>, ¿cuántos kg de CO₂ al año?</p></div>
+          <div class="card"><span class="tag">3</span><p style="margin-top:8px">Propón <b>una mejora</b> para reducir esa cifra.</p></div>
+        </div>
+      </div>
+      <p class="fuente">Para tu plan: apartados 3 (diagnóstico) y 8 (indicadores). Lo reutilizarás en las tareas 4.T2 y 5.T1</p>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- 6. ECODISEÑO -->
+<!-- ============================================================ -->
+<section class="sec-eco" data-seccion="6. Ecodiseño">
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD6925 0%, #bf360c 100%)">
+    <div class="frame cover">
+      <div class="num">6</div>
+      <h1>Ecodiseño</h1>
+      <p>Tener en cuenta el medio ambiente desde que se diseña un producto, físico o digital.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-pencil-ruler"/></svg></div>Cuatro estrategias</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-cellphone-check"/></svg></div>Ya es obligatorio</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-account-hard-hat"/></svg></div>Por perfiles</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">6 · Por qué en el diseño</div>
+      <h2>El impacto se decide antes de fabricar</h2>
+      <div class="body">
+        <div class="split">
+          <div class="ring" style="--p:80;width:300px;height:300px"><span style="width:220px;height:220px;font-size:60px">+80 %</span></div>
+          <div>
+            <p class="lead">Más del <strong>80 %</strong> del impacto ambiental de un producto se decide en la fase de <strong>diseño</strong>.</p>
+            <p>Una vez fabricado el equipo o desplegada la aplicación, gran parte del impacto ya está «programado».</p>
+          </div>
+        </div>
+      </div>
+      <p class="fuente">Fuente: <a href="https://environment.ec.europa.eu/strategy/circular-economy/ecodesign-sustainable-products-regulation_en">Comisión Europea, Reglamento de ecodiseño</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">6.1 · Estrategias</div>
+      <h2>Cuatro estrategias, en hardware y en software</h2>
+      <div class="body">
+        <img src="../UD04/img/ecodiseno-estrategias.svg" alt="Materiales y dependencias, durabilidad y compatibilidad, eficiencia energética, fin de vida y desmontaje, con su versión de hardware y de software" style="width:1080px;display:block;margin:0 auto">
+      </div>
+      <p class="fuente">Normativa citada: <a href="https://environment.ec.europa.eu/topics/waste-and-recycling/rohs-directive_en">Directiva RoHS</a> · <a href="https://www.clearesult.com/80plus/">80 PLUS</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">6.2 · Ya es obligatorio</div>
+      <h2>Móviles y tabletas en la UE desde 2025</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card stat"><div class="num">7<small> años</small></div><div class="lbl"><b>repuestos</b> de piezas clave tras dejar de vender el modelo</div></div>
+          <div class="card stat"><div class="num">80<small> %</small></div><div class="lbl">de capacidad de la <b>batería</b> tras 800 ciclos de carga</div></div>
+          <div class="card stat"><div class="num">5<small> años</small></div><div class="lbl">de <b>actualizaciones</b> del sistema operativo tras dejar de venderse</div></div>
+        </div>
+        <p style="margin-top:22px">Además, una <strong>etiqueta energética</strong> con información de durabilidad y reparabilidad.</p>
+        <div class="ask" style="margin-top:18px"><p style="font-size:23px"><strong>Para DAM:</strong> si el sistema se actualiza durante años, tu app también debería seguir funcionando en esos móviles.</p></div>
+      </div>
+      <p class="fuente">Fuentes: <a href="https://eur-lex.europa.eu/eli/reg/2023/1670/oj">Reglamento (UE) 2023/1670</a> · <a href="https://eur-lex.europa.eu/eli/reg_del/2023/1669/oj">Reglamento Delegado (UE) 2023/1669</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">6.3 · Por perfiles</div>
+      <h2>El ecodiseño en tu trabajo</h2>
+      <div class="body">
+        <div class="grid g3">
+          <div class="card"><span class="tag">ASIR</span><p style="margin-top:8px"><b>Facilidad de mantenimiento</b></p><ul style="margin-top:6px"><li>Discos, ventiladores y fuentes <i>hot-swap</i>.</li><li>Portátiles reparables, sin RAM ni SSD soldados.</li><li>CPD que crece por módulos.</li></ul></div>
+          <div class="card"><span class="tag">DAM</span><ul style="margin-top:8px"><li>Sin bucles ni procesos en segundo plano inútiles.</li><li>Sincronizar solo lo necesario.</li><li><i>Carbon aware</i>: tareas pesadas cuando el móvil carga o hay más renovables.</li></ul></div>
+          <div class="card"><span class="tag">DAW</span><ul style="margin-top:8px"><li>DOM sencillo, imágenes comprimidas, <i>lazy loading</i>, fuentes del sistema.</li><li>Llegar a lo que se busca en pocos clics.</li><li>Web Sustainability Guidelines del W3C.</li></ul></div>
+        </div>
+      </div>
+      <p class="fuente">Enlaces: <a href="https://www.ifixit.com/laptop-repairability">iFixit, reparabilidad de portátiles</a> · <a href="https://www.w3.org/TR/web-sustainability-guidelines/">W3C Web Sustainability Guidelines</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Tu turno</div>
+      <h2>Aplica el ecodiseño</h2>
+      <div class="body">
+        <div class="grid g2">
+          <div class="card"><span class="tag">ASIR</span><h3 style="margin-top:8px"><svg class="ic"><use href="#i-laptop"/></svg>Compra de 20 portátiles</h3><p>Tu empresa del proyecto va a comprar 20 portátiles. Escribe <b>cuatro requisitos</b> para el pliego de compra, uno por cada estrategia.</p><p style="margin-top:10px;color:var(--muted)">Para tu plan: apartado 6</p></div>
+          <div class="card"><span class="tag">DAM / DAW</span><h3 style="margin-top:8px"><svg class="ic"><use href="#i-dumbbell"/></svg>App de reservas de gimnasio</h3><p>Pesa <b>180 MB</b>, consulta el servidor <b>cada 10 segundos</b> y no funciona en Android de hace 2 años. Propón <b>tres cambios</b> e indica la estrategia.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- CIERRE -->
+<!-- ============================================================ -->
+<section class="sec-fin" data-seccion="Resumen">
+
+  <section>
+    <div class="frame">
+      <div class="kicker">Resumen</div>
+      <h2>Ideas clave de la unidad</h2>
+      <div class="body">
+        <div class="grid compact" style="gap:8px !important">
+          <div class="card sec-lin sum"><div class="badge sm"><svg class="ic"><use href="#i-arrow-right-bold-box"/></svg></div><p>El modelo <b>lineal</b> agota recursos y genera residuos. La <b>obsolescencia</b> lo acelera.</p></div>
+          <div class="card sec-ver sum"><div class="badge sm"><svg class="ic"><use href="#i-leaf"/></svg></div><p>La economía <b>verde</b> busca crecer con menos emisiones. En TIC: virtualizar, mejorar el <b>PUE</b>, <i>green coding</i>.</p></div>
+          <div class="card sec-cir sum"><div class="badge sm"><svg class="ic"><use href="#i-recycle"/></svg></div><p>La economía <b>circular</b> busca que no haya residuos. Reciclar es la <b>última R</b>.</p></div>
+          <div class="card sec-ben sum"><div class="badge sm"><svg class="ic"><use href="#i-trending-up"/></svg></div><p>El desperdicio es <b>dinero perdido</b>. Objetivo: <b>desacoplar</b> la actividad del consumo de recursos.</p></div>
+          <div class="card sec-acv sum"><div class="badge sm"><svg class="ic"><use href="#i-sync"/></svg></div><p>El <b>ACV</b> mide el impacto de principio a fin. En portátiles, <b>alargar la vida</b> suele ganar.</p></div>
+          <div class="card sec-eco sum"><div class="badge sm"><svg class="ic"><use href="#i-pencil-ruler"/></svg></div><p>Más del 80 % del impacto se decide en el <b>diseño</b>, del hardware y del software.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #8bc34a 0%, #2e7d32 100%)">
+    <div class="frame cover">
+      <div class="kicker" style="color:#f1f8e9">Y ahora…</div>
+      <h1>Hacia tu plan de sostenibilidad</h1>
+      <p>En la tarea <b>4.T1</b> haces el <b>diagnóstico circular</b> de tu empresa y en la <b>4.T2</b> propones <b>objetivos SMART</b> con sus <b>indicadores</b>. Con la 4.T2 entregas tu plan en construcción.</p>
+      <div class="icons">
+        <span><div class="badge"><svg class="ic"><use href="#i-magnify"/></svg></div>3. Diagnóstico</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-target"/></svg></div>6. Objetivos y medidas</span>
+        <span><div class="badge"><svg class="ic"><use href="#i-chart-line"/></svg></div>8. Indicadores</span>
+      </div>
+    </div>
+  </section>
+
+</section>
+</div>
+</div>
+
+<div id="pie"><i></i><span></span></div>
+<div id="ayuda"><kbd>←</kbd> <kbd>→</kbd> avanzar · <kbd>Esc</kbd> vista general</div>
+
+<script src="../reveal/dist/reveal.js"></script>
+<script src="../reveal/plugin/zoom/zoom.js"></script>
+<script src="../reveal/plugin/notes/notes.js"></script>
+<script>
+  // Fuera de la vista general: solo ← y → (recorren todas las diapositivas en orden).
+  // En la vista general (Esc): los cursores se mueven por la cuadrícula
+  // (← → entre secciones, ↑ ↓ dentro de cada sección).
+  const enVista = (dentro, fuera) => () => Reveal.isOverview() ? dentro() : fuera && fuera();
+
+  Reveal.initialize({
+    width: 1280,
+    height: 720,
+    margin: 0.03,
+    center: false,
+    hash: true,
+    controls: true,
+    controlsTutorial: false,
+    progress: true,
+    slideNumber: 'c/t',
+    navigationMode: 'linear',
+    transition: 'slide',
+    backgroundTransition: 'fade',
+    keyboard: {
+      37: enVista(() => Reveal.left(), () => Reveal.prev()),   // ←
+      39: enVista(() => Reveal.right(), () => Reveal.next()),  // →
+      38: enVista(() => Reveal.up()),                          // ↑
+      40: enVista(() => Reveal.down())                         // ↓
+    },
+    plugins: [RevealZoom, RevealNotes]
+  });
+
+  // Pie con el nombre y el color de la sección actual
+  const pie = document.getElementById('pie');
+  function actualizaPie() {
+    const slide = Reveal.getCurrentSlide();
+    if (!slide) return;
+    const seccion = slide.closest('section[data-seccion]');
+    if (!seccion) return;
+    pie.querySelector('span').textContent = 'UD4 · ' + seccion.dataset.seccion;
+    pie.querySelector('i').style.background = getComputedStyle(seccion).getPropertyValue('--acc');
+  }
+  Reveal.on('ready', actualizaPie);
+  Reveal.on('slidechanged', actualizaPie);
+</script>
+</body>
+</html>
