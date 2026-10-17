@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Comparativa de PUE</title>
+  <desc id="d">Por cada kWh de los equipos TI: con PUE 2,0 se gasta 1 kWh extra (50 % del total); con la media del sector, 1,56, se gastan 0,56 kWh (36 %); en los centros de datos de Google, 1,09, se gastan 0,09 kWh (8 %).</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="1000" height="380" rx="16" fill="#ffffff"/>
+  <text x="500.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">¿Cuánta energía se va fuera de los equipos informáticos?</text>
+  <text x="250.0" y="112.0" font-size="19" font-weight="700" fill="#212121" text-anchor="end">PUE 2,0</text>
+  <text x="250.0" y="132.0" font-size="13" font-weight="400" fill="#616161" text-anchor="end">CPD poco eficiente</text>
+  <rect x="270" y="90" width="280" height="46" rx="8" fill="#0A97D9"/>
+  <text x="410.0" y="119.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1 kWh para los equipos TI</text>
+  <rect x="554" y="90" width="280" height="46" rx="8" fill="#FD9D24"/>
+  <text x="846.0" y="112.0" font-size="15" font-weight="700" fill="#E65100" text-anchor="start">+1 kWh extra</text>
+  <text x="846.0" y="131.0" font-size="13" font-weight="400" fill="#616161" text-anchor="start">50 % del total</text>
+  <text x="250.0" y="196.0" font-size="19" font-weight="700" fill="#212121" text-anchor="end">PUE 1,56</text>
+  <text x="250.0" y="216.0" font-size="13" font-weight="400" fill="#616161" text-anchor="end">Media del sector (2024)</text>
+  <rect x="270" y="174" width="280" height="46" rx="8" fill="#0A97D9"/>
+  <text x="410.0" y="203.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1 kWh para los equipos TI</text>
+  <rect x="554" y="174" width="157" height="46" rx="8" fill="#FD9D24"/>
+  <text x="722.8" y="196.0" font-size="15" font-weight="700" fill="#E65100" text-anchor="start">+0,56 kWh extra</text>
+  <text x="722.8" y="215.0" font-size="13" font-weight="400" fill="#616161" text-anchor="start">36 % del total</text>
+  <text x="250.0" y="280.0" font-size="19" font-weight="700" fill="#212121" text-anchor="end">PUE 1,09</text>
+  <text x="250.0" y="300.0" font-size="13" font-weight="400" fill="#616161" text-anchor="end">Centros de datos de Google (2024)</text>
+  <rect x="270" y="258" width="280" height="46" rx="8" fill="#0A97D9"/>
+  <text x="410.0" y="287.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1 kWh para los equipos TI</text>
+  <rect x="554" y="258" width="25" height="46" rx="8" fill="#FD9D24"/>
+  <text x="591.2" y="280.0" font-size="15" font-weight="700" fill="#E65100" text-anchor="start">+0,09 kWh extra</text>
+  <text x="591.2" y="299.0" font-size="13" font-weight="400" fill="#616161" text-anchor="start">8 % del total</text>
+  <rect x="270" y="327" width="18" height="18" rx="4" fill="#0A97D9"/>
+  <text x="296.0" y="341.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Equipos informáticos</text>
+  <rect x="490" y="327" width="18" height="18" rx="4" fill="#FD9D24"/>
+  <text x="516.0" y="341.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Refrigeración, iluminación y pérdidas</text>
+</svg>

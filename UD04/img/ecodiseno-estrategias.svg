@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Estrategias de ecodiseño</title>
+  <desc id="d">Cuatro estrategias: materiales y dependencias, durabilidad y compatibilidad, eficiencia energética, y fin de vida y desmontaje, cada una con un ejemplo de hardware y otro de software.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="960" height="470" rx="16" fill="#ffffff"/>
+  <text x="480.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Cuatro estrategias de ecodiseño</text>
+  <rect x="30.0" y="86.0" width="213" height="360" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="30" y="86" width="213" height="86" rx="12" fill="#8D6E63"/>
+  <rect x="30" y="146" width="213" height="26" fill="#8D6E63"/>
+  <text x="136.5" y="124.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Materiales y</text>
+  <text x="136.5" y="148.3" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">dependencias</text>
+  <text x="136.5" y="214.0" font-size="14" font-weight="700" fill="#616161" text-anchor="middle">Hardware (ASIR)</text>
+  <text x="136.5" y="242.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Sin tóxicos (RoHS),</text>
+  <text x="136.5" y="260.9" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">plástico reciclado</text>
+  <line x1="54" y1="296" x2="219" y2="296" stroke="#eeeeee" stroke-width="2"/>
+  <text x="136.5" y="334.0" font-size="14" font-weight="700" fill="#616161" text-anchor="middle">Software (DAM/DAW)</text>
+  <text x="136.5" y="362.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Pocas librerías,</text>
+  <text x="136.5" y="380.9" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">nada de código muerto</text>
+  <rect x="259.0" y="86.0" width="213" height="360" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="259" y="86" width="213" height="86" rx="12" fill="#3F7E44"/>
+  <rect x="259" y="146" width="213" height="26" fill="#3F7E44"/>
+  <text x="365.5" y="124.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Durabilidad y</text>
+  <text x="365.5" y="148.3" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">compatibilidad</text>
+  <text x="365.5" y="214.0" font-size="14" font-weight="700" fill="#616161" text-anchor="middle">Hardware (ASIR)</text>
+  <text x="365.5" y="242.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Piezas modulares</text>
+  <text x="365.5" y="260.9" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">y fáciles de cambiar</text>
+  <line x1="283" y1="296" x2="448" y2="296" stroke="#eeeeee" stroke-width="2"/>
+  <text x="365.5" y="334.0" font-size="14" font-weight="700" fill="#616161" text-anchor="middle">Software (DAM/DAW)</text>
+  <text x="365.5" y="362.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Funciona en equipos</text>
+  <text x="365.5" y="380.9" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">y navegadores antiguos</text>
+  <rect x="488.0" y="86.0" width="213" height="360" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="488" y="86" width="213" height="86" rx="12" fill="#FCC30B"/>
+  <rect x="488" y="146" width="213" height="26" fill="#FCC30B"/>
+  <text x="594.5" y="124.0" font-size="18" font-weight="700" fill="#212121" text-anchor="middle">Eficiencia</text>
+  <text x="594.5" y="148.3" font-size="18" font-weight="700" fill="#212121" text-anchor="middle">energética</text>
+  <text x="594.5" y="214.0" font-size="14" font-weight="700" fill="#616161" text-anchor="middle">Hardware (ASIR)</text>
+  <text x="594.5" y="242.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Fuentes 80 PLUS,</text>
+  <text x="594.5" y="260.9" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">modos de reposo</text>
+  <line x1="512" y1="296" x2="677" y2="296" stroke="#eeeeee" stroke-width="2"/>
+  <text x="594.5" y="334.0" font-size="14" font-weight="700" fill="#616161" text-anchor="middle">Software (DAM/DAW)</text>
+  <text x="594.5" y="362.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Menos CPU, red</text>
+  <text x="594.5" y="380.9" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">y batería</text>
+  <rect x="717.0" y="86.0" width="213" height="360" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="717" y="86" width="213" height="86" rx="12" fill="#0A97D9"/>
+  <rect x="717" y="146" width="213" height="26" fill="#0A97D9"/>
+  <text x="823.5" y="124.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Fin de vida y</text>
+  <text x="823.5" y="148.3" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">desmontaje</text>
+  <text x="823.5" y="214.0" font-size="14" font-weight="700" fill="#616161" text-anchor="middle">Hardware (ASIR)</text>
+  <text x="823.5" y="242.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Tornillos, no pegamento;</text>
+  <text x="823.5" y="260.9" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">plásticos etiquetados</text>
+  <line x1="741" y1="296" x2="906" y2="296" stroke="#eeeeee" stroke-width="2"/>
+  <text x="823.5" y="334.0" font-size="14" font-weight="700" fill="#616161" text-anchor="middle">Software (DAM/DAW)</text>
+  <text x="823.5" y="362.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Borrado limpio</text>
+  <text x="823.5" y="380.9" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">y portabilidad de datos</text>
+</svg>

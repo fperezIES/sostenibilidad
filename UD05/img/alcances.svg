@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Alcances 1, 2 y 3</title>
+  <desc id="d">Alcance 1: emisiones directas, como generadores o fugas de refrigerante. Alcance 2: electricidad comprada. Alcance 3: cadena de suministro antes (fabricar equipos, nube) y después (uso del software por los usuarios, residuos, viajes).</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="960" height="400" rx="16" fill="#ffffff"/>
+  <text x="480.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Alcances de las emisiones de una empresa TIC (GHG Protocol)</text>
+  <rect x="30.0" y="90.0" width="210" height="220" rx="12" fill="#ffffff" stroke="#BF8B2E" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="30" y="90" width="210" height="70" rx="12" fill="#BF8B2E"/>
+  <rect x="30" y="140" width="210" height="20" fill="#BF8B2E"/>
+  <text x="135.0" y="122.0" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Alcance 3</text>
+  <text x="135.0" y="147.0" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">Antes: cadena de suministro</text>
+  <text x="135.0" y="200.0" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">Fabricar portátiles</text>
+  <text x="135.0" y="220.2" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">y servidores</text>
+  <text x="135.0" y="240.5" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">Servicios en la nube</text>
+  <text x="135.0" y="260.8" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">contratados</text>
+  <rect x="260" y="326" width="440" height="34" rx="17" fill="#19486A"/>
+  <rect x="260.0" y="90.0" width="210" height="220" rx="12" fill="#ffffff" stroke="#FD9D24" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="260" y="90" width="210" height="70" rx="12" fill="#FD9D24"/>
+  <rect x="260" y="140" width="210" height="20" fill="#FD9D24"/>
+  <text x="365.0" y="122.0" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Alcance 2</text>
+  <text x="365.0" y="147.0" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">Energía comprada</text>
+  <text x="365.0" y="200.0" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">Electricidad de la</text>
+  <text x="365.0" y="220.2" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">oficina y del CPD</text>
+  <rect x="260" y="326" width="440" height="34" rx="17" fill="#19486A"/>
+  <rect x="490.0" y="90.0" width="210" height="220" rx="12" fill="#ffffff" stroke="#E5243B" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="490" y="90" width="210" height="70" rx="12" fill="#E5243B"/>
+  <rect x="490" y="140" width="210" height="20" fill="#E5243B"/>
+  <text x="595.0" y="122.0" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Alcance 1</text>
+  <text x="595.0" y="147.0" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">Directas: en la empresa</text>
+  <text x="595.0" y="200.0" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">Generador diésel</text>
+  <text x="595.0" y="220.2" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">Fugas de gas</text>
+  <text x="595.0" y="240.5" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">refrigerante</text>
+  <text x="595.0" y="260.8" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">Vehículos propios</text>
+  <rect x="260" y="326" width="440" height="34" rx="17" fill="#19486A"/>
+  <rect x="720.0" y="90.0" width="210" height="220" rx="12" fill="#ffffff" stroke="#BF8B2E" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="720" y="90" width="210" height="70" rx="12" fill="#BF8B2E"/>
+  <rect x="720" y="140" width="210" height="20" fill="#BF8B2E"/>
+  <text x="825.0" y="122.0" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Alcance 3</text>
+  <text x="825.0" y="147.0" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">Después: uso y fin de vida</text>
+  <text x="825.0" y="200.0" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">Energía de los usuarios</text>
+  <text x="825.0" y="220.2" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">al usar el software</text>
+  <text x="825.0" y="240.5" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">Residuos de equipos</text>
+  <text x="825.0" y="260.8" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">Viajes de trabajo</text>
+  <rect x="260" y="326" width="440" height="34" rx="17" fill="#19486A"/>
+  <text x="480.0" y="349.0" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Emisiones de la actividad propia de la empresa</text>
+  <text x="480.0" y="386.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle" font-style="italic">Las empresas obligadas deben calcular, como mínimo, los alcances 1 y 2 (RD 214/2025).</text>
+</svg>

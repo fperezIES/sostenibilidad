@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">La economía lineal</title>
+  <desc id="d">Cuatro pasos en línea: extraer, fabricar, usar y tirar, con ejemplos TIC. Datos: 62 millones de toneladas de residuos electrónicos en 2022, solo el 22,3 % reciclado, y solo el 6,9 % de los materiales de la economía mundial procede del reciclaje.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="960" height="400" rx="16" fill="#ffffff"/>
+  <text x="480.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">La economía lineal: extraer, fabricar, usar y tirar</text>
+  <rect x="40.0" y="96.0" width="190" height="100" rx="12" fill="#8D6E63" filter="url(#shadow)"/>
+  <text x="135.0" y="156.0" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">Extraer</text>
+  <text x="135.0" y="230.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Minerales: cobalto,</text>
+  <text x="135.0" y="248.9" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">oro, tierras raras</text>
+  <path d="M236.0,146.0 L270.0,146.0" stroke="#616161" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <rect x="276.0" y="96.0" width="190" height="100" rx="12" fill="#78909C" filter="url(#shadow)"/>
+  <text x="371.0" y="156.0" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">Fabricar</text>
+  <text x="371.0" y="230.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Chips, placas,</text>
+  <text x="371.0" y="248.9" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">baterías, pantallas</text>
+  <path d="M472.0,146.0 L506.0,146.0" stroke="#616161" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <rect x="512.0" y="96.0" width="190" height="100" rx="12" fill="#0A97D9" filter="url(#shadow)"/>
+  <text x="607.0" y="156.0" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">Usar</text>
+  <text x="607.0" y="230.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Pocos años de uso;</text>
+  <text x="607.0" y="248.9" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">software cada vez más pesado</text>
+  <path d="M708.0,146.0 L742.0,146.0" stroke="#616161" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <rect x="748.0" y="96.0" width="190" height="100" rx="12" fill="#E5243B" filter="url(#shadow)"/>
+  <text x="843.0" y="156.0" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">Tirar</text>
+  <text x="843.0" y="230.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Residuo electrónico</text>
+  <text x="843.0" y="248.9" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">(RAEE)</text>
+  <rect x="30" y="300" width="900" height="72" rx="12" fill="#FFF3E0"/>
+  <text x="60.0" y="330.0" font-size="26" font-weight="700" fill="#E65100" text-anchor="start">62 Mt</text>
+  <text x="60.0" y="356.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">de residuos electrónicos en 2022</text>
+  <text x="390.0" y="330.0" font-size="26" font-weight="700" fill="#E65100" text-anchor="start">22,3 %</text>
+  <text x="390.0" y="356.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">reciclado de forma documentada</text>
+  <text x="690.0" y="330.0" font-size="26" font-weight="700" fill="#E65100" text-anchor="start">6,9 %</text>
+  <text x="690.0" y="356.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">de los materiales usados es reciclado</text>
+</svg>

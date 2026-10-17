@@ -1,7 +1,4 @@
-<!doctype html>
-<html lang="es">
-
-<head>
+<!DOCTYPE html><html lang="es"><head>
 <meta charset="utf-8">
 <!--
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -16,18 +13,23 @@
 <link rel="stylesheet" href="reveal/dist/theme/white.css" id="theme">
 <link rel="stylesheet" href="reveal/plugin/highlight/monokai.css">
 <!-- link rel="icon" type="image/x-icon" href="../images/logo.svg" -->
-</head>
+<link href="assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
 
 <body>   
  <div class="reveal">
     <div class="slides">
-            <section data-markdown 
-                data-separator="^\n---\n"
-                        data-separator-vertical="^\n--\n"
-                        data-separator-notes="^Note:"
-                        data-charset="utf-8">>
-                <textarea data-template id="mdcontent">
-                    <!-- .slide: data-background="#2E7D32" -->
+            <section data-markdown="" data-separator="^\n---\n" data-separator-vertical="^\n--\n" data-separator-notes="^Note:" data-charset="utf-8">&gt;
+                <textarea data-template="" id="mdcontent">                    &lt;!-- .slide: data-background="#2E7D32" --&gt;
 
 ## Sostenibilidad aplicada al sistema productivo
 
@@ -45,7 +47,7 @@
 
 ---
 
-<!-- .slide: data-background="#A5D6A7" -->
+&lt;!-- .slide: data-background="#A5D6A7" --&gt;
 
 ## Secuenciación
 ### Unidades didácticas
@@ -81,7 +83,7 @@
 
 ---
 
-<!-- .slide: data-background="#A5D6A7" -->
+&lt;!-- .slide: data-background="#A5D6A7" --&gt;
 
 
 ### Contenidos
@@ -184,7 +186,7 @@
 
 ---
 
-<!-- .slide: data-background="#A5D6A7" -->
+&lt;!-- .slide: data-background="#A5D6A7" --&gt;
 
 ## Metodología
 
@@ -220,7 +222,7 @@
 
 ---
 
-<!-- .slide: data-background="#A5D6A7" -->
+&lt;!-- .slide: data-background="#A5D6A7" --&gt;
 
 ## Evaluación
 
@@ -228,11 +230,11 @@
 
 ### Instrumentos de evaluación
 
--    **Pruebas objetivas** una o varias en cada evaluación. (Tests)
+- &nbsp;&nbsp; **Pruebas objetivas** una o varias en cada evaluación. (Tests)
 
--    Ejercicios o **prácticas** individuales o grupales. Algunas de las cuales requerirán defensa presencial o realización de una presentación.
+- &nbsp;&nbsp; Ejercicios o **prácticas** individuales o grupales. Algunas de las cuales requerirán defensa presencial o realización de una presentación.
 
--    Realización de **plan de sostenibilidad**, que incluirá una presentación del mismo.
+- &nbsp;&nbsp; Realización de **plan de sostenibilidad**, que incluirá una presentación del mismo.
 
 --
 
@@ -250,15 +252,15 @@
 
 | Tarea                   | Porcentaje | Requisito |
 | ----------------------- | ---------- | --------- |
-| Exámenes                | 40%        | >=4       |
-| Ejercicios obligatorios | 60%        | >=4       |
+| Exámenes                | 40%        | &gt;=4       |
+| Ejercicios obligatorios | 60%        | &gt;=4       |
 
 --
 
 ### Evaluación final
 
 - **Nota final** = 50% Media de evaluaciones + 50% Nota plan de sostenibilidad
-- Aprobado: **nota final >= 5**
+- Aprobado: **nota final &gt;= 5**
 
 --
 
@@ -266,11 +268,11 @@
 
 - En caso de no superar la evaluación del módulo en la evaluación continua (Convocatoria ordinaria) se podrá aprobar en la convocatoria extraordinaria superando:
 
-	-       La entrega y presentación de un **plan de sostenibilidad**
+	-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; La entrega y presentación de un **plan de sostenibilidad**
 	
-	-       Realizando un **examen** sobre todo el contenido del módulo
+	-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Realizando un **examen** sobre todo el contenido del módulo
 
-> Nota final extraordinaria = 50% Plan de sostenibilidad + 50% Examen
+&gt; Nota final extraordinaria = 50% Plan de sostenibilidad + 50% Examen
 
 
 
@@ -305,8 +307,11 @@
                 plugins: [RevealZoom, RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.KaTeX ]
         });
     </script>
-</body>
-</html>
 
 
 
+
+
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Normativa a lo largo de la vida de un CPD</title>
+  <desc id="d">Cuatro momentos: construir (evaluación ambiental y concesión de agua), funcionar (eficiencia del CPD, gases fluorados, ruido y aire), medir e informar (huella de carbono) y retirar equipos (RAEE y reutilización). Si hay un daño ambiental, la empresa debe repararlo.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="1000" height="470" rx="16" fill="#ffffff"/>
+  <text x="500.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Qué normas se aplican en cada momento de la vida de un CPD</text>
+  <polygon points="29,80 245,80 269,115.0 245,150 29,150 29,115.0" fill="#8D6E63" filter="url(#shadow)"/>
+  <text x="147.0" y="123.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Construir</text>
+  <rect x="43.0" y="172.0" width="200" height="168" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <text x="143.0" y="216.0" font-size="15" font-weight="700" fill="#212121" text-anchor="middle">Evaluación ambiental</text>
+  <text x="143.0" y="238.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">Ley 21/2013</text>
+  <text x="143.0" y="290.0" font-size="15" font-weight="700" fill="#212121" text-anchor="middle">Concesión de agua</text>
+  <text x="143.0" y="312.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">Ley de Aguas</text>
+  <polygon points="263,80 479,80 503,115.0 479,150 263,150 287,115.0" fill="#00689D" filter="url(#shadow)"/>
+  <text x="387.0" y="123.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Funcionar</text>
+  <rect x="277.0" y="172.0" width="200" height="168" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <text x="377.0" y="216.0" font-size="15" font-weight="700" fill="#212121" text-anchor="middle">Eficiencia del CPD</text>
+  <text x="377.0" y="238.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">Directiva (UE) 2023/1791</text>
+  <text x="377.0" y="290.0" font-size="15" font-weight="700" fill="#212121" text-anchor="middle">Gases, ruido y aire</text>
+  <text x="377.0" y="312.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">Reg. (UE) 2024/573 y otras</text>
+  <polygon points="497,80 713,80 737,115.0 713,150 497,150 521,115.0" fill="#3F7E44" filter="url(#shadow)"/>
+  <text x="621.0" y="123.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Medir e informar</text>
+  <rect x="511.0" y="172.0" width="200" height="168" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <text x="611.0" y="216.0" font-size="15" font-weight="700" fill="#212121" text-anchor="middle">Huella de carbono</text>
+  <text x="611.0" y="238.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">Ley 7/2021</text>
+  <text x="611.0" y="290.0" font-size="15" font-weight="700" fill="#212121" text-anchor="middle">Plan de reducción</text>
+  <text x="611.0" y="312.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">RD 214/2025</text>
+  <polygon points="731,80 947,80 971,115.0 947,150 731,150 755,115.0" fill="#BF8B2E" filter="url(#shadow)"/>
+  <text x="855.0" y="123.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Retirar equipos</text>
+  <rect x="745.0" y="172.0" width="200" height="168" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <text x="845.0" y="216.0" font-size="15" font-weight="700" fill="#212121" text-anchor="middle">Gestor de RAEE</text>
+  <text x="845.0" y="238.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">RD 110/2015</text>
+  <text x="845.0" y="290.0" font-size="15" font-weight="700" fill="#212121" text-anchor="middle">Reutilizar antes</text>
+  <text x="845.0" y="312.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">Ley 7/2022</text>
+  <rect x="40" y="370" width="920" height="70" rx="14" fill="#E5243B" opacity="0.12"/>
+  <text x="500.0" y="400.0" font-size="16" font-weight="700" fill="#B71C1C" text-anchor="middle">Si algo sale mal (por ejemplo, el vertido de las baterías de un SAI)</text>
+  <text x="500.0" y="424.0" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">"Quien contamina, paga": la empresa debe reparar el daño (Ley 26/2007)</text>
+</svg>

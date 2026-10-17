@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Del tema material al indicador</title>
+  <desc id="d">Cadena de ejemplo: el tema material energía y cambio climático lleva al objetivo de bajar el PUE de 1,8 a 1,4 antes de diciembre de 2027, medido con el PUE medio mensual y revisado cada mes. Barra de progreso: línea base 1,8, valor actual 1,6 y meta 1,4.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="1000" height="420" rx="16" fill="#ffffff"/>
+  <text x="500.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Del tema material al indicador</text>
+  <rect x="15.0" y="80.0" width="205" height="140" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="15.0" y="80" width="205" height="46" rx="12" fill="#19486A"/>
+  <rect x="15.0" y="110" width="205" height="16" fill="#19486A"/>
+  <text x="117.5" y="110.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Tema material</text>
+  <text x="117.5" y="160.0" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">Energía y</text>
+  <text x="117.5" y="180.2" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">cambio climático</text>
+  <text x="208.0" y="210.0" font-size="12" font-weight="400" fill="#616161" text-anchor="end" font-style="italic">pág. 4</text>
+  <path d="M226.0,150.0 L264.0,150.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect x="270.0" y="80.0" width="205" height="140" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="270.0" y="80" width="205" height="46" rx="12" fill="#3F7E44"/>
+  <rect x="270.0" y="110" width="205" height="16" fill="#3F7E44"/>
+  <text x="372.5" y="110.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Objetivo SMART</text>
+  <text x="372.5" y="160.0" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">PUE de 1,8 a 1,4</text>
+  <text x="372.5" y="180.2" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">antes de 12/2027</text>
+  <text x="463.0" y="210.0" font-size="12" font-weight="400" fill="#616161" text-anchor="end" font-style="italic">pág. 5</text>
+  <path d="M481.0,150.0 L519.0,150.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect x="525.0" y="80.0" width="205" height="140" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="525.0" y="80" width="205" height="46" rx="12" fill="#0A97D9"/>
+  <rect x="525.0" y="110" width="205" height="16" fill="#0A97D9"/>
+  <text x="627.5" y="110.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Indicador</text>
+  <text x="627.5" y="160.0" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">PUE medio</text>
+  <text x="627.5" y="180.2" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">mensual</text>
+  <text x="718.0" y="210.0" font-size="12" font-weight="400" fill="#616161" text-anchor="end" font-style="italic">pág. 6</text>
+  <path d="M736.0,150.0 L774.0,150.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect x="780.0" y="80.0" width="205" height="140" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="780.0" y="80" width="205" height="46" rx="12" fill="#FD9D24"/>
+  <rect x="780.0" y="110" width="205" height="16" fill="#FD9D24"/>
+  <text x="882.5" y="110.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Seguimiento</text>
+  <text x="882.5" y="160.0" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">Cada mes, por el</text>
+  <text x="882.5" y="180.2" font-size="15" font-weight="400" fill="#212121" text-anchor="middle">resp. de sistemas</text>
+  <text x="973.0" y="210.0" font-size="12" font-weight="400" fill="#616161" text-anchor="end" font-style="italic">pág. 7</text>
+  <text x="500.0" y="268.0" font-size="16" font-weight="700" fill="#212121" text-anchor="middle">El indicador compara la situación actual con la línea base y la meta</text>
+  <rect x="150" y="300" width="700" height="22" rx="11" fill="#eeeeee"/>
+  <rect x="150" y="300" width="350" height="22" rx="11" fill="#3F7E44"/>
+  <circle cx="150" cy="311" r="13" fill="#ffffff" stroke="#616161" stroke-width="4"/>
+  <text x="150.0" y="358.0" font-size="20" font-weight="700" fill="#616161" text-anchor="middle">1,8</text>
+  <text x="150.0" y="380.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">Línea base 2026</text>
+  <circle cx="500" cy="311" r="13" fill="#ffffff" stroke="#3F7E44" stroke-width="4"/>
+  <text x="500.0" y="358.0" font-size="20" font-weight="700" fill="#3F7E44" text-anchor="middle">1,6</text>
+  <text x="500.0" y="380.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">Valor actual</text>
+  <circle cx="850" cy="311" r="13" fill="#ffffff" stroke="#19486A" stroke-width="4"/>
+  <text x="850.0" y="358.0" font-size="20" font-weight="700" fill="#19486A" text-anchor="middle">1,4</text>
+  <text x="850.0" y="380.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">Meta 12/2027</text>
+</svg>

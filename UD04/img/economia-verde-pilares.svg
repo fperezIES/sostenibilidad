@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Pilares de la economía verde</title>
+  <desc id="d">Tres pilares según el PNUMA: baja en carbono, eficiente en recursos y socialmente inclusiva, cada uno con tres ejemplos del sector TIC.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="1000" height="400" rx="16" fill="#ffffff"/>
+  <text x="500.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Los tres pilares de la economía verde y su versión TIC</text>
+  <rect x="30.0" y="80.0" width="300" height="290" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="30.0" y="80" width="300" height="62" rx="12" fill="#3F7E44"/>
+  <rect x="30.0" y="120" width="300" height="22" fill="#3F7E44"/>
+  <text x="180.0" y="119.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Baja en carbono</text>
+  <text x="180.0" y="172.0" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">Medir y reducir emisiones;</text>
+  <text x="180.0" y="192.2" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">energías renovables</text>
+  <text x="180.0" y="230.0" font-size="13" font-weight="700" fill="#3F7E44" text-anchor="middle">En TIC</text>
+  <rect x="54.0" y="244" width="252" height="30" rx="15" fill="#3F7E44" opacity="0.13"/>
+  <text x="180.0" y="264.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Renovables en el CPD y la nube</text>
+  <rect x="54.0" y="284" width="252" height="30" rx="15" fill="#3F7E44" opacity="0.13"/>
+  <text x="180.0" y="304.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Medir la huella por alcances</text>
+  <rect x="54.0" y="324" width="252" height="30" rx="15" fill="#3F7E44" opacity="0.13"/>
+  <text x="180.0" y="344.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Apagar lo que no se usa</text>
+  <rect x="350.0" y="80.0" width="300" height="290" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="350.0" y="80" width="300" height="62" rx="12" fill="#FD6925"/>
+  <rect x="350.0" y="120" width="300" height="22" fill="#FD6925"/>
+  <text x="500.0" y="119.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Eficiente en recursos</text>
+  <text x="500.0" y="172.0" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">Crecer sin gastar al mismo</text>
+  <text x="500.0" y="192.2" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">ritmo energía y materiales</text>
+  <text x="500.0" y="230.0" font-size="13" font-weight="700" fill="#FD6925" text-anchor="middle">En TIC</text>
+  <rect x="374.0" y="244" width="252" height="30" rx="15" fill="#FD6925" opacity="0.13"/>
+  <text x="500.0" y="264.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Virtualizar y consolidar</text>
+  <rect x="374.0" y="284" width="252" height="30" rx="15" fill="#FD6925" opacity="0.13"/>
+  <text x="500.0" y="304.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Código eficiente</text>
+  <rect x="374.0" y="324" width="252" height="30" rx="15" fill="#FD6925" opacity="0.13"/>
+  <text x="500.0" y="344.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Alargar la vida del hardware</text>
+  <rect x="670.0" y="80.0" width="300" height="290" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="670.0" y="80" width="300" height="62" rx="12" fill="#DD1367"/>
+  <rect x="670.0" y="120" width="300" height="22" fill="#DD1367"/>
+  <text x="820.0" y="119.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Socialmente inclusiva</text>
+  <text x="820.0" y="172.0" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">Empleo en la transición;</text>
+  <text x="820.0" y="192.2" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">que nadie quede atrás</text>
+  <text x="820.0" y="230.0" font-size="13" font-weight="700" fill="#DD1367" text-anchor="middle">En TIC</text>
+  <rect x="694.0" y="244" width="252" height="30" rx="15" fill="#DD1367" opacity="0.13"/>
+  <text x="820.0" y="264.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Accesibilidad digital</text>
+  <rect x="694.0" y="284" width="252" height="30" rx="15" fill="#DD1367" opacity="0.13"/>
+  <text x="820.0" y="304.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Formación de la plantilla</text>
+  <rect x="694.0" y="324" width="252" height="30" rx="15" fill="#DD1367" opacity="0.13"/>
+  <text x="820.0" y="344.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Software para equipos antiguos</text>
+</svg>

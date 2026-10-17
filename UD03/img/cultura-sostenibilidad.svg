@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Ciclo de la cultura de la sostenibilidad</title>
+  <desc id="d">Tras el compromiso de la dirección, un ciclo de mejora continua: comité, diagnóstico, formación, acciones y auditoría, que vuelve al comité.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="900" height="620" rx="16" fill="#ffffff"/>
+  <text x="450.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Cómo se implanta la cultura de la sostenibilidad</text>
+  <path d="M596.3,172.3 A185,185 0 0 1 673.8,228.6" fill="none" stroke="#616161" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M714.7,354.7 A185,185 0 0 1 685.2,445.8" fill="none" stroke="#616161" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M577.9,523.7 A185,185 0 0 1 482.1,523.7" fill="none" stroke="#616161" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M374.8,445.8 A185,185 0 0 1 345.3,354.7" fill="none" stroke="#616161" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M386.2,228.6 A185,185 0 0 1 463.7,172.3" fill="none" stroke="#616161" stroke-width="3" marker-end="url(#arrow)"/>
+  <circle cx="530.0" cy="160.0" r="72" fill="#00689D" filter="url(#shadow)"/>
+  <text x="530.0" y="157.0" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Comité de</text>
+  <text x="530.0" y="177.2" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">sostenibilidad</text>
+  <circle cx="705.9" cy="287.8" r="72" fill="#0A97D9" filter="url(#shadow)"/>
+  <text x="705.9" y="284.8" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Diagnóstico:</text>
+  <text x="705.9" y="305.1" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">qué mejorar</text>
+  <circle cx="638.7" cy="494.7" r="72" fill="#4C9F38" filter="url(#shadow)"/>
+  <text x="638.7" y="491.7" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Formación y</text>
+  <text x="638.7" y="511.9" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">concienciación</text>
+  <circle cx="421.3" cy="494.7" r="72" fill="#56C02B" filter="url(#shadow)"/>
+  <text x="421.3" y="491.7" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Acciones en cada</text>
+  <text x="421.3" y="511.9" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">departamento</text>
+  <circle cx="354.1" cy="287.8" r="72" fill="#FD9D24" filter="url(#shadow)"/>
+  <text x="354.1" y="284.8" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Auditoría</text>
+  <text x="354.1" y="305.1" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">y medición</text>
+  <text x="530.0" y="341.0" font-size="20" font-weight="700" fill="#616161" text-anchor="middle">Mejora</text>
+  <text x="530.0" y="368.0" font-size="20" font-weight="700" fill="#616161" text-anchor="middle">continua</text>
+  <rect x="25" y="133" width="210" height="84" rx="12" fill="#19486A" filter="url(#shadow)"/>
+  <text x="130.0" y="171.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Compromiso de</text>
+  <text x="130.0" y="193.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">la dirección</text>
+  <path d="M235,165 C310,145 398.0,160.0 454.0,160.0" fill="none" stroke="#616161" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="130.0" y="245.0" font-size="14" font-weight="400" fill="#616161" text-anchor="middle" font-style="italic">Punto de partida</text>
+</svg>

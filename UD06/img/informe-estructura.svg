@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Estructura del informe de sostenibilidad</title>
+  <desc id="d">Las seis partes del informe y el apartado del plan del que sale cada una: mensaje de la Dirección (apartado 2), la empresa (1), grupos de interés y materialidad (4 y 5), resultados por tema material (6 y 8), objetivos no cumplidos (10) y próximos objetivos (6).</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="1000" height="600" rx="16" fill="#ffffff"/>
+  <text x="500.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">El informe de sostenibilidad sale del plan</text>
+  <rect x="90.0" y="76.0" width="510" height="500" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
+  <text x="345.0" y="106.0" font-size="15" font-weight="700" fill="#616161" text-anchor="middle">INFORME DE SOSTENIBILIDAD</text>
+  <rect x="110" y="124" width="470" height="64" rx="10" fill="#19486A" opacity="0.12"/>
+  <rect x="110" y="124" width="8" height="64" rx="4" fill="#19486A"/>
+  <circle cx="148" cy="156.0" r="16" fill="#19486A"/>
+  <text x="148.0" y="162.0" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="178.0" y="152.0" font-size="17" font-weight="700" fill="#212121" text-anchor="start">Mensaje de la Dirección</text>
+  <text x="178.0" y="174.0" font-size="14" font-weight="400" fill="#616161" text-anchor="start">Por qué y a qué se compromete</text>
+  <path d="M604.0,156.0 L640.0,156.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="650.0" y="161.0" font-size="15" font-weight="400" fill="#212121" text-anchor="start">2. Compromiso de la Dirección</text>
+  <rect x="110" y="198" width="470" height="64" rx="10" fill="#00689D" opacity="0.12"/>
+  <rect x="110" y="198" width="8" height="64" rx="4" fill="#00689D"/>
+  <circle cx="148" cy="230.0" r="16" fill="#00689D"/>
+  <text x="148.0" y="236.0" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="178.0" y="226.0" font-size="17" font-weight="700" fill="#212121" text-anchor="start">La empresa y su negocio</text>
+  <text x="178.0" y="248.0" font-size="14" font-weight="400" fill="#616161" text-anchor="start">Actividad, misión y ODS prioritarios</text>
+  <path d="M604.0,230.0 L640.0,230.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="650.0" y="235.0" font-size="15" font-weight="400" fill="#212121" text-anchor="start">1. Presentación de la empresa</text>
+  <rect x="110" y="272" width="470" height="64" rx="10" fill="#0A97D9" opacity="0.12"/>
+  <rect x="110" y="272" width="8" height="64" rx="4" fill="#0A97D9"/>
+  <circle cx="148" cy="304.0" r="16" fill="#0A97D9"/>
+  <text x="148.0" y="310.0" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="178.0" y="300.0" font-size="17" font-weight="700" fill="#212121" text-anchor="start">Grupos de interés y materialidad</text>
+  <text x="178.0" y="322.0" font-size="14" font-weight="400" fill="#616161" text-anchor="start">Quién importa y qué temas son clave</text>
+  <path d="M604.0,304.0 L640.0,304.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="650.0" y="309.0" font-size="15" font-weight="400" fill="#212121" text-anchor="start">4 y 5. Grupos y materialidad</text>
+  <rect x="110" y="346" width="470" height="64" rx="10" fill="#3F7E44" opacity="0.12"/>
+  <rect x="110" y="346" width="8" height="64" rx="4" fill="#3F7E44"/>
+  <circle cx="148" cy="378.0" r="16" fill="#3F7E44"/>
+  <text x="148.0" y="384.0" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="178.0" y="374.0" font-size="17" font-weight="700" fill="#212121" text-anchor="start">Resultados por tema material</text>
+  <text x="178.0" y="396.0" font-size="14" font-weight="400" fill="#616161" text-anchor="start">Objetivos, indicadores y avance</text>
+  <path d="M604.0,378.0 L640.0,378.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="650.0" y="383.0" font-size="15" font-weight="400" fill="#212121" text-anchor="start">6 y 8. Objetivos e indicadores</text>
+  <rect x="110" y="420" width="470" height="64" rx="10" fill="#FD6925" opacity="0.12"/>
+  <rect x="110" y="420" width="8" height="64" rx="4" fill="#FD6925"/>
+  <circle cx="148" cy="452.0" r="16" fill="#FD6925"/>
+  <text x="148.0" y="458.0" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+  <text x="178.0" y="448.0" font-size="17" font-weight="700" fill="#212121" text-anchor="start">Objetivos no cumplidos</text>
+  <text x="178.0" y="470.0" font-size="14" font-weight="400" fill="#616161" text-anchor="start">Motivo y medidas correctoras</text>
+  <path d="M604.0,452.0 L640.0,452.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="650.0" y="457.0" font-size="15" font-weight="400" fill="#212121" text-anchor="start">10. Seguimiento y evaluación</text>
+  <rect x="110" y="494" width="470" height="64" rx="10" fill="#4C9F38" opacity="0.12"/>
+  <rect x="110" y="494" width="8" height="64" rx="4" fill="#4C9F38"/>
+  <circle cx="148" cy="526.0" r="16" fill="#4C9F38"/>
+  <text x="148.0" y="532.0" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+  <text x="178.0" y="522.0" font-size="17" font-weight="700" fill="#212121" text-anchor="start">Próximos objetivos</text>
+  <text x="178.0" y="544.0" font-size="14" font-weight="400" fill="#616161" text-anchor="start">Lo que viene el año siguiente</text>
+  <path d="M604.0,526.0 L640.0,526.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="650.0" y="531.0" font-size="15" font-weight="400" fill="#212121" text-anchor="start">6. Objetivos (nueva vuelta)</text>
+  <text x="650.0" y="118.0" font-size="14" font-weight="700" fill="#616161" text-anchor="start">Sale del apartado del plan</text>
+</svg>

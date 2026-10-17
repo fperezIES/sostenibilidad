@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Triple impacto</title>
+  <desc id="d">Tres círculos superpuestos: económico, social y ambiental. En el centro, la sostenibilidad.</desc>
+  <rect width="720" height="560" rx="16" fill="#ffffff"/>
+  <circle cx="270" cy="210" r="160" fill="#1e88e5" fill-opacity="0.28" stroke="#1565c0" stroke-width="2"/>
+  <circle cx="450" cy="210" r="160" fill="#fb8c00" fill-opacity="0.28" stroke="#ef6c00" stroke-width="2"/>
+  <circle cx="360" cy="360" r="160" fill="#43a047" fill-opacity="0.28" stroke="#2e7d32" stroke-width="2"/>
+  <g font-size="22" font-weight="700" text-anchor="middle">
+    <text x="215" y="140" fill="#0d47a1">Social</text>
+    <text x="505" y="140" fill="#e65100">Económico</text>
+    <text x="360" y="470" fill="#1b5e20">Ambiental</text>
+  </g>
+  <g font-size="15" text-anchor="middle" fill="#212121">
+    <text x="215" y="165">People · Personas</text>
+    <text x="505" y="165">Profit · Prosperidad</text>
+    <text x="360" y="495">Planet · Planeta</text>
+    <text x="195" y="192">Accesibilidad</text>
+    <text x="195" y="212">Privacidad (RGPD)</text>
+    <text x="195" y="232">Igualdad en la plantilla</text>
+    <text x="525" y="192">Ahorro energético</text>
+    <text x="525" y="212">Menor coste en la nube</text>
+    <text x="525" y="232">Innovación</text>
+    <text x="360" y="410">Eficiencia del CPD</text>
+    <text x="360" y="432">Alargar la vida del hardware</text>
+  </g>
+  <g font-size="13" text-anchor="middle" fill="#424242" font-style="italic">
+    <text x="360" y="150">Viable y justo</text>
+    <text x="270" y="335">Habitable</text>
+    <text x="450" y="335">Eficiente</text>
+  </g>
+  <circle cx="360" cy="260" r="46" fill="#ffffff" stroke="#616161" stroke-width="1.5"/>
+  <text x="360" y="256" font-size="14" font-weight="700" text-anchor="middle" fill="#212121">Sostenible</text>
+  <text x="360" y="274" font-size="12" text-anchor="middle" fill="#424242">los 3 a la vez</text>
+</svg>

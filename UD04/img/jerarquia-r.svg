@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 560" width="1040" height="560" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Jerarquía de las R</title>
+  <desc id="d">Seis estrategias ordenadas por prioridad: repensar, reducir, reutilizar, reparar, restaurar y reciclar, con un ejemplo de sistemas y otro de desarrollo para cada una. Reciclar es la última opción.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="1040" height="560" rx="16" fill="#ffffff"/>
+  <text x="520.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">La jerarquía de las R: de lo más a lo menos sostenible</text>
+  <text x="470.0" y="92.0" font-size="15" font-weight="700" fill="#616161" text-anchor="start">Sistemas (ASIR)</text>
+  <text x="770.0" y="92.0" font-size="15" font-weight="700" fill="#616161" text-anchor="start">Desarrollo (DAM/DAW)</text>
+  <rect x="30.0" y="110.0" width="400" height="62" rx="12" fill="#3F7E44" filter="url(#shadow)"/>
+  <text x="50.0" y="149.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">1. Repensar / Rechazar</text>
+  <text x="470.0" y="136.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Virtualizar en vez de comprar</text>
+  <text x="770.0" y="136.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">¿Hace falta esa función pesada?</text>
+  <line x1="460" y1="172" x2="1015" y2="172" stroke="#eeeeee" stroke-width="1"/>
+  <rect x="45.0" y="182.0" width="370" height="62" rx="12" fill="#56C02B" filter="url(#shadow)"/>
+  <text x="65.0" y="221.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">2. Reducir</text>
+  <text x="470.0" y="208.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Menos equipos y menos consumo</text>
+  <text x="770.0" y="208.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Menos CPU, memoria y datos</text>
+  <line x1="460" y1="244" x2="1015" y2="244" stroke="#eeeeee" stroke-width="1"/>
+  <rect x="60.0" y="254.0" width="340" height="62" rx="12" fill="#A4C639" filter="url(#shadow)"/>
+  <text x="80.0" y="293.0" font-size="19" font-weight="700" fill="#212121" text-anchor="start">3. Reutilizar</text>
+  <text x="470.0" y="280.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Segunda vida a PCs y servidores</text>
+  <text x="770.0" y="280.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Reutilizar módulos y librerías</text>
+  <line x1="460" y1="316" x2="1015" y2="316" stroke="#eeeeee" stroke-width="1"/>
+  <rect x="75.0" y="326.0" width="310" height="62" rx="12" fill="#FCC30B" filter="url(#shadow)"/>
+  <text x="95.0" y="365.0" font-size="19" font-weight="700" fill="#212121" text-anchor="start">4. Reparar</text>
+  <text x="470.0" y="352.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Cambiar la pieza, no el equipo</text>
+  <text x="770.0" y="352.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Corregir deuda técnica, no reescribir</text>
+  <line x1="460" y1="388" x2="1015" y2="388" stroke="#eeeeee" stroke-width="1"/>
+  <rect x="90.0" y="398.0" width="280" height="62" rx="12" fill="#FD9D24" filter="url(#shadow)"/>
+  <text x="110.0" y="437.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">5. Reacondicionar</text>
+  <text x="470.0" y="424.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Comprar equipos reacondicionados</text>
+  <text x="770.0" y="424.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Modernizar aplicaciones antiguas</text>
+  <line x1="460" y1="460" x2="1015" y2="460" stroke="#eeeeee" stroke-width="1"/>
+  <rect x="105.0" y="470.0" width="250" height="62" rx="12" fill="#E5243B" filter="url(#shadow)"/>
+  <text x="125.0" y="509.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="start">6. Reciclar</text>
+  <text x="470.0" y="496.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Gestor autorizado de RAEE</text>
+  <text x="770.0" y="496.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Retirar software y datos que no se usan</text>
+  <line x1="460" y1="532" x2="1015" y2="532" stroke="#eeeeee" stroke-width="1"/>
+  <path d="M445.0,118.0 L445.0,528.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="445.0" y="548.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle" font-style="italic">Menos prioridad</text>
+</svg>

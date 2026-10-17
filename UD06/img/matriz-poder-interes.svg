@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Matriz de poder e interés</title>
+  <desc id="d">Cuatro cuadrantes: poder alto e interés alto, gestionar de cerca (clientes, dirección, inversores); poder alto e interés bajo, mantener satisfechos (administraciones); poder bajo e interés alto, mantener informados (plantilla, comunidad, proveedores); poder bajo e interés bajo, vigilar (medios).</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="900" height="560" rx="16" fill="#ffffff"/>
+  <text x="450.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Matriz de poder e interés de los grupos de interés</text>
+  <rect x="150.0" y="80" width="320.0" height="200" rx="14" fill="#BBDEFB"/>
+  <text x="310.0" y="116.0" font-size="19" font-weight="700" fill="#0D47A1" text-anchor="middle">Mantener satisfechos</text>
+  <rect x="200.0" y="138" width="220" height="32" rx="16" fill="#ffffff"/>
+  <text x="310.0" y="159.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Administraciones públicas</text>
+  <rect x="486.0" y="80" width="320.0" height="200" rx="14" fill="#64B5F6"/>
+  <text x="646.0" y="116.0" font-size="19" font-weight="700" fill="#0D47A1" text-anchor="middle">Gestionar de cerca</text>
+  <rect x="536.0" y="138" width="220" height="32" rx="16" fill="#ffffff"/>
+  <text x="646.0" y="159.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Clientes</text>
+  <rect x="536.0" y="180" width="220" height="32" rx="16" fill="#ffffff"/>
+  <text x="646.0" y="201.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Dirección</text>
+  <rect x="536.0" y="222" width="220" height="32" rx="16" fill="#ffffff"/>
+  <text x="646.0" y="243.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Inversores</text>
+  <rect x="150.0" y="290" width="320.0" height="200" rx="14" fill="#E3F2FD"/>
+  <text x="310.0" y="326.0" font-size="19" font-weight="700" fill="#0D47A1" text-anchor="middle">Vigilar</text>
+  <rect x="200.0" y="348" width="220" height="32" rx="16" fill="#ffffff"/>
+  <text x="310.0" y="369.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Medios de comunicación</text>
+  <rect x="486.0" y="290" width="320.0" height="200" rx="14" fill="#90CAF9"/>
+  <text x="646.0" y="326.0" font-size="19" font-weight="700" fill="#0D47A1" text-anchor="middle">Mantener informados</text>
+  <rect x="536.0" y="348" width="220" height="32" rx="16" fill="#ffffff"/>
+  <text x="646.0" y="369.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Plantilla</text>
+  <rect x="536.0" y="390" width="220" height="32" rx="16" fill="#ffffff"/>
+  <text x="646.0" y="411.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Comunidad local</text>
+  <rect x="536.0" y="432" width="220" height="32" rx="16" fill="#ffffff"/>
+  <text x="646.0" y="453.0" font-size="14" font-weight="400" fill="#212121" text-anchor="middle">Proveedores</text>
+  <line x1="130" y1="490" x2="130" y2="74" stroke="#616161" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="108" y="285" font-size="18" font-weight="700" fill="#212121" text-anchor="middle" transform="rotate(-90 108 285)">PODER</text>
+  <text x="122.0" y="92.0" font-size="13" font-weight="400" fill="#616161" text-anchor="end">Alto</text>
+  <text x="122.0" y="486.0" font-size="13" font-weight="400" fill="#616161" text-anchor="end">Bajo</text>
+  <line x1="150" y1="514" x2="816.0" y2="514" stroke="#616161" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="478.0" y="542.0" font-size="18" font-weight="700" fill="#212121" text-anchor="middle">INTERÉS</text>
+  <text x="150.0" y="536.0" font-size="13" font-weight="400" fill="#616161" text-anchor="start">Bajo</text>
+  <text x="806.0" y="536.0" font-size="13" font-weight="400" fill="#616161" text-anchor="end">Alto</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Etapas y límites del ACV</title>
+  <desc id="d">Cinco etapas: extracción, fabricación, transporte, uso y fin de vida. De la cuna a la puerta abarca extracción y fabricación; puerta a puerta, un proceso; de la cuna a la tumba, todo el ciclo.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="960" height="470" rx="16" fill="#ffffff"/>
+  <text x="480.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Etapas del ciclo de vida y límites del análisis (ACV)</text>
+  <rect x="30.0" y="110.0" width="156" height="96" rx="12" fill="#8D6E63" filter="url(#shadow)"/>
+  <text x="108.0" y="154.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Extracción</text>
+  <text x="108.0" y="178.0" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">de materias primas</text>
+  <path d="M190.0,158.0 L212.0,158.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect x="214.0" y="110.0" width="156" height="96" rx="12" fill="#78909C" filter="url(#shadow)"/>
+  <text x="292.0" y="154.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Fabricación</text>
+  <text x="292.0" y="178.0" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">y montaje</text>
+  <path d="M374.0,158.0 L396.0,158.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect x="398.0" y="110.0" width="156" height="96" rx="12" fill="#FD9D24" filter="url(#shadow)"/>
+  <text x="476.0" y="154.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Transporte</text>
+  <text x="476.0" y="178.0" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">y distribución</text>
+  <path d="M558.0,158.0 L580.0,158.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect x="582.0" y="110.0" width="156" height="96" rx="12" fill="#0A97D9" filter="url(#shadow)"/>
+  <text x="660.0" y="154.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Uso</text>
+  <text x="660.0" y="178.0" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">energía, red, batería</text>
+  <path d="M742.0,158.0 L764.0,158.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect x="766.0" y="110.0" width="156" height="96" rx="12" fill="#3F7E44" filter="url(#shadow)"/>
+  <text x="844.0" y="154.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Fin de vida</text>
+  <text x="844.0" y="178.0" font-size="13" font-weight="400" fill="#ffffff" text-anchor="middle">reutilizar o reciclar</text>
+  <path d="M30,236 L30,250 L370,250 L370,236" fill="none" stroke="#5D4037" stroke-width="4"/>
+  <text x="200.0" y="276.0" font-size="16" font-weight="700" fill="#5D4037" text-anchor="middle">De la cuna a la puerta</text>
+  <text x="200.0" y="296.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">cradle-to-gate: huella "embebida"</text>
+  <path d="M582,236 L582,250 L738,250 L738,236" fill="none" stroke="#01579B" stroke-width="4"/>
+  <text x="660.0" y="276.0" font-size="16" font-weight="700" fill="#01579B" text-anchor="middle">Puerta a puerta</text>
+  <text x="660.0" y="296.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">gate-to-gate: un proceso</text>
+  <path d="M30,331 L30,345 L922,345 L922,331" fill="none" stroke="#1B5E20" stroke-width="4"/>
+  <text x="476.0" y="371.0" font-size="16" font-weight="700" fill="#1B5E20" text-anchor="middle">De la cuna a la tumba</text>
+  <text x="476.0" y="391.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">cradle-to-grave: el ciclo completo</text>
+  <rect x="30" y="400" width="900" height="50" rx="10" fill="#E3F2FD"/>
+  <text x="480.0" y="431.0" font-size="15" font-weight="700" fill="#01579B" text-anchor="middle">Carbono embebido = extracción + fabricación + transporte · Carbono operacional = uso</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">ODS clave para el sector TIC</title>
+  <desc id="d">Las decisiones técnicas influyen en energía y clima (ODS 7 y 13), hardware y residuos (ODS 12), datos y seguridad (ODS 16), personas y trabajo (ODS 4, 5 y 8) e infraestructura y acceso (ODS 9 y 10).</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="900" height="560" rx="16" fill="#ffffff"/>
+  <text x="450.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Dónde influyen las decisiones técnicas</text>
+  <line x1="450" y1="300" x2="450.0" y2="125.0" stroke="#bdbdbd" stroke-width="3"/>
+  <line x1="450" y1="300" x2="735.3" y2="245.9" stroke="#bdbdbd" stroke-width="3"/>
+  <line x1="450" y1="300" x2="626.3" y2="441.6" stroke="#bdbdbd" stroke-width="3"/>
+  <line x1="450" y1="300" x2="273.7" y2="441.6" stroke="#bdbdbd" stroke-width="3"/>
+  <line x1="450" y1="300" x2="164.7" y2="245.9" stroke="#bdbdbd" stroke-width="3"/>
+  <circle cx="450" cy="300" r="78" fill="#19486A" filter="url(#shadow)"/>
+  <text x="450.0" y="294.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Decisiones</text>
+  <text x="450.0" y="319.6" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">técnicas</text>
+  <rect x="325.0" y="73.0" width="250" height="104" rx="12" fill="#ffffff" stroke="#e0e0e0" filter="url(#shadow)"/>
+  <text x="450.0" y="101.0" font-size="17" font-weight="700" fill="#212121" text-anchor="middle">Energía y clima</text>
+  <text x="450.0" y="123.0" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">CPD, nube, código eficiente</text>
+  <rect x="416.0" y="135.0" width="30" height="30" rx="5" fill="#FCC30B"/>
+  <text x="431.0" y="156.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+  <rect x="454.0" y="135.0" width="30" height="30" rx="5" fill="#3F7E44"/>
+  <text x="469.0" y="156.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">13</text>
+  <rect x="610.3" y="193.9" width="250" height="104" rx="12" fill="#ffffff" stroke="#e0e0e0" filter="url(#shadow)"/>
+  <text x="735.3" y="221.9" font-size="17" font-weight="700" fill="#212121" text-anchor="middle">Hardware y residuos</text>
+  <text x="735.3" y="243.9" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">Vida útil, RAEE</text>
+  <rect x="720.3" y="255.9" width="30" height="30" rx="5" fill="#BF8B2E"/>
+  <text x="735.3" y="276.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">12</text>
+  <rect x="501.3" y="389.6" width="250" height="104" rx="12" fill="#ffffff" stroke="#e0e0e0" filter="url(#shadow)"/>
+  <text x="626.3" y="417.6" font-size="17" font-weight="700" fill="#212121" text-anchor="middle">Datos y seguridad</text>
+  <text x="626.3" y="439.6" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">RGPD, ciberseguridad</text>
+  <rect x="611.3" y="451.6" width="30" height="30" rx="5" fill="#00689D"/>
+  <text x="626.3" y="472.6" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">16</text>
+  <rect x="148.7" y="389.6" width="250" height="104" rx="12" fill="#ffffff" stroke="#e0e0e0" filter="url(#shadow)"/>
+  <text x="273.7" y="417.6" font-size="17" font-weight="700" fill="#212121" text-anchor="middle">Personas y trabajo</text>
+  <text x="273.7" y="439.6" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">Teletrabajo, formación, igualdad</text>
+  <rect x="220.7" y="451.6" width="30" height="30" rx="5" fill="#C5192D"/>
+  <text x="235.7" y="472.6" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <rect x="258.7" y="451.6" width="30" height="30" rx="5" fill="#FF3A21"/>
+  <text x="273.7" y="472.6" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+  <rect x="296.7" y="451.6" width="30" height="30" rx="5" fill="#A21942"/>
+  <text x="311.7" y="472.6" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+  <rect x="39.7" y="193.9" width="250" height="104" rx="12" fill="#ffffff" stroke="#e0e0e0" filter="url(#shadow)"/>
+  <text x="164.7" y="221.9" font-size="17" font-weight="700" fill="#212121" text-anchor="middle">Infraestructura y acceso</text>
+  <text x="164.7" y="243.9" font-size="13" font-weight="400" fill="#616161" text-anchor="middle">Disponibilidad, accesibilidad</text>
+  <rect x="130.7" y="255.9" width="30" height="30" rx="5" fill="#FD6925"/>
+  <text x="145.7" y="276.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">9</text>
+  <rect x="168.7" y="255.9" width="30" height="30" rx="5" fill="#DD1367"/>
+  <text x="183.7" y="276.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
+</svg>

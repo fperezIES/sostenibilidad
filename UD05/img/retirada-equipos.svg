@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Retirada de equipos</title>
+  <desc id="d">Diagrama de flujo. Tras el inventario, primero se hace el borrado seguro de los datos. Si el equipo funciona, se reacondiciona o se dona; si no, se recicla con un gestor autorizado de RAEE. En los dos casos se guardan los certificados como prueba ante una auditoría.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="1000" height="440" rx="16" fill="#ffffff"/>
+  <text x="500.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Retirar un equipo de forma segura y trazable</text>
+  <text x="500.0" y="76.0" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">Antes de empezar: inventario de los equipos (número de serie y estado)</text>
+  <rect x="30" y="190" width="190" height="100" rx="12" fill="#00689D" filter="url(#shadow)"/>
+  <text x="125.0" y="234.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1. Borrado seguro</text>
+  <text x="125.0" y="262.0" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Guía NIST SP 800-88</text>
+  <path d="M300,178 L362,240 L300,302 L238,240 Z" fill="#ffffff" stroke="#616161" stroke-width="2" filter="url(#shadow)"/>
+  <text x="300.0" y="245.0" font-size="14" font-weight="700" fill="#212121" text-anchor="middle">¿Funciona?</text>
+  <rect x="410" y="110" width="270" height="100" rx="12" fill="#3F7E44" filter="url(#shadow)"/>
+  <text x="545.0" y="154.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2. Reacondicionar o donar</text>
+  <text x="545.0" y="182.0" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Reutilizar: la primera opción</text>
+  <rect x="410" y="270" width="270" height="100" rx="12" fill="#BF8B2E" filter="url(#shadow)"/>
+  <text x="545.0" y="314.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3. Reciclar</text>
+  <text x="545.0" y="342.0" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Gestor autorizado de RAEE</text>
+  <rect x="750" y="190" width="225" height="100" rx="12" fill="#19486A" filter="url(#shadow)"/>
+  <text x="862.5" y="234.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4. Guardar certificados</text>
+  <text x="862.5" y="262.0" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Prueba ante una auditoría</text>
+  <path d="M222.0,240.0 L234.0,240.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M334.0,206.0 L404.0,162.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M334.0,274.0 L404.0,318.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="352.0" y="172.0" font-size="15" font-weight="700" fill="#3F7E44" text-anchor="middle">Sí</text>
+  <text x="352.0" y="322.0" font-size="15" font-weight="700" fill="#BF8B2E" text-anchor="middle">No</text>
+  <path d="M682.0,160.0 L744.0,225.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M682.0,320.0 L744.0,255.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="500.0" y="410.0" font-size="14" font-weight="400" fill="#616161" text-anchor="middle" font-style="italic">Las piezas que funcionan de un equipo averiado se pueden guardar como repuestos antes de reciclarlo.</text>
+</svg>

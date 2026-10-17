@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Progreso de las metas de los ODS en 2025</title>
+  <desc id="d">Gráfico de anillo: 35 % en camino o progreso moderado, unas 47 % con progreso lento, 18 % en retroceso.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="900" height="470" rx="16" fill="#ffffff"/>
+  <text x="450.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">¿Cómo van las metas de los ODS? (2025)</text>
+  <path d="M260.0,95.0 A165,165 0 0 1 393.5,357.0 L339.3,317.6 A98,98 0 0 0 260.0,162.0 Z" fill="#3F7E44" stroke="#ffffff" stroke-width="4"/>
+  <text x="377.2" y="208.3" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">35%</text>
+  <path d="M393.5,357.0 A165,165 0 0 1 110.7,189.7 L171.3,218.3 A98,98 0 0 0 339.3,317.6 Z" fill="#FCC30B" stroke="#ffffff" stroke-width="4"/>
+  <text x="193.1" y="381.2" font-size="22" font-weight="700" fill="#212121" text-anchor="middle">47%</text>
+  <path d="M110.7,189.7 A165,165 0 0 1 260.0,95.0 L260.0,162.0 A98,98 0 0 0 171.3,218.3 Z" fill="#E5243B" stroke="#ffffff" stroke-width="4"/>
+  <text x="189.5" y="157.0" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">18%</text>
+  <text x="260.0" y="256.0" font-size="18" font-weight="700" fill="#212121" text-anchor="middle">Metas</text>
+  <text x="260.0" y="280.0" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">con datos</text>
+  <rect x="500" y="160" width="26" height="26" rx="5" fill="#3F7E44"/>
+  <text x="540.0" y="179.0" font-size="22" font-weight="700" fill="#212121" text-anchor="start">35 %</text>
+  <text x="612.0" y="179.0" font-size="16" font-weight="400" fill="#212121" text-anchor="start">En camino o progreso moderado</text>
+  <rect x="500" y="222" width="26" height="26" rx="5" fill="#FCC30B"/>
+  <text x="540.0" y="241.0" font-size="22" font-weight="700" fill="#212121" text-anchor="start">47 %</text>
+  <text x="612.0" y="241.0" font-size="16" font-weight="400" fill="#212121" text-anchor="start">Progreso lento o marginal (aprox.)</text>
+  <rect x="500" y="284" width="26" height="26" rx="5" fill="#E5243B"/>
+  <text x="540.0" y="303.0" font-size="22" font-weight="700" fill="#212121" text-anchor="start">18 %</text>
+  <text x="612.0" y="303.0" font-size="16" font-weight="400" fill="#212121" text-anchor="start">Retroceso</text>
+  <text x="500.0" y="370.0" font-size="15" font-weight="400" fill="#616161" text-anchor="start">Solo 1 de cada 3 metas va bien.</text>
+  <text x="500.0" y="390.2" font-size="15" font-weight="400" fill="#616161" text-anchor="start">Casi 1 de cada 5 ha empeorado desde 2015.</text>
+  <text x="450.0" y="450.0" font-size="12" font-weight="400" fill="#616161" text-anchor="middle" font-style="italic">Fuente: ONU, Informe de los ODS 2025. «Lento o marginal»: aproximado («casi la mitad»).</text>
+</svg>

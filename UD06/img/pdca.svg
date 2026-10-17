@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Ciclo PDCA</title>
+  <desc id="d">Planificar, hacer, verificar y actuar: el plan se ejecuta, se mide, se corrige y se vuelve a planificar cada año.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="900" height="520" rx="16" fill="#ffffff"/>
+  <text x="450.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Mejora continua: el ciclo PDCA aplicado al plan</text>
+  <path d="M275.1,283.9 A175,175 0 0 1 443.9,115.1 L447.6,220.0 A70,70 0 0 0 380.0,287.6 Z" fill="#00689D" filter="url(#shadow)"/>
+  <text x="363.4" y="210.4" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Planificar</text>
+  <text x="305.0" y="141.0" font-size="14" font-weight="400" fill="#212121" text-anchor="end">Diagnóstico, materialidad,</text>
+  <text x="305.0" y="159.9" font-size="14" font-weight="400" fill="#212121" text-anchor="end">objetivos, responsables</text>
+  <path d="M456.1,115.1 A175,175 0 0 1 624.9,283.9 L520.0,287.6 A70,70 0 0 0 452.4,220.0 Z" fill="#3F7E44" filter="url(#shadow)"/>
+  <text x="536.6" y="210.4" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Hacer</text>
+  <text x="595.0" y="141.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Ejecutar las medidas</text>
+  <text x="595.0" y="159.9" font-size="14" font-weight="400" fill="#212121" text-anchor="start">y formar a la plantilla</text>
+  <path d="M624.9,296.1 A175,175 0 0 1 456.1,464.9 L452.4,360.0 A70,70 0 0 0 520.0,292.4 Z" fill="#FD9D24" filter="url(#shadow)"/>
+  <text x="536.6" y="383.6" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Verificar</text>
+  <text x="595.0" y="445.0" font-size="14" font-weight="400" fill="#212121" text-anchor="start">Medir indicadores,</text>
+  <text x="595.0" y="463.9" font-size="14" font-weight="400" fill="#212121" text-anchor="start">auditar, comparar</text>
+  <path d="M443.9,464.9 A175,175 0 0 1 275.1,296.1 L380.0,292.4 A70,70 0 0 0 447.6,360.0 Z" fill="#E5243B" filter="url(#shadow)"/>
+  <text x="363.4" y="383.6" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Actuar</text>
+  <text x="305.0" y="445.0" font-size="14" font-weight="400" fill="#212121" text-anchor="end">Corregir, comunicar</text>
+  <text x="305.0" y="463.9" font-size="14" font-weight="400" fill="#212121" text-anchor="end">y fijar nuevas metas</text>
+  <circle cx="450" cy="290" r="62" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+  <text x="450.0" y="286.0" font-size="15" font-weight="700" fill="#212121" text-anchor="middle">Plan de</text>
+  <text x="450.0" y="306.2" font-size="15" font-weight="700" fill="#212121" text-anchor="middle">sostenibilidad</text>
+</svg>

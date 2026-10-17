@@ -6,11 +6,12 @@
 
 /* Mostrar footer en impresión */
 @media print {
-   /* Reset de colores del footer */   
+
+  /* Reset de colores del footer */
   .md-footer,
   .md-footer__inner,
   .md-footer__copyright,
-  .md-footer *:not(.md-footer__copyright) {    
+  .md-footer *:not(.md-footer__copyright) {
     background-color: white !important;
     color: #555 !important;
   }
@@ -21,12 +22,12 @@
     border-top: 1px solid #ccc;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
-/*    position: fixed;
+    /*    position: fixed;
     bottom: 0;
     width: 100%; */
   }
 
-    
+
   .md-footer-copyright {
     text-align: center;
     display: block !important;
@@ -37,18 +38,23 @@
 
 /* Justificar texto de párrafos */
 .md-typeset p {
-    text-align: justify;
-    text-justify: inter-word;
+  text-align: justify;
+  text-justify: inter-word;
 }
 
 /* Títulos en negrita */
-h1, h2, h3, h4, h5, h6 {
-    font-weight: bold !important;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: bold !important;
 }
 
 /* Tamaño letra adminition */
 .md-typeset .admonition {
-    font-size: 1.0em;
+  font-size: 1.0em;
 }
 
 .img-center {
@@ -70,9 +76,12 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .img-float-left {
-  float: left;         /* Mueve la imagen a la izquierda */
-  margin-right: 15px;  /* Espacio entre la imagen y el texto */
-  width: 20%;        /* Ajusta tamaño si quieres */
+  float: left;
+  /* Mueve la imagen a la izquierda */
+  margin-right: 15px;
+  /* Espacio entre la imagen y el texto */
+  width: 20%;
+  /* Ajusta tamaño si quieres */
 }
 
 .img-task-logo {
@@ -81,3 +90,220 @@ h1, h2, h3, h4, h5, h6 {
   margin-left: auto;
   margin-right: auto;
 }
+
+/* Centrar las imágenes que van solas en un párrafo (sin necesidad de ///caption) */
+.md-typeset p>img:only-child {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Centrar los vídeos incrustados y evitar que se salgan de la pantalla en móvil */
+.md-typeset iframe {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+}
+
+/* Centrar los diagramas Mermaid. Material dibuja el SVG dentro de un shadow DOM,
+   así que se centra desde el contenedor */
+.md-typeset .mermaid {
+  display: flex;
+  justify-content: center;
+}
+
+/* Centrar las tablas. Material envuelve cada tabla en un bloque inline-block
+   (.md-typeset__table) dentro de .md-typeset__scrollwrap, así que se centra
+   desde el contenedor y se devuelve la alineación a la izquierda al contenido.
+   Si la tabla es más ancha que la página, se alinea a la izquierda y mantiene
+   el scroll horizontal */
+.md-typeset__scrollwrap {
+  text-align: center;
+}
+
+.md-typeset__table {
+  text-align: left;
+}
+/* Enmarcar los bloques de pestañas (=== "ASIR" / === "DAM/DAW") para que se
+   vea dónde empiezan y terminan. Usa las variables de color de Material, así
+   que funciona en modo claro y oscuro */
+.md-typeset .tabbed-set {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-left: 0.25rem solid var(--md-primary-fg-color);
+  border-radius: 0.4rem;
+  padding: 0 0.8rem 0.2rem;
+  background-color: var(--md-code-bg-color);
+}
+
+.md-typeset .tabbed-set > .tabbed-labels {
+  margin: 0 -0.8rem;
+  padding: 0 0.8rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+/* ===================== Mejoras visuales ===================== */
+
+/* Partir palabras al justificar, para evitar huecos grandes entre palabras */
+.md-typeset p,
+.md-typeset li {
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+/* Título de la página con una línea de acento debajo */
+.md-typeset h1 {
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid var(--md-primary-fg-color);
+}
+
+/* Apartados (##) con una línea fina debajo para separar bloques al proyectar */
+.md-typeset h2 {
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+/* Tablas: cabecera con el color del tema, filas alternas y esquinas redondeadas */
+.md-typeset table:not([class]) {
+  border-radius: 0.4rem;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* Verde oscuro (ODS 15) con texto blanco: buen contraste en modo claro y oscuro */
+.md-typeset table:not([class]) th {
+  background-color: #2e7d32;
+  color: #fff;
+}
+
+.md-typeset table:not([class]) tbody tr:nth-child(even) {
+  background-color: var(--md-default-fg-color--lightest);
+}
+
+.md-typeset table:not([class]) tbody tr:hover {
+  background-color: var(--md-accent-fg-color--transparent);
+}
+
+/* Pies de figura (///caption): más pequeños, en cursiva y con color suave */
+.md-typeset figcaption {
+  font-size: 0.85em;
+  font-style: italic;
+  color: var(--md-default-fg-color--light);
+  max-width: 100%;
+}
+
+/* Imágenes ampliables: el cursor indica que se puede pulsar */
+.md-typeset a.glightbox img {
+  cursor: zoom-in;
+}
+
+/* iframes (gráficos de Our World in Data, vídeos): esquinas redondeadas y sombra */
+.md-typeset iframe {
+  border-radius: 0.4rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Admonitions con esquinas algo más redondeadas */
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 0.4rem;
+}
+
+/* Texto resaltado (==texto==) con el verde del tema */
+.md-typeset mark {
+  background-color: var(--md-accent-fg-color--transparent);
+  color: inherit;
+  border-radius: 0.2rem;
+  padding: 0 0.15em;
+}
+
+/* Al imprimir: sin cursor de ampliar y sin cortar la página justo tras un título */
+@media print {
+  .md-typeset a.glightbox img {
+    cursor: auto;
+  }
+  .md-typeset h1,
+  .md-typeset h2 {
+    break-after: avoid;
+  }
+}
+
+/* Enlaces en modo claro: el verde claro del tema se lee mal sobre blanco
+   (sobre todo al proyectar), así que se usa un verde más oscuro */
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #2e7d32;
+}
+
+
+/* ===================== ODS plegables (UD03, apartado 2.3) =====================
+   Uso: ??? ods ods-07 "ODS 7. Energía asequible y no contaminante"
+   Barra con el icono oficial del ODS, borde en su color y fondo suave del mismo
+   color (se lee bien en modo claro y oscuro, también con el amarillo del ODS 7) */
+.md-typeset details.ods {
+  border: 0;
+  border-left: 0.35rem solid var(--ods-color);
+  border-radius: 0.4rem;
+  box-shadow: var(--md-shadow-z1);
+  margin: 0.6em 0;
+}
+
+.md-typeset details.ods > summary {
+  background-color: color-mix(in srgb, var(--ods-color) 16%, transparent);
+  font-weight: 700;
+  min-height: 2.9rem;
+  /* Centrado vertical con relleno: con display:flex se pierde el espacio
+     entre la sigla «ODS» (que lleva tooltip) y el número */
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+  padding-left: 3.4rem;
+}
+
+.md-typeset details.ods > summary::before {
+  -webkit-mask-image: none;
+  mask-image: none;
+  background-color: transparent;
+  background-size: cover;
+  width: 2.2rem;
+  height: 2.2rem;
+  top: 0.35rem;
+  left: 0.5rem;
+  border-radius: 0.2rem;
+}
+
+.md-typeset details.ods > summary::after {
+  background-color: var(--ods-color);
+}
+.md-typeset details.ods-01 { --ods-color: #E5243B; }
+.md-typeset details.ods-01 > summary::before { background-image: url("../UD03/img/ODS-01.jpg"); }
+.md-typeset details.ods-02 { --ods-color: #DDA63A; }
+.md-typeset details.ods-02 > summary::before { background-image: url("../UD03/img/ODS-02.jpg"); }
+.md-typeset details.ods-03 { --ods-color: #4C9F38; }
+.md-typeset details.ods-03 > summary::before { background-image: url("../UD03/img/ODS-03.jpg"); }
+.md-typeset details.ods-04 { --ods-color: #C5192D; }
+.md-typeset details.ods-04 > summary::before { background-image: url("../UD03/img/ODS-04.jpg"); }
+.md-typeset details.ods-05 { --ods-color: #FF3A21; }
+.md-typeset details.ods-05 > summary::before { background-image: url("../UD03/img/ODS-05.jpg"); }
+.md-typeset details.ods-06 { --ods-color: #26BDE2; }
+.md-typeset details.ods-06 > summary::before { background-image: url("../UD03/img/ODS-06.jpg"); }
+.md-typeset details.ods-07 { --ods-color: #FCC30B; }
+.md-typeset details.ods-07 > summary::before { background-image: url("../UD03/img/ODS-07.jpg"); }
+.md-typeset details.ods-08 { --ods-color: #A21942; }
+.md-typeset details.ods-08 > summary::before { background-image: url("../UD03/img/ODS-08.jpg"); }
+.md-typeset details.ods-09 { --ods-color: #FD6925; }
+.md-typeset details.ods-09 > summary::before { background-image: url("../UD03/img/ODS-09.jpg"); }
+.md-typeset details.ods-10 { --ods-color: #DD1367; }
+.md-typeset details.ods-10 > summary::before { background-image: url("../UD03/img/ODS-10.jpg"); }
+.md-typeset details.ods-11 { --ods-color: #FD9D24; }
+.md-typeset details.ods-11 > summary::before { background-image: url("../UD03/img/ODS-11.jpg"); }
+.md-typeset details.ods-12 { --ods-color: #BF8B2E; }
+.md-typeset details.ods-12 > summary::before { background-image: url("../UD03/img/ODS-12.jpg"); }
+.md-typeset details.ods-13 { --ods-color: #3F7E44; }
+.md-typeset details.ods-13 > summary::before { background-image: url("../UD03/img/ODS-13.jpg"); }
+.md-typeset details.ods-14 { --ods-color: #0A97D9; }
+.md-typeset details.ods-14 > summary::before { background-image: url("../UD03/img/ODS-14.jpg"); }
+.md-typeset details.ods-15 { --ods-color: #56C02B; }
+.md-typeset details.ods-15 > summary::before { background-image: url("../UD03/img/ODS-15.jpg"); }
+.md-typeset details.ods-16 { --ods-color: #00689D; }
+.md-typeset details.ods-16 > summary::before { background-image: url("../UD03/img/ODS-16.jpg"); }
+.md-typeset details.ods-17 { --ods-color: #19486A; }
+.md-typeset details.ods-17 > summary::before { background-image: url("../UD03/img/ODS-17.jpg"); }

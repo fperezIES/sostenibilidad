@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Intensidad de carbono de la electricidad</title>
+  <desc id="d">Gramos de CO2 equivalente por kWh generado en 2025: Francia 41, España 154, media mundial 458 y Polonia 589.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="1000" height="400" rx="16" fill="#ffffff"/>
+  <text x="500.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Emisiones por cada kWh de electricidad generada (2025)</text>
+  <text x="500.0" y="72.0" font-size="14" font-weight="400" fill="#616161" text-anchor="middle">gramos de CO₂ equivalente por kWh, en todo el ciclo de vida de cada fuente</text>
+  <text x="212.0" y="126.0" font-size="18" font-weight="700" fill="#212121" text-anchor="end">Francia</text>
+  <text x="212.0" y="146.0" font-size="13" font-weight="400" fill="#616161" text-anchor="end">mucha nuclear</text>
+  <rect x="230" y="104" width="42" height="48" rx="8" fill="#56C02B"/>
+  <text x="284.4" y="135.0" font-size="18" font-weight="700" fill="#212121" text-anchor="start">41 g</text>
+  <text x="212.0" y="196.0" font-size="18" font-weight="700" fill="#212121" text-anchor="end">España</text>
+  <text x="212.0" y="216.0" font-size="13" font-weight="400" fill="#616161" text-anchor="end">mucha renovable</text>
+  <rect x="230" y="174" width="159" height="48" rx="8" fill="#3F7E44"/>
+  <text x="401.1" y="205.0" font-size="18" font-weight="700" fill="#212121" text-anchor="start">154 g</text>
+  <text x="212.0" y="275.0" font-size="18" font-weight="700" fill="#212121" text-anchor="end">Media mundial</text>
+  <rect x="230" y="244" width="473" height="48" rx="8" fill="#FD9D24"/>
+  <text x="715.3" y="275.0" font-size="18" font-weight="700" fill="#212121" text-anchor="start">458 g</text>
+  <text x="212.0" y="336.0" font-size="18" font-weight="700" fill="#212121" text-anchor="end">Polonia</text>
+  <text x="212.0" y="356.0" font-size="13" font-weight="400" fill="#616161" text-anchor="end">mucho carbón</text>
+  <rect x="230" y="314" width="609" height="48" rx="8" fill="#E5243B"/>
+  <text x="850.6" y="345.0" font-size="18" font-weight="700" fill="#212121" text-anchor="start">589 g</text>
+</svg>
