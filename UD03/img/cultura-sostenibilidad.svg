@@ -13,25 +13,32 @@
   <path d="M374.8,445.8 A185,185 0 0 1 345.3,354.7" fill="none" stroke="#616161" stroke-width="3" marker-end="url(#arrow)"/>
   <path d="M386.2,228.6 A185,185 0 0 1 463.7,172.3" fill="none" stroke="#616161" stroke-width="3" marker-end="url(#arrow)"/>
   <circle cx="530.0" cy="160.0" r="72" fill="#00689D" filter="url(#shadow)"/>
-  <text x="530.0" y="157.0" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Comité de</text>
-  <text x="530.0" y="177.2" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">sostenibilidad</text>
+  <path transform="translate(514.0,116.0) scale(1.333)" d="M12 5.5A3.5 3.5 0 0 1 15.5 9a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8.5 9 3.5 3.5 0 0 1 12 5.5M5 8c.56 0 1.08.15 1.53.42-.15 1.43.27 2.85 1.13 3.96C7.16 13.34 6.16 14 5 14a3 3 0 0 1-3-3 3 3 0 0 1 3-3m14 0a3 3 0 0 1 3 3 3 3 0 0 1-3 3c-1.16 0-2.16-.66-2.66-1.62a5.54 5.54 0 0 0 1.13-3.96c.45-.27.97-.42 1.53-.42M5.5 18.25c0-2.07 2.91-3.75 6.5-3.75s6.5 1.68 6.5 3.75V20h-13zM0 20v-1.5c0-1.39 1.89-2.56 4.45-2.9-.59.68-.95 1.62-.95 2.65V20zm24 0h-3.5v-1.75c0-1.03-.36-1.97-.95-2.65 2.56.34 4.45 1.51 4.45 2.9z" fill="#ffffff"/>
+  <text x="530.0" y="170.0" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Comité de</text>
+  <text x="530.0" y="190.2" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">sostenibilidad</text>
   <circle cx="705.9" cy="287.8" r="72" fill="#0A97D9" filter="url(#shadow)"/>
-  <text x="705.9" y="284.8" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Diagnóstico:</text>
-  <text x="705.9" y="305.1" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">qué mejorar</text>
+  <path transform="translate(689.9,243.8) scale(1.333)" d="M17 22v-2h3v-3h2v3.5c0 .39-.16.74-.46 1.04s-.65.46-1.04.46zM7 22H3.5c-.39 0-.74-.16-1.04-.46S2 20.89 2 20.5V17h2v3h3zM17 2h3.5c.39 0 .74.16 1.04.46s.46.65.46 1.04V7h-2V4h-3zM7 2v2H4v3H2V3.5c0-.39.16-.74.46-1.04S3.11 2 3.5 2zm3.5 4C13 6 15 8 15 10.5c0 .88-.25 1.7-.69 2.4l3.26 3.26-1.41 1.41-3.26-3.26c-.7.44-1.52.69-2.4.69C8 15 6 13 6 10.5S8 6 10.5 6m0 2a2.5 2.5 0 0 0 0 5 2.5 2.5 0 0 0 0-5" fill="#ffffff"/>
+  <text x="705.9" y="297.8" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Diagnóstico:</text>
+  <text x="705.9" y="318.1" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">qué mejorar</text>
   <circle cx="638.7" cy="494.7" r="72" fill="#4C9F38" filter="url(#shadow)"/>
-  <text x="638.7" y="491.7" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Formación y</text>
-  <text x="638.7" y="511.9" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">concienciación</text>
+  <path transform="translate(622.7,450.7) scale(1.333)" d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17z" fill="#ffffff"/>
+  <text x="638.7" y="504.7" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Formación y</text>
+  <text x="638.7" y="524.9" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">concienciación</text>
   <circle cx="421.3" cy="494.7" r="72" fill="#56C02B" filter="url(#shadow)"/>
-  <text x="421.3" y="491.7" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Acciones en cada</text>
-  <text x="421.3" y="511.9" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">departamento</text>
+  <path transform="translate(405.3,450.7) scale(1.333)" d="m13.78 15.3 6 6 2.11-2.16-6-6zm3.72-5.2c-.39 0-.81-.05-1.14-.19L4.97 21.25l-2.11-2.11 7.41-7.4L8.5 9.96l-.72.7-1.45-1.41v2.86l-.7.7-3.52-3.56.7-.7h2.81l-1.4-1.41 3.56-3.56a2.976 2.976 0 0 1 4.22 0L9.89 5.74l1.41 1.4-.71.71 1.79 1.78 1.82-1.88c-.14-.33-.2-.75-.2-1.12a3.49 3.49 0 0 1 3.5-3.52c.59 0 1.11.14 1.58.42L16.41 6.2l1.5 1.5 2.67-2.67c.28.47.42.97.42 1.6 0 1.92-1.55 3.47-3.5 3.47" fill="#ffffff"/>
+  <text x="421.3" y="504.7" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Acciones en cada</text>
+  <text x="421.3" y="524.9" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">departamento</text>
   <circle cx="354.1" cy="287.8" r="72" fill="#FD9D24" filter="url(#shadow)"/>
-  <text x="354.1" y="284.8" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Auditoría</text>
-  <text x="354.1" y="305.1" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">y medición</text>
-  <text x="530.0" y="341.0" font-size="20" font-weight="700" fill="#616161" text-anchor="middle">Mejora</text>
-  <text x="530.0" y="368.0" font-size="20" font-weight="700" fill="#616161" text-anchor="middle">continua</text>
-  <rect x="25" y="133" width="210" height="84" rx="12" fill="#19486A" filter="url(#shadow)"/>
-  <text x="130.0" y="171.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Compromiso de</text>
-  <text x="130.0" y="193.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">la dirección</text>
-  <path d="M235,165 C310,145 398.0,160.0 454.0,160.0" fill="none" stroke="#616161" stroke-width="3" marker-end="url(#arrow)"/>
+  <path transform="translate(338.1,243.8) scale(1.333)" d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-7 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M7 7h10V5h2v14H5V5h2zm.5 6.5L9 12l2 2 4.5-4.5L17 11l-6 6z" fill="#ffffff"/>
+  <text x="354.1" y="297.8" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Auditoría</text>
+  <text x="354.1" y="318.1" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">y medición</text>
+  <path transform="translate(510.0,283.0) scale(1.667)" d="M12 18a6 6 0 0 1-6-6c0-1 .25-1.97.7-2.8L5.24 7.74A7.93 7.93 0 0 0 4 12a8 8 0 0 0 8 8v3l4-4-4-4m0-11V1L8 5l4 4V6a6 6 0 0 1 6 6c0 1-.25 1.97-.7 2.8l1.46 1.46A7.93 7.93 0 0 0 20 12a8 8 0 0 0-8-8" fill="#bdbdbd"/>
+  <text x="530.0" y="353.0" font-size="20" font-weight="700" fill="#616161" text-anchor="middle">Mejora</text>
+  <text x="530.0" y="380.0" font-size="20" font-weight="700" fill="#616161" text-anchor="middle">continua</text>
+  <rect x="15" y="133" width="230" height="84" rx="12" fill="#19486A" filter="url(#shadow)"/>
+  <path transform="translate(27.0,157.0) scale(1.500)" d="M11 6h3l3.29-3.3a1 1 0 0 1 1.42 0l2.58 2.59a1 1 0 0 1 0 1.41L19 9h-8v2a1 1 0 0 1-1 1 1 1 0 0 1-1-1V8a2 2 0 0 1 2-2m-6 5v4l-2.29 2.29a1 1 0 0 0 0 1.41l2.58 2.59a1 1 0 0 0 1.42 0L11 17h4a1 1 0 0 0 1-1v-1h1a1 1 0 0 0 1-1v-1h1a1 1 0 0 0 1-1v-1h-7v1a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9Z" fill="#ffffff"/>
+  <text x="150.0" y="171.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Compromiso de</text>
+  <text x="150.0" y="193.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">la dirección</text>
+  <path d="M245,165 C310,145 398.0,160.0 454.0,160.0" fill="none" stroke="#616161" stroke-width="3" marker-end="url(#arrow)"/>
   <text x="130.0" y="245.0" font-size="14" font-weight="400" fill="#616161" text-anchor="middle" font-style="italic">Punto de partida</text>
 </svg>

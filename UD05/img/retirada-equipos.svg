@@ -8,20 +8,24 @@
   <rect width="1000" height="440" rx="16" fill="#ffffff"/>
   <text x="500.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Retirar un equipo de forma segura y trazable</text>
   <text x="500.0" y="76.0" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">Antes de empezar: inventario de los equipos (número de serie y estado)</text>
-  <rect x="30" y="190" width="190" height="100" rx="12" fill="#00689D" filter="url(#shadow)"/>
-  <text x="125.0" y="234.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1. Borrado seguro</text>
-  <text x="125.0" y="262.0" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Guía NIST SP 800-88</text>
+  <rect x="30" y="178" width="190" height="124" rx="12" fill="#00689D" filter="url(#shadow)"/>
+  <path transform="translate(110.0,190.0) scale(1.250)" d="m16.24 3.56 4.95 4.94c.78.79.78 2.05 0 2.84L12 20.53a4.01 4.01 0 0 1-5.66 0L2.81 17c-.78-.79-.78-2.05 0-2.84l10.6-10.6c.79-.78 2.05-.78 2.83 0M4.22 15.58l3.54 3.53c.78.79 2.04.79 2.83 0l3.53-3.53-4.95-4.95z" fill="#ffffff"/>
+  <text x="125.0" y="246.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1. Borrado seguro</text>
+  <text x="125.0" y="274.0" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Guía NIST SP 800-88</text>
   <path d="M300,178 L362,240 L300,302 L238,240 Z" fill="#ffffff" stroke="#616161" stroke-width="2" filter="url(#shadow)"/>
   <text x="300.0" y="245.0" font-size="14" font-weight="700" fill="#212121" text-anchor="middle">¿Funciona?</text>
-  <rect x="410" y="110" width="270" height="100" rx="12" fill="#3F7E44" filter="url(#shadow)"/>
-  <text x="545.0" y="154.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2. Reacondicionar o donar</text>
-  <text x="545.0" y="182.0" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Reutilizar: la primera opción</text>
-  <rect x="410" y="270" width="270" height="100" rx="12" fill="#BF8B2E" filter="url(#shadow)"/>
-  <text x="545.0" y="314.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3. Reciclar</text>
-  <text x="545.0" y="342.0" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Gestor autorizado de RAEE</text>
-  <rect x="750" y="190" width="225" height="100" rx="12" fill="#19486A" filter="url(#shadow)"/>
-  <text x="862.5" y="234.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4. Guardar certificados</text>
-  <text x="862.5" y="262.0" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Prueba ante una auditoría</text>
+  <rect x="410" y="98" width="270" height="124" rx="12" fill="#3F7E44" filter="url(#shadow)"/>
+  <path transform="translate(530.0,110.0) scale(1.250)" d="M4 6h16v10H4m16 2a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4c-1.11 0-2 .89-2 2v10a2 2 0 0 0 2 2H0v2h24v-2z" fill="#ffffff"/>
+  <text x="545.0" y="166.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2. Reacondicionar o donar</text>
+  <text x="545.0" y="194.0" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Reutilizar: la primera opción</text>
+  <rect x="410" y="258" width="270" height="124" rx="12" fill="#BF8B2E" filter="url(#shadow)"/>
+  <path transform="translate(530.0,270.0) scale(1.250)" d="m21.82 15.42-2.5 4.33c-.49.86-1.4 1.31-2.32 1.25h-2v2l-2.5-4.5L15 14v2h2.82l-2.22-3.85 4.33-2.5 1.8 3.12c.52.77.59 1.8.09 2.65M9.21 3.06h5c.98 0 1.83.57 2.24 1.39l1 1.74 1.73-1-2.64 4.41-5.15.09 1.73-1-1.41-2.45-2.21 3.85-4.34-2.5 1.8-3.12c.41-.83 1.26-1.41 2.25-1.41m-4.16 16.7-2.5-4.33c-.49-.85-.42-1.87.09-2.64l1-1.73-1.73-1 5.14.08 2.65 4.42-1.73-1L6.56 16H11v5H7.4a2.51 2.51 0 0 1-2.35-1.24" fill="#ffffff"/>
+  <text x="545.0" y="326.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3. Reciclar</text>
+  <text x="545.0" y="354.0" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Gestor autorizado de RAEE</text>
+  <rect x="750" y="178" width="225" height="124" rx="12" fill="#19486A" filter="url(#shadow)"/>
+  <path transform="translate(847.5,190.0) scale(1.250)" d="M4 3c-1.11 0-2 .89-2 2v10a2 2 0 0 0 2 2h8v5l3-3 3 3v-5h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H4m8 2 3 2 3-2v3.5l3 1.5-3 1.5V15l-3-2-3 2v-3.5L9 10l3-1.5zM4 5h5v2H4zm0 4h3v2H4zm0 4h5v2H4z" fill="#ffffff"/>
+  <text x="862.5" y="246.0" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4. Guardar certificados</text>
+  <text x="862.5" y="274.0" font-size="14" font-weight="400" fill="#ffffff" text-anchor="middle">Prueba ante una auditoría</text>
   <path d="M222.0,240.0 L234.0,240.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
   <path d="M334.0,206.0 L404.0,162.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
   <path d="M334.0,274.0 L404.0,318.0" stroke="#616161" stroke-width="3" fill="none" marker-end="url(#arrow)"/>

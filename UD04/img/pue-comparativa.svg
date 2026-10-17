@@ -10,21 +10,26 @@
   <text x="250.0" y="112.0" font-size="19" font-weight="700" fill="#212121" text-anchor="end">PUE 2,0</text>
   <text x="250.0" y="132.0" font-size="13" font-weight="400" fill="#616161" text-anchor="end">CPD poco eficiente</text>
   <rect x="270" y="90" width="280" height="46" rx="8" fill="#0A97D9"/>
-  <text x="410.0" y="119.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1 kWh para los equipos TI</text>
+  <path transform="translate(284.0,101.0) scale(1.000)" d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9zm0 8h1v-2H9zm0 8h1v-2H9zM5 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2z" fill="#ffffff"/>
+  <text x="422.0" y="119.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1 kWh para los equipos TI</text>
   <rect x="554" y="90" width="280" height="46" rx="8" fill="#FD9D24"/>
+  <path transform="translate(682.0,101.0) scale(1.000)" d="M12 11a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m.5-9c4.5 0 4.61 3.57 2.25 4.75-.99.49-1.43 1.54-1.62 2.47.48.2.9.51 1.22.91 3.7-2 7.68-1.21 7.68 2.37 0 4.5-3.57 4.6-4.75 2.23-.5-.99-1.56-1.43-2.49-1.62-.2.48-.51.89-.91 1.23 1.99 3.69 1.2 7.66-2.38 7.66-4.5 0-4.59-3.58-2.23-4.76.98-.49 1.42-1.53 1.62-2.45-.49-.2-.92-.52-1.24-.92C5.96 15.85 2 15.07 2 11.5 2 7 5.56 6.89 6.74 9.26c.5.99 1.55 1.42 2.48 1.61.19-.48.51-.9.92-1.22C8.15 5.96 8.94 2 12.5 2" fill="#ffffff"/>
   <text x="846.0" y="112.0" font-size="15" font-weight="700" fill="#E65100" text-anchor="start">+1 kWh extra</text>
   <text x="846.0" y="131.0" font-size="13" font-weight="400" fill="#616161" text-anchor="start">50 % del total</text>
   <text x="250.0" y="196.0" font-size="19" font-weight="700" fill="#212121" text-anchor="end">PUE 1,56</text>
   <text x="250.0" y="216.0" font-size="13" font-weight="400" fill="#616161" text-anchor="end">Media del sector (2024)</text>
   <rect x="270" y="174" width="280" height="46" rx="8" fill="#0A97D9"/>
-  <text x="410.0" y="203.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1 kWh para los equipos TI</text>
+  <path transform="translate(284.0,185.0) scale(1.000)" d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9zm0 8h1v-2H9zm0 8h1v-2H9zM5 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2z" fill="#ffffff"/>
+  <text x="422.0" y="203.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1 kWh para los equipos TI</text>
   <rect x="554" y="174" width="157" height="46" rx="8" fill="#FD9D24"/>
+  <path transform="translate(620.4,185.0) scale(1.000)" d="M12 11a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m.5-9c4.5 0 4.61 3.57 2.25 4.75-.99.49-1.43 1.54-1.62 2.47.48.2.9.51 1.22.91 3.7-2 7.68-1.21 7.68 2.37 0 4.5-3.57 4.6-4.75 2.23-.5-.99-1.56-1.43-2.49-1.62-.2.48-.51.89-.91 1.23 1.99 3.69 1.2 7.66-2.38 7.66-4.5 0-4.59-3.58-2.23-4.76.98-.49 1.42-1.53 1.62-2.45-.49-.2-.92-.52-1.24-.92C5.96 15.85 2 15.07 2 11.5 2 7 5.56 6.89 6.74 9.26c.5.99 1.55 1.42 2.48 1.61.19-.48.51-.9.92-1.22C8.15 5.96 8.94 2 12.5 2" fill="#ffffff"/>
   <text x="722.8" y="196.0" font-size="15" font-weight="700" fill="#E65100" text-anchor="start">+0,56 kWh extra</text>
   <text x="722.8" y="215.0" font-size="13" font-weight="400" fill="#616161" text-anchor="start">36 % del total</text>
   <text x="250.0" y="280.0" font-size="19" font-weight="700" fill="#212121" text-anchor="end">PUE 1,09</text>
   <text x="250.0" y="300.0" font-size="13" font-weight="400" fill="#616161" text-anchor="end">Centros de datos de Google (2024)</text>
   <rect x="270" y="258" width="280" height="46" rx="8" fill="#0A97D9"/>
-  <text x="410.0" y="287.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1 kWh para los equipos TI</text>
+  <path transform="translate(284.0,269.0) scale(1.000)" d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9zm0 8h1v-2H9zm0 8h1v-2H9zM5 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2z" fill="#ffffff"/>
+  <text x="422.0" y="287.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1 kWh para los equipos TI</text>
   <rect x="554" y="258" width="25" height="46" rx="8" fill="#FD9D24"/>
   <text x="591.2" y="280.0" font-size="15" font-weight="700" fill="#E65100" text-anchor="start">+0,09 kWh extra</text>
   <text x="591.2" y="299.0" font-size="13" font-weight="400" fill="#616161" text-anchor="start">8 % del total</text>

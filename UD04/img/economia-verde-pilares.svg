@@ -10,7 +10,8 @@
   <rect x="30.0" y="80.0" width="300" height="290" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
   <rect x="30.0" y="80" width="300" height="62" rx="12" fill="#3F7E44"/>
   <rect x="30.0" y="120" width="300" height="22" fill="#3F7E44"/>
-  <text x="180.0" y="119.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Baja en carbono</text>
+  <path transform="translate(79.5,97.0) scale(1.167)" d="M5 7a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h3v-2H5V9h3V7zm6 0a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2zm0 2h2v6h-2zm5 1.5V12h3v1.5h-1.5A1.5 1.5 0 0 0 16 15v3h4.5v-1.5h-3V15H19a1.5 1.5 0 0 0 1.5-1.5V12a1.5 1.5 0 0 0-1.5-1.5z" fill="#ffffff"/>
+  <text x="115.5" y="119.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start">Baja en carbono</text>
   <text x="180.0" y="172.0" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">Medir y reducir emisiones;</text>
   <text x="180.0" y="192.2" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">energías renovables</text>
   <text x="180.0" y="230.0" font-size="13" font-weight="700" fill="#3F7E44" text-anchor="middle">En TIC</text>
@@ -23,7 +24,8 @@
   <rect x="350.0" y="80.0" width="300" height="290" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
   <rect x="350.0" y="80" width="300" height="62" rx="12" fill="#FD6925"/>
   <rect x="350.0" y="120" width="300" height="22" fill="#FD6925"/>
-  <text x="500.0" y="119.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Eficiente en recursos</text>
+  <path transform="translate(366.5,97.0) scale(1.167)" d="M12 16a3 3 0 0 1-3-3c0-1.12.61-2.1 1.5-2.61l9.71-5.62-5.53 9.58c-.5.98-1.51 1.65-2.68 1.65m0-13c1.81 0 3.5.5 4.97 1.32l-2.1 1.21C14 5.19 13 5 12 5a8 8 0 0 0-8 8c0 2.21.89 4.21 2.34 5.65h.01c.39.39.39 1.02 0 1.41s-1.03.39-1.42.01A9.97 9.97 0 0 1 2 13 10 10 0 0 1 12 3m10 10c0 2.76-1.12 5.26-2.93 7.07-.39.38-1.02.38-1.41-.01a.996.996 0 0 1 0-1.41A7.95 7.95 0 0 0 20 13c0-1-.19-2-.54-2.9L20.67 8C21.5 9.5 22 11.18 22 13" fill="#ffffff"/>
+  <text x="402.5" y="119.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start">Eficiente en recursos</text>
   <text x="500.0" y="172.0" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">Crecer sin gastar al mismo</text>
   <text x="500.0" y="192.2" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">ritmo energía y materiales</text>
   <text x="500.0" y="230.0" font-size="13" font-weight="700" fill="#FD6925" text-anchor="middle">En TIC</text>
@@ -36,7 +38,8 @@
   <rect x="670.0" y="80.0" width="300" height="290" rx="12" fill="#ffffff" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
   <rect x="670.0" y="80" width="300" height="62" rx="12" fill="#DD1367"/>
   <rect x="670.0" y="120" width="300" height="22" fill="#DD1367"/>
-  <text x="820.0" y="119.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Socialmente inclusiva</text>
+  <path transform="translate(686.5,97.0) scale(1.167)" d="M20 17q.86 0 1.45.6t.58 1.4L14 22l-7-2v-9h1.95l7.27 2.69q.78.31.78 1.12 0 .47-.34.82t-.86.37H13l-1.75-.67-.33.94L13 17zM16 3.23Q17.06 2 18.7 2q1.36 0 2.3 1t1 2.3q0 1.03-1 2.46t-1.97 2.39T16 13q-2.08-1.89-3.06-2.85t-1.97-2.39T10 5.3q0-1.36.97-2.3t2.34-1q1.6 0 2.69 1.23M.984 11H5v11H.984z" fill="#ffffff"/>
+  <text x="722.5" y="119.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="start">Socialmente inclusiva</text>
   <text x="820.0" y="172.0" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">Empleo en la transición;</text>
   <text x="820.0" y="192.2" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">que nadie quede atrás</text>
   <text x="820.0" y="230.0" font-size="13" font-weight="700" fill="#DD1367" text-anchor="middle">En TIC</text>

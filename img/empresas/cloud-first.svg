@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 110" width="480" height="110" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Logotipo de Cloud-First Solutions</title>
+  <desc id="d">Cloud-First Solutions: Infraestructura en la nube y hosting. Empresa inventada para los apuntes.</desc>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#26BDE2"/><stop offset="1" stop-color="#00689D"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000" flood-opacity="0.2"/></filter></defs>
+  <rect x="1" y="1" width="478" height="108" rx="16" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+  <rect x="14" y="13" width="84" height="84" rx="22" fill="url(#g)" filter="url(#shadow)"/>
+  <path transform="translate(30.0,29.0) scale(2.167)" d="M10.35 17 16 11.35 14.55 9.9l-4.22 4.23-2.1-2.1-1.43 1.42M6.5 20q-2.28 0-3.89-1.57Q1 16.85 1 14.58q0-1.95 1.17-3.48 1.18-1.53 3.08-1.95.63-2.3 2.5-3.72Q9.63 4 12 4q2.93 0 4.96 2.04Q19 8.07 19 11q1.73.2 2.86 1.5 1.14 1.28 1.14 3 0 1.88-1.31 3.19T18.5 20Z" fill="#ffffff"/>
+  <circle cx="90" cy="88" r="17" fill="#ffffff" filter="url(#shadow)"/>
+  <path transform="translate(78.0,76.0) scale(1.000)" d="M11 15H6l7-14v8h5l-7 14z" fill="#FCC30B"/>
+  <text x="120" y="58" font-size="30" fill="#00689D"><tspan font-weight="800">Cloud-First</tspan><tspan font-weight="300" fill="#26BDE2"> Solutions</tspan></text>
+  <text x="121" y="85" font-size="15" fill="#616161" letter-spacing="0.3">Infraestructura en la nube y hosting</text>
+</svg>

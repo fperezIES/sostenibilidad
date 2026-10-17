@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 110" width="480" height="110" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Logotipo de GreenCode Studio</title>
+  <desc id="d">GreenCode Studio: Software eficiente a medida. Empresa inventada para los apuntes.</desc>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56C02B"/><stop offset="1" stop-color="#19486A"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000" flood-opacity="0.2"/></filter></defs>
+  <rect x="1" y="1" width="478" height="108" rx="16" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+  <rect x="14" y="13" width="84" height="84" rx="22" fill="url(#g)" filter="url(#shadow)"/>
+  <path transform="translate(30.0,29.0) scale(2.167)" d="M8 3a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2H3v2h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h2v-2H8v-5a2 2 0 0 0-2-2 2 2 0 0 0 2-2V5h2V3m6 0a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1v2h-1a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2v-2h2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5h-2V3z" fill="#ffffff"/>
+  <circle cx="90" cy="88" r="17" fill="#ffffff" filter="url(#shadow)"/>
+  <path transform="translate(78.0,76.0) scale(1.000)" d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8" fill="#3F7E44"/>
+  <text x="120" y="58" font-size="30" fill="#19486A"><tspan font-weight="800">GreenCode</tspan><tspan font-weight="300" fill="#56C02B"> Studio</tspan></text>
+  <text x="121" y="85" font-size="15" fill="#616161" letter-spacing="0.3">Software eficiente a medida</text>
+</svg>

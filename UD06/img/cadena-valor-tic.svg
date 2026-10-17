@@ -1,53 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 404" width="1000" height="404" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
   <title id="t">Cadena de valor TIC</title>
   <desc id="d">Cinco fases: suministro, operaciones y desarrollo, despliegue y entrega, soporte y mantenimiento, y fin de vida, con la actividad y el impacto a vigilar en cada una.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#616161"/></marker>
     <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter>
   </defs>
-  <rect width="1000" height="380" rx="16" fill="#ffffff"/>
+  <rect width="1000" height="404" rx="16" fill="#ffffff"/>
   <text x="500.0" y="46.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Cadena de valor de una empresa TIC y dónde se generan impactos</text>
-  <polygon points="20,80 192,80 216,128.0 192,176 20,176 20,128.0" fill="#8D6E63" filter="url(#shadow)"/>
-  <text x="116.0" y="134.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Suministro</text>
-  <text x="116.0" y="206.0" font-size="12" font-weight="700" fill="#616161" text-anchor="middle">Actividad</text>
-  <text x="116.0" y="226.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Hardware, nube,</text>
-  <text x="116.0" y="243.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">librerías</text>
-  <text x="116.0" y="280.0" font-size="12" font-weight="700" fill="#8D6E63" text-anchor="middle">Impacto a vigilar</text>
-  <text x="116.0" y="300.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Origen de minerales,</text>
-  <text x="116.0" y="317.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">energía del proveedor</text>
-  <polygon points="212,80 384,80 408,128.0 384,176 212,176 236,128.0" fill="#00689D" filter="url(#shadow)"/>
-  <text x="314.0" y="122.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Operaciones y</text>
-  <text x="314.0" y="144.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">desarrollo</text>
-  <text x="314.0" y="206.0" font-size="12" font-weight="700" fill="#616161" text-anchor="middle">Actividad</text>
-  <text x="314.0" y="226.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Configurar,</text>
-  <text x="314.0" y="243.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">programar, probar</text>
-  <text x="314.0" y="280.0" font-size="12" font-weight="700" fill="#00689D" text-anchor="middle">Impacto a vigilar</text>
-  <text x="314.0" y="300.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Consumo de CPD,</text>
-  <text x="314.0" y="317.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">código eficiente</text>
-  <polygon points="404,80 576,80 600,128.0 576,176 404,176 428,128.0" fill="#0A97D9" filter="url(#shadow)"/>
-  <text x="506.0" y="122.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Despliegue y</text>
-  <text x="506.0" y="144.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">entrega</text>
-  <text x="506.0" y="206.0" font-size="12" font-weight="700" fill="#616161" text-anchor="middle">Actividad</text>
-  <text x="506.0" y="226.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Producción, tiendas</text>
-  <text x="506.0" y="243.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">de apps, clientes</text>
-  <text x="506.0" y="280.0" font-size="12" font-weight="700" fill="#0A97D9" text-anchor="middle">Impacto a vigilar</text>
-  <text x="506.0" y="300.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Peso de la app,</text>
-  <text x="506.0" y="317.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">servidores 24 h</text>
-  <polygon points="596,80 768,80 792,128.0 768,176 596,176 620,128.0" fill="#3F7E44" filter="url(#shadow)"/>
-  <text x="698.0" y="122.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Soporte y</text>
-  <text x="698.0" y="144.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">mantenimiento</text>
-  <text x="698.0" y="206.0" font-size="12" font-weight="700" fill="#616161" text-anchor="middle">Actividad</text>
-  <text x="698.0" y="226.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Incidencias,</text>
-  <text x="698.0" y="243.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">actualizaciones</text>
-  <text x="698.0" y="280.0" font-size="12" font-weight="700" fill="#3F7E44" text-anchor="middle">Impacto a vigilar</text>
-  <text x="698.0" y="300.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Vida útil del software,</text>
-  <text x="698.0" y="317.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">accesibilidad</text>
-  <polygon points="788,80 960,80 984,128.0 960,176 788,176 812,128.0" fill="#BF8B2E" filter="url(#shadow)"/>
-  <text x="890.0" y="134.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Fin de vida</text>
-  <text x="890.0" y="206.0" font-size="12" font-weight="700" fill="#616161" text-anchor="middle">Actividad</text>
-  <text x="890.0" y="226.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Retirada de equipos</text>
-  <text x="890.0" y="243.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">y de servicios</text>
-  <text x="890.0" y="280.0" font-size="12" font-weight="700" fill="#BF8B2E" text-anchor="middle">Impacto a vigilar</text>
-  <text x="890.0" y="300.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">RAEE, borrado seguro,</text>
-  <text x="890.0" y="317.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">portabilidad de datos</text>
+  <polygon points="20,80 192,80 216,140.0 192,200 20,200 20,140.0" fill="#8D6E63" filter="url(#shadow)"/>
+  <path transform="translate(102.0,92.0) scale(1.167)" d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18s-.41-.06-.57-.18l-7.9-4.44A.99.99 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18s.41.06.57.18l7.9 4.44c.32.17.53.5.53.88zM12 4.15l-1.89 1.07L16 8.61l1.96-1.11zM6.04 7.5 12 10.85l1.96-1.1-5.88-3.4zM5 15.91l6 3.38v-6.71L5 9.21zm14 0v-6.7l-6 3.37v6.71z" fill="#ffffff"/>
+  <text x="116.0" y="158.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Suministro</text>
+  <text x="116.0" y="230.0" font-size="12" font-weight="700" fill="#616161" text-anchor="middle">Actividad</text>
+  <text x="116.0" y="250.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Hardware, nube,</text>
+  <text x="116.0" y="267.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">librerías</text>
+  <text x="116.0" y="304.0" font-size="12" font-weight="700" fill="#8D6E63" text-anchor="middle">Impacto a vigilar</text>
+  <text x="116.0" y="324.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Origen de minerales,</text>
+  <text x="116.0" y="341.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">energía del proveedor</text>
+  <polygon points="212,80 384,80 408,140.0 384,200 212,200 236,140.0" fill="#00689D" filter="url(#shadow)"/>
+  <path transform="translate(300.0,92.0) scale(1.167)" d="M8 3a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2H3v2h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h2v-2H8v-5a2 2 0 0 0-2-2 2 2 0 0 0 2-2V5h2V3m6 0a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1v2h-1a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2v-2h2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5h-2V3z" fill="#ffffff"/>
+  <text x="314.0" y="146.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Operaciones y</text>
+  <text x="314.0" y="168.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">desarrollo</text>
+  <text x="314.0" y="230.0" font-size="12" font-weight="700" fill="#616161" text-anchor="middle">Actividad</text>
+  <text x="314.0" y="250.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Configurar,</text>
+  <text x="314.0" y="267.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">programar, probar</text>
+  <text x="314.0" y="304.0" font-size="12" font-weight="700" fill="#00689D" text-anchor="middle">Impacto a vigilar</text>
+  <text x="314.0" y="324.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Consumo de CPD,</text>
+  <text x="314.0" y="341.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">código eficiente</text>
+  <polygon points="404,80 576,80 600,140.0 576,200 404,200 428,140.0" fill="#0A97D9" filter="url(#shadow)"/>
+  <path transform="translate(492.0,92.0) scale(1.167)" d="M11 20H6.5q-2.28 0-3.89-1.57Q1 16.85 1 14.58q0-1.95 1.17-3.48 1.18-1.53 3.08-1.95.63-2.3 2.5-3.72Q9.63 4 12 4q2.93 0 4.96 2.04Q19 8.07 19 11q1.73.2 2.86 1.5 1.14 1.28 1.14 3 0 1.88-1.31 3.19T18.5 20H13v-7.15l1.6 1.55L16 13l-4-4-4 4 1.4 1.4 1.6-1.55Z" fill="#ffffff"/>
+  <text x="506.0" y="146.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Despliegue y</text>
+  <text x="506.0" y="168.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">entrega</text>
+  <text x="506.0" y="230.0" font-size="12" font-weight="700" fill="#616161" text-anchor="middle">Actividad</text>
+  <text x="506.0" y="250.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Producción, tiendas</text>
+  <text x="506.0" y="267.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">de apps, clientes</text>
+  <text x="506.0" y="304.0" font-size="12" font-weight="700" fill="#0A97D9" text-anchor="middle">Impacto a vigilar</text>
+  <text x="506.0" y="324.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Peso de la app,</text>
+  <text x="506.0" y="341.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">servidores 24 h</text>
+  <polygon points="596,80 768,80 792,140.0 768,200 596,200 620,140.0" fill="#3F7E44" filter="url(#shadow)"/>
+  <path transform="translate(684.0,92.0) scale(1.167)" d="m22.7 19-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4" fill="#ffffff"/>
+  <text x="698.0" y="146.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Soporte y</text>
+  <text x="698.0" y="168.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">mantenimiento</text>
+  <text x="698.0" y="230.0" font-size="12" font-weight="700" fill="#616161" text-anchor="middle">Actividad</text>
+  <text x="698.0" y="250.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Incidencias,</text>
+  <text x="698.0" y="267.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">actualizaciones</text>
+  <text x="698.0" y="304.0" font-size="12" font-weight="700" fill="#3F7E44" text-anchor="middle">Impacto a vigilar</text>
+  <text x="698.0" y="324.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Vida útil del software,</text>
+  <text x="698.0" y="341.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">accesibilidad</text>
+  <polygon points="788,80 960,80 984,140.0 960,200 788,200 812,140.0" fill="#BF8B2E" filter="url(#shadow)"/>
+  <path transform="translate(876.0,92.0) scale(1.167)" d="m21.82 15.42-2.5 4.33c-.49.86-1.4 1.31-2.32 1.25h-2v2l-2.5-4.5L15 14v2h2.82l-2.22-3.85 4.33-2.5 1.8 3.12c.52.77.59 1.8.09 2.65M9.21 3.06h5c.98 0 1.83.57 2.24 1.39l1 1.74 1.73-1-2.64 4.41-5.15.09 1.73-1-1.41-2.45-2.21 3.85-4.34-2.5 1.8-3.12c.41-.83 1.26-1.41 2.25-1.41m-4.16 16.7-2.5-4.33c-.49-.85-.42-1.87.09-2.64l1-1.73-1.73-1 5.14.08 2.65 4.42-1.73-1L6.56 16H11v5H7.4a2.51 2.51 0 0 1-2.35-1.24" fill="#ffffff"/>
+  <text x="890.0" y="158.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Fin de vida</text>
+  <text x="890.0" y="230.0" font-size="12" font-weight="700" fill="#616161" text-anchor="middle">Actividad</text>
+  <text x="890.0" y="250.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">Retirada de equipos</text>
+  <text x="890.0" y="267.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">y de servicios</text>
+  <text x="890.0" y="304.0" font-size="12" font-weight="700" fill="#BF8B2E" text-anchor="middle">Impacto a vigilar</text>
+  <text x="890.0" y="324.0" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">RAEE, borrado seguro,</text>
+  <text x="890.0" y="341.6" font-size="13" font-weight="400" fill="#212121" text-anchor="middle">portabilidad de datos</text>
 </svg>

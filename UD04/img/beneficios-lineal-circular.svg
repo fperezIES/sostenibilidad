@@ -10,7 +10,8 @@
   <text x="365.0" y="98.0" font-size="18" font-weight="700" fill="#616161" text-anchor="middle">Modelo lineal</text>
   <text x="795.0" y="98.0" font-size="18" font-weight="700" fill="#2e7d32" text-anchor="middle">Economía verde y circular</text>
   <rect x="30" y="116" width="150" height="118" rx="12" fill="#fb8c00" filter="url(#shadow)"/>
-  <text x="105.0" y="182.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Económica</text>
+  <path transform="translate(85.0,136.0) scale(1.667)" d="M5 6h18v12H5zm9 3a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3M9 8a2 2 0 0 1-2 2v4a2 2 0 0 1 2 2h10a2 2 0 0 1 2-2v-4a2 2 0 0 1-2-2zm-8 2h2v10h16v2H1z" fill="#ffffff"/>
+  <text x="105.0" y="204.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Económica</text>
   <rect x="200.0" y="116.0" width="330" height="118" rx="12" fill="#F5F5F5" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
   <rect x="620.0" y="116.0" width="350" height="118" rx="12" fill="#FFF3E0" stroke="#fb8c00" stroke-width="2" filter="url(#shadow)"/>
   <circle cx="224" cy="159" r="4" fill="#616161"/>
@@ -23,7 +24,8 @@
   <text x="658.0" y="202.0" font-size="15" font-weight="400" fill="#212121" text-anchor="start">Menos electricidad y menos compras</text>
   <path d="M544.0,175.0 L606.0,175.0" stroke="#616161" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
   <rect x="30" y="252" width="150" height="118" rx="12" fill="#43a047" filter="url(#shadow)"/>
-  <text x="105.0" y="318.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Ambiental</text>
+  <path transform="translate(85.0,272.0) scale(1.667)" d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8" fill="#ffffff"/>
+  <text x="105.0" y="340.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Ambiental</text>
   <rect x="200.0" y="252.0" width="330" height="118" rx="12" fill="#F5F5F5" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
   <rect x="620.0" y="252.0" width="350" height="118" rx="12" fill="#E8F5E9" stroke="#43a047" stroke-width="2" filter="url(#shadow)"/>
   <circle cx="224" cy="295" r="4" fill="#616161"/>
@@ -36,7 +38,8 @@
   <text x="658.0" y="338.0" font-size="15" font-weight="400" fill="#212121" text-anchor="start">Menos fabricación, emisiones y residuos</text>
   <path d="M544.0,311.0 L606.0,311.0" stroke="#616161" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
   <rect x="30" y="388" width="150" height="118" rx="12" fill="#1e88e5" filter="url(#shadow)"/>
-  <text x="105.0" y="454.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Social</text>
+  <path transform="translate(85.0,408.0) scale(1.667)" d="M12 5.5A3.5 3.5 0 0 1 15.5 9a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8.5 9 3.5 3.5 0 0 1 12 5.5M5 8c.56 0 1.08.15 1.53.42-.15 1.43.27 2.85 1.13 3.96C7.16 13.34 6.16 14 5 14a3 3 0 0 1-3-3 3 3 0 0 1 3-3m14 0a3 3 0 0 1 3 3 3 3 0 0 1-3 3c-1.16 0-2.16-.66-2.66-1.62a5.54 5.54 0 0 0 1.13-3.96c.45-.27.97-.42 1.53-.42M5.5 18.25c0-2.07 2.91-3.75 6.5-3.75s6.5 1.68 6.5 3.75V20h-13zM0 20v-1.5c0-1.39 1.89-2.56 4.45-2.9-.59.68-.95 1.62-.95 2.65V20zm24 0h-3.5v-1.75c0-1.03-.36-1.97-.95-2.65 2.56.34 4.45 1.51 4.45 2.9z" fill="#ffffff"/>
+  <text x="105.0" y="476.0" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Social</text>
   <rect x="200.0" y="388.0" width="330" height="118" rx="12" fill="#F5F5F5" stroke="#e0e0e0" stroke-width="2" filter="url(#shadow)"/>
   <rect x="620.0" y="388.0" width="350" height="118" rx="12" fill="#E3F2FD" stroke="#1e88e5" stroke-width="2" filter="url(#shadow)"/>
   <circle cx="224" cy="431" r="4" fill="#616161"/>

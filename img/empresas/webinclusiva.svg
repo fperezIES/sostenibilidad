@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 110" width="480" height="110" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Logotipo de WebInclusiva Agency</title>
+  <desc id="d">WebInclusiva Agency: Comercio electrónico accesible. Empresa inventada para los apuntes.</desc>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DD1367"/><stop offset="1" stop-color="#6A1B9A"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000" flood-opacity="0.2"/></filter></defs>
+  <rect x="1" y="1" width="478" height="108" rx="16" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+  <rect x="14" y="13" width="84" height="84" rx="22" fill="url(#g)" filter="url(#shadow)"/>
+  <path transform="translate(30.0,29.0) scale(2.167)" d="M21 9h-6v13h-2v-6h-2v6H9V9H3V7h18m-9-5a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2c0-1.11.89-2 2-2" fill="#ffffff"/>
+  <circle cx="90" cy="88" r="17" fill="#ffffff" filter="url(#shadow)"/>
+  <path transform="translate(78.0,76.0) scale(1.000)" d="M16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2m-5.15 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56M14.34 14H9.66c-.1-.66-.16-1.32-.16-2s.06-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2M12 19.96c-.83-1.2-1.5-2.53-1.91-3.96h3.82c-.41 1.43-1.08 2.76-1.91 3.96M8 8H5.08A7.92 7.92 0 0 1 9.4 4.44C8.8 5.55 8.35 6.75 8 8m-2.92 8H8c.35 1.25.8 2.45 1.4 3.56A8 8 0 0 1 5.08 16m-.82-2C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2M12 4.03c.83 1.2 1.5 2.54 1.91 3.97h-3.82c.41-1.43 1.08-2.77 1.91-3.97M18.92 8h-2.95a15.7 15.7 0 0 0-1.38-3.56c1.84.63 3.37 1.9 4.33 3.56M12 2C6.47 2 2 6.5 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2" fill="#DD1367"/>
+  <text x="120" y="58" font-size="30" fill="#6A1B9A"><tspan font-weight="800">WebInclusiva</tspan><tspan font-weight="300" fill="#DD1367"> Agency</tspan></text>
+  <text x="121" y="85" font-size="15" fill="#616161" letter-spacing="0.3">Comercio electrónico accesible</text>
+</svg>

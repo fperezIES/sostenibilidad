@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 110" width="480" height="110" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Logotipo de HardwareReborn</title>
+  <desc id="d">HardwareReborn: Equipos reacondicionados. Empresa inventada para los apuntes.</desc>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#56C02B"/><stop offset="1" stop-color="#3F7E44"/></linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000" flood-opacity="0.2"/></filter></defs>
+  <rect x="1" y="1" width="478" height="108" rx="16" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+  <rect x="14" y="13" width="84" height="84" rx="22" fill="url(#g)" filter="url(#shadow)"/>
+  <path transform="translate(30.0,29.0) scale(2.167)" d="M4 6h16v10H4m16 2a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4c-1.11 0-2 .89-2 2v10a2 2 0 0 0 2 2H0v2h24v-2z" fill="#ffffff"/>
+  <circle cx="90" cy="88" r="17" fill="#ffffff" filter="url(#shadow)"/>
+  <path transform="translate(78.0,76.0) scale(1.000)" d="m21.82 15.42-2.5 4.33c-.49.86-1.4 1.31-2.32 1.25h-2v2l-2.5-4.5L15 14v2h2.82l-2.22-3.85 4.33-2.5 1.8 3.12c.52.77.59 1.8.09 2.65M9.21 3.06h5c.98 0 1.83.57 2.24 1.39l1 1.74 1.73-1-2.64 4.41-5.15.09 1.73-1-1.41-2.45-2.21 3.85-4.34-2.5 1.8-3.12c.41-.83 1.26-1.41 2.25-1.41m-4.16 16.7-2.5-4.33c-.49-.85-.42-1.87.09-2.64l1-1.73-1.73-1 5.14.08 2.65 4.42-1.73-1L6.56 16H11v5H7.4a2.51 2.51 0 0 1-2.35-1.24" fill="#3F7E44"/>
+  <text x="120" y="58" font-size="30" fill="#3F7E44"><tspan font-weight="800">Hardware</tspan><tspan font-weight="300" fill="#56C02B">Reborn</tspan></text>
+  <text x="121" y="85" font-size="15" fill="#616161" letter-spacing="0.3">Equipos reacondicionados</text>
+</svg>

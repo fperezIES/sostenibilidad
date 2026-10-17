@@ -15,13 +15,16 @@
   <text x="189.5" y="157.0" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">18%</text>
   <text x="260.0" y="256.0" font-size="18" font-weight="700" fill="#212121" text-anchor="middle">Metas</text>
   <text x="260.0" y="280.0" font-size="15" font-weight="400" fill="#616161" text-anchor="middle">con datos</text>
-  <rect x="500" y="160" width="26" height="26" rx="5" fill="#3F7E44"/>
+  <circle cx="512" cy="173" r="18" fill="#3F7E44"/>
+  <path transform="translate(498.0,159.0) scale(1.167)" d="m16 6 2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z" fill="#ffffff"/>
   <text x="540.0" y="179.0" font-size="22" font-weight="700" fill="#212121" text-anchor="start">35 %</text>
   <text x="612.0" y="179.0" font-size="16" font-weight="400" fill="#212121" text-anchor="start">En camino o progreso moderado</text>
-  <rect x="500" y="222" width="26" height="26" rx="5" fill="#FCC30B"/>
+  <circle cx="512" cy="235" r="18" fill="#FCC30B"/>
+  <path transform="translate(498.0,221.0) scale(1.167)" d="m22 12-4-4v3H3v2h15v3z" fill="#212121"/>
   <text x="540.0" y="241.0" font-size="22" font-weight="700" fill="#212121" text-anchor="start">47 %</text>
   <text x="612.0" y="241.0" font-size="16" font-weight="400" fill="#212121" text-anchor="start">Progreso lento o marginal (aprox.)</text>
-  <rect x="500" y="284" width="26" height="26" rx="5" fill="#E5243B"/>
+  <circle cx="512" cy="297" r="18" fill="#E5243B"/>
+  <path transform="translate(498.0,283.0) scale(1.167)" d="m16 18 2.29-2.29-4.88-4.88-4 4L2 7.41 3.41 6l6 6 4-4 6.3 6.29L22 12v6z" fill="#ffffff"/>
   <text x="540.0" y="303.0" font-size="22" font-weight="700" fill="#212121" text-anchor="start">18 %</text>
   <text x="612.0" y="303.0" font-size="16" font-weight="400" fill="#212121" text-anchor="start">Retroceso</text>
   <text x="500.0" y="370.0" font-size="15" font-weight="400" fill="#616161" text-anchor="start">Solo 1 de cada 3 metas va bien.</text>
