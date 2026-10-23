@@ -32,7 +32,7 @@
   <rect x="40" y="109.0" width="410" height="62" rx="10" fill="#ffffff" stroke="#19486A" stroke-width="2" filter="url(#shadow)"/>
   <rect x="40" y="109.0" width="10" height="62" rx="5" fill="#19486A"/>
   <text x="64.0" y="135.0" font-size="16" font-weight="700" fill="#212121" text-anchor="start">Ficha de la empresa (anexo)</text>
-  <text x="64.0" y="157.0" font-size="13.5" font-weight="400" fill="#616161" text-anchor="start">Eliges la empresa: la usarás en 4.T1, 4.T2, 5.T1 y 6.T1</text>
+  <text x="64.0" y="157.0" font-size="13.5" font-weight="400" fill="#616161" text-anchor="start">Eliges la empresa: la usarás en 4.T1, 5.T1 y 6.T1</text>
   <path d="M454,140.0 C544.0,140.0 544.0,123.0 634,123.0" fill="none" stroke="#19486A" stroke-width="2.5" opacity="0.85" marker-end="url(#arrow)"/>
   <rect x="40" y="185.0" width="410" height="62" rx="10" fill="#ffffff" stroke="#0A97D9" stroke-width="2" filter="url(#shadow)"/>
   <rect x="40" y="185.0" width="10" height="62" rx="5" fill="#0A97D9"/>
