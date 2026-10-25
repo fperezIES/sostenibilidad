@@ -140,7 +140,14 @@ body { background: #ffffff; }
 /* Pie con la sección actual */
 #pie { position: fixed; left: 22px; bottom: 12px; z-index: 30; font: 500 15px Roboto, sans-serif; color: var(--muted); display: flex; align-items: center; gap: 8px; pointer-events: none; transition: opacity .3s; }
 #pie i { width: 12px; height: 12px; border-radius: 3px; background: var(--g800); display: inline-block; }
-.is-cover #pie { opacity: 0; }
+/* Enlace del pie al apartado de los apuntes que trata la diapositiva (data-teoria) */
+#pie a { pointer-events: auto; display: flex; align-items: center; gap: 5px; color: var(--muted); text-decoration: none; }
+#pie a::before { content: "·"; margin-right: 3px; color: var(--muted); }
+#pie a:hover b { text-decoration: underline; }
+#pie a .ic { width: 17px; height: 17px; }
+#pie a[hidden] { display: none; }
+.is-cover #pie i, .is-cover #pie span, .is-cover #pie a::before { display: none; }
+.is-cover #pie a { color: rgba(255,255,255,.9) !important; }
 #ayuda { position: fixed; right: 190px; bottom: 12px; z-index: 30; font: 400 14px Roboto, sans-serif; color: var(--muted); pointer-events: none; }
 #ayuda kbd { border: 1px solid #b0bec5; border-radius: 4px; padding: 0 5px; font-family: inherit; background: #fff; }
 .is-cover #ayuda kbd { background: transparent; }
@@ -201,6 +208,7 @@ body { background: #ffffff; }
 <symbol id="i-bank" viewBox="0 0 24 24"><path d="M11.5 1 2 6v2h19V6m-5 4v7h3v-7M2 22h19v-3H2m8-9v7h3v-7m-9 0v7h3v-7z"/></symbol>
 <symbol id="i-battery-alert" viewBox="0 0 24 24"><path d="M13 14h-2V8h2m0 10h-2v-2h2m3.7-12H15V2H9v2H7.3C6.6 4 6 4.6 6 5.3v15.3c0 .8.6 1.4 1.3 1.4h9.3c.7 0 1.3-.6 1.3-1.3V5.3c.1-.7-.5-1.3-1.2-1.3"/></symbol>
 <symbol id="i-battery-sync" viewBox="0 0 24 24"><path d="M13.54 22H7.33C6.6 22 6 21.4 6 20.67V5.33C6 4.6 6.6 4 7.33 4H9V2h6v2h1.67C17.4 4 18 4.6 18 5.33V12c-3.31 0-6 2.69-6 6 0 1.54.58 2.94 1.54 4M18 13l2.25 2.25L18 17.5V16c-1.85 0-3.06 1.96-2.24 3.62l-1.09 1.09c-1.76-2.66.14-6.21 3.33-6.21zm0 11-2.25-2.25L18 19.5V21c1.85 0 3.06-1.96 2.24-3.62l1.09-1.09c1.76 2.66-.14 6.21-3.33 6.21z"/></symbol>
+<symbol id="i-book-open-variant" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></symbol>
 <symbol id="i-butterfly" viewBox="0 0 24 24"><path d="M13 21h-2V6L9.03 3.97 10 3l2 2 2-2 1 1-2 2zM7 6a5.002 5.002 0 0 0-3 9v2c0 2.21 1.79 4 4 4 .72 0 1.39-.19 1.97-.5l.03-.04V7c-.84-.63-1.87-1-3-1m-.5 6.5L5 11l1.5-1.5L8 11zM22 11c0-2.76-2.24-5-5-5-1.12 0-2.15.37-3 1v13.46c.59.35 1.27.54 2 .54 2.21 0 4-1.79 4-4v-2c1.21-.91 2-2.36 2-4m-4.5 1.5L16 11l1.5-1.5L19 11z"/></symbol>
 <symbol id="i-cash" viewBox="0 0 24 24"><path d="M3 6h18v12H3zm9 3a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3M7 8a2 2 0 0 1-2 2v4a2 2 0 0 1 2 2h10a2 2 0 0 1 2-2v-4a2 2 0 0 1-2-2z"/></symbol>
 <symbol id="i-cellphone" viewBox="0 0 24 24"><path d="M17 19H7V5h10m0-4H7c-1.11 0-2 .89-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2"/></symbol>
@@ -317,7 +325,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-lin" data-seccion="1. La economía lineal">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #BF8B2E 0%, #7a5418 100%)">
+  <section data-teoria="../UD04/1.economia-lineal.html" data-teoria-n="1" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #BF8B2E 0%, #7a5418 100%)">
     <div class="frame cover">
       <div class="num">1</div>
       <h1>El modelo actual: la economía lineal</h1>
@@ -330,7 +338,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/1.economia-lineal.html#11-el-modelo-lineal-extraer-fabricar-usar-y-tirar" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · El modelo lineal</div>
       <h2>Extraer, fabricar, usar y tirar</h2>
@@ -342,7 +350,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/1.economia-lineal.html#un-modelo-que-no-se-puede-mantener" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · El modelo lineal</div>
       <h2>Un modelo que no se puede mantener</h2>
@@ -357,7 +365,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/1.economia-lineal.html#un-modelo-que-no-se-puede-mantener" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · En datos</div>
       <h2>Huella material por persona en el mundo</h2>
@@ -368,7 +376,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/1.economia-lineal.html#impactos-ambientales-y-sociales" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Impactos</div>
       <h2>Impactos ambientales y sociales</h2>
@@ -383,7 +391,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/1.economia-lineal.html#impactos-ambientales-y-sociales" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>El ciclo lineal de tu móvil</h2>
@@ -403,7 +411,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/1.economia-lineal.html#12-la-obsolescencia-en-la-tecnologia" data-teoria-n="1.2">
     <div class="frame">
       <div class="kicker">1.2 · Obsolescencia</div>
       <h2>Tres formas de quedarse anticuado antes de tiempo</h2>
@@ -418,7 +426,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/1.economia-lineal.html#12-la-obsolescencia-en-la-tecnologia" data-teoria-n="1.2">
     <div class="frame">
       <div class="kicker">1.2 · Vídeo</div>
       <h2><i>Comprar, tirar, comprar</i></h2>
@@ -429,7 +437,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/1.economia-lineal.html#12-la-obsolescencia-en-la-tecnologia" data-teoria-n="1.2">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>¿Programada, de software o percibida?</h2>
@@ -444,7 +452,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/1.economia-lineal.html#13-que-puede-hacer-cada-perfil" data-teoria-n="1.3">
     <div class="frame">
       <div class="kicker">1.3 · Qué puede hacer cada perfil</div>
       <h2>Lo que verás en el resto de la unidad</h2>
@@ -468,7 +476,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-ver" data-seccion="2. Economía verde">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #A21942 0%, #5c0d25 100%)">
+  <section data-teoria="../UD04/2.economia-verde.html" data-teoria-n="2" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #A21942 0%, #5c0d25 100%)">
     <div class="frame cover">
       <div class="num">2</div>
       <h1>Economía verde</h1>
@@ -481,7 +489,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/2.economia-verde.html" data-teoria-n="2">
     <div class="frame">
       <div class="kicker">2 · El sector TIC</div>
       <h2>«La nube» no es inmaterial</h2>
@@ -501,7 +509,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/2.economia-verde.html#los-tres-pilares-de-la-economia-verde" data-teoria-n="2.1">
     <div class="frame">
       <div class="kicker">2.1 · Conceptos clave</div>
       <h2>Los tres pilares de la economía verde</h2>
@@ -512,7 +520,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/2.economia-verde.html#economia-verde-y-economia-circular" data-teoria-n="2.1">
     <div class="frame">
       <div class="kicker">2.1 · Conceptos clave</div>
       <h2>Economía verde y economía circular: ¿lo mismo?</h2>
@@ -526,7 +534,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/2.economia-verde.html#infraestructura-y-sistemas-asir" data-teoria-n="2.2">
     <div class="frame">
       <div class="kicker">2.2 · Green IT en sistemas (ASIR)</div>
       <h2>Menos máquinas, mejor refrigeradas</h2>
@@ -541,7 +549,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/2.economia-verde.html#infraestructura-y-sistemas-asir" data-teoria-n="2.2">
     <div class="frame">
       <div class="kicker">2.2 · El PUE</div>
       <h2>¿Cuánta energía se va fuera de los equipos?</h2>
@@ -552,7 +560,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/2.economia-verde.html#desarrollo-web-daw" data-teoria-n="2.2">
     <div class="frame">
       <div class="kicker">2.2 · Green IT en desarrollo</div>
       <h2>Menos datos, menos cálculo, menos batería</h2>
@@ -566,7 +574,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/2.economia-verde.html#desarrollo-multiplataforma-dam" data-teoria-n="2.2">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Calcula el PUE de Levante Hosting</h2>
@@ -592,7 +600,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-cir" data-seccion="3. Economía circular">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #56C02B 0%, #2e7d32 100%)">
+  <section data-teoria="../UD04/3.economia-circular.html" data-teoria-n="3" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #56C02B 0%, #2e7d32 100%)">
     <div class="frame cover">
       <div class="num">3</div>
       <h1>Economía circular</h1>
@@ -605,7 +613,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/3.economia-circular.html" data-teoria-n="3">
     <div class="frame">
       <div class="kicker">3 · Economía circular</div>
       <h2>Los materiales vuelven al ciclo</h2>
@@ -622,7 +630,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/3.economia-circular.html" data-teoria-n="3">
     <div class="frame">
       <div class="kicker">3 · Vídeo</div>
       <h2>¿Qué es la economía circular?</h2>
@@ -633,7 +641,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/3.economia-circular.html#los-dos-metabolismos-ciclo-biologico-y-ciclo-tecnico" data-teoria-n="3.1">
     <div class="frame">
       <div class="kicker">3.1 · Los dos metabolismos</div>
       <h2>El diagrama de la mariposa</h2>
@@ -650,7 +658,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/3.economia-circular.html#la-jerarquia-de-las-r" data-teoria-n="3.1">
     <div class="frame">
       <div class="kicker">3.1 · La jerarquía de las R</div>
       <h2>Reciclar es la última opción, no la primera</h2>
@@ -661,7 +669,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/3.economia-circular.html#tipos-de-reciclaje" data-teoria-n="3.1">
     <div class="frame">
       <div class="kicker">3.1 · Reciclaje</div>
       <h2>Tipos de reciclaje</h2>
@@ -679,7 +687,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/3.economia-circular.html#de-la-cuna-a-la-tumba-o-de-la-cuna-a-la-cuna" data-teoria-n="3.1">
     <div class="frame">
       <div class="kicker">3.1 · Diseño</div>
       <h2>De la cuna a la tumba o de la cuna a la cuna</h2>
@@ -693,7 +701,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/3.economia-circular.html#de-la-cuna-a-la-tumba-o-de-la-cuna-a-la-cuna" data-teoria-n="3.1">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Ordena de más a menos prioritaria</h2>
@@ -710,7 +718,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/3.economia-circular.html#32-estrategias-circulares-en-el-sector-tic" data-teoria-n="3.2">
     <div class="frame">
       <div class="kicker">3.2 · Estrategias circulares en TIC</div>
       <h2>Contra la obsolescencia: sistemas y desarrollo juntos</h2>
@@ -723,7 +731,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/3.economia-circular.html#32-estrategias-circulares-en-el-sector-tic" data-teoria-n="3.2">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>25 PCs que «van lentos»</h2>
@@ -745,7 +753,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-ben" data-seccion="4. Beneficios">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #3F7E44 0%, #1b3d1f 100%)">
+  <section data-teoria="../UD04/4.beneficios-economia-verde-circular.html" data-teoria-n="4" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #3F7E44 0%, #1b3d1f 100%)">
     <div class="frame cover">
       <div class="num">4</div>
       <h1>Beneficios de la economía verde y circular</h1>
@@ -759,7 +767,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/4.beneficios-economia-verde-circular.html#41-beneficios-en-las-tres-dimensiones" data-teoria-n="4.1">
     <div class="frame">
       <div class="kicker">4.1 · Las tres dimensiones</div>
       <h2>Del modelo lineal al circular</h2>
@@ -769,7 +777,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/4.beneficios-economia-verde-circular.html#41-beneficios-en-las-tres-dimensiones" data-teoria-n="4.1">
     <div class="frame">
       <div class="kicker">4.1 · Las tres dimensiones</div>
       <h2>¿Qué gana una empresa TIC?</h2>
@@ -783,7 +791,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/4.beneficios-economia-verde-circular.html#sociales" data-teoria-n="4.1">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Servidores que duran 7 años en vez de 4</h2>
@@ -804,7 +812,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/4.beneficios-economia-verde-circular.html#42-el-desacoplamiento" data-teoria-n="4.2">
     <div class="frame">
       <div class="kicker">4.2 · El desacoplamiento</div>
       <h2>Crecer usando menos recursos</h2>
@@ -821,7 +829,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/4.beneficios-economia-verde-circular.html#42-el-desacoplamiento" data-teoria-n="4.2">
     <div class="frame">
       <div class="kicker">4.2 · ¿Ocurre en la realidad?</div>
       <h2>España, 2005–2024: desacoplamiento absoluto</h2>
@@ -836,7 +844,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/4.beneficios-economia-verde-circular.html#43-servitizacion-de-poseer-a-usar" data-teoria-n="4.3">
     <div class="frame">
       <div class="kicker">4.3 · Servitización</div>
       <h2>De poseer a usar</h2>
@@ -852,7 +860,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/4.beneficios-economia-verde-circular.html#43-servitizacion-de-poseer-a-usar" data-teoria-n="4.3">
     <div class="frame">
       <div class="kicker">4.3 · Vídeo</div>
       <h2>¿Y si compramos servicios en vez de productos?</h2>
@@ -863,7 +871,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/4.beneficios-economia-verde-circular.html#44-estrategias-europeas-y-espanolas" data-teoria-n="4.4">
     <div class="frame">
       <div class="kicker">4.4 · Estrategias europeas y españolas</div>
       <h2>La normativa empuja hacia lo circular</h2>
@@ -879,7 +887,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/4.beneficios-economia-verde-circular.html#44-estrategias-europeas-y-espanolas" data-teoria-n="4.4">
     <div class="frame">
       <div class="kicker">4.4 · España Circular 2030</div>
       <h2>Los objetivos de España para 2030</h2>
@@ -896,7 +904,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/4.beneficios-economia-verde-circular.html#44-estrategias-europeas-y-espanolas" data-teoria-n="4.4">
     <div class="frame">
       <div class="kicker">4.4 · Vídeo</div>
       <h2>Derecho a la reparación y lucha contra el <i>greenwashing</i></h2>
@@ -907,7 +915,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/4.beneficios-economia-verde-circular.html#44-estrategias-europeas-y-espanolas" data-teoria-n="4.4">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>¿Qué norma se aplica?</h2>
@@ -930,7 +938,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-acv" data-seccion="5. Análisis del ciclo de vida">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #00689D 0%, #01385a 100%)">
+  <section data-teoria="../UD04/5.analisis-ciclo-vida.html" data-teoria-n="5" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #00689D 0%, #01385a 100%)">
     <div class="frame cover">
       <div class="num">5</div>
       <h1>Análisis del ciclo de vida</h1>
@@ -943,7 +951,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/5.analisis-ciclo-vida.html" data-teoria-n="5">
     <div class="frame">
       <div class="kicker">5 · ¿Para qué sirve?</div>
       <h2>Preguntas sin respuesta intuitiva</h2>
@@ -959,7 +967,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/5.analisis-ciclo-vida.html#etapas-del-ciclo-de-vida" data-teoria-n="5.1">
     <div class="frame">
       <div class="kicker">5.1 · Etapas</div>
       <h2>Etapas y límites del análisis</h2>
@@ -969,7 +977,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/5.analisis-ciclo-vida.html#etapas-del-ciclo-de-vida" data-teoria-n="5.1">
     <div class="frame">
       <div class="kicker">5.1 · Dos conceptos clave</div>
       <h2>Carbono embebido y carbono operacional</h2>
@@ -983,7 +991,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/5.analisis-ciclo-vida.html#las-cuatro-fases-de-un-estudio-de-acv" data-teoria-n="5.1">
     <div class="frame">
       <div class="kicker">5.1 · Metodología</div>
       <h2>Las cuatro fases de un estudio de ACV</h2>
@@ -1001,7 +1009,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/5.analisis-ciclo-vida.html#52-embebido-u-operacional-depende-del-equipo" data-teoria-n="5.2">
     <div class="frame">
       <div class="kicker">5.2 · Depende del equipo</div>
       <h2>¿Qué etapa pesa más?</h2>
@@ -1016,7 +1024,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/5.analisis-ciclo-vida.html#52-embebido-u-operacional-depende-del-equipo" data-teoria-n="5.2">
     <div class="frame">
       <div class="kicker">5.2 · Por perfiles</div>
       <h2>Cada perfil influye en una parte del ciclo</h2>
@@ -1030,7 +1038,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/5.analisis-ciclo-vida.html#52-embebido-u-operacional-depende-del-equipo" data-teoria-n="5.2">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>¿Alargar o cambiar el portátil?</h2>
@@ -1051,7 +1059,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/5.analisis-ciclo-vida.html#53-herramientas-de-medicion" data-teoria-n="5.3">
     <div class="frame">
       <div class="kicker">5.3 · Herramientas</div>
       <h2>¿Con qué se mide?</h2>
@@ -1065,7 +1073,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/5.analisis-ciclo-vida.html#53-herramientas-de-medicion" data-teoria-n="5.3">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Mide una web</h2>
@@ -1088,7 +1096,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-eco" data-seccion="6. Ecodiseño">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD6925 0%, #bf360c 100%)">
+  <section data-teoria="../UD04/6.ecodiseno.html" data-teoria-n="6" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD6925 0%, #bf360c 100%)">
     <div class="frame cover">
       <div class="num">6</div>
       <h1>Ecodiseño</h1>
@@ -1101,7 +1109,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/6.ecodiseno.html" data-teoria-n="6">
     <div class="frame">
       <div class="kicker">6 · Por qué en el diseño</div>
       <h2>El impacto se decide antes de fabricar</h2>
@@ -1118,7 +1126,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/6.ecodiseno.html#61-estrategias-de-ecodiseno" data-teoria-n="6.1">
     <div class="frame">
       <div class="kicker">6.1 · Estrategias</div>
       <h2>Cuatro estrategias, en hardware y en software</h2>
@@ -1129,7 +1137,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/6.ecodiseno.html#62-el-ecodiseno-ya-es-obligatorio-para-los-moviles" data-teoria-n="6.2">
     <div class="frame">
       <div class="kicker">6.2 · Ya es obligatorio</div>
       <h2>Móviles y tabletas en la UE desde 2025</h2>
@@ -1146,7 +1154,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/6.ecodiseno.html#63-aplicacion-por-perfiles" data-teoria-n="6.3">
     <div class="frame">
       <div class="kicker">6.3 · Por perfiles</div>
       <h2>El ecodiseño en tu trabajo</h2>
@@ -1161,7 +1169,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD04/6.ecodiseno.html#63-aplicacion-por-perfiles" data-teoria-n="6.3">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Aplica el ecodiseño</h2>
@@ -1215,7 +1223,7 @@ body { background: #ffffff; }
 </div>
 </div>
 
-<div id="pie"><i></i><span></span></div>
+<div id="pie"><i></i><span></span><a target="_blank" title="Abrir este apartado en los apuntes" hidden><svg class="ic"><use href="#i-book-open-variant"/></svg><b></b></a></div>
 <div id="ayuda"><kbd>←</kbd> <kbd>→</kbd> avanzar · <kbd>Esc</kbd> vista general</div>
 
 <script src="../reveal/dist/reveal.js"></script>
@@ -1257,7 +1265,16 @@ body { background: #ffffff; }
     const seccion = slide.closest('section[data-seccion]');
     if (!seccion) return;
     pie.querySelector('span').textContent = 'UD4 · ' + seccion.dataset.seccion;
-    pie.querySelector('i').style.background = getComputedStyle(seccion).getPropertyValue('--acc');
+    const color = getComputedStyle(seccion).getPropertyValue('--acc');
+    pie.querySelector('i').style.background = color;
+    // Enlace al apartado de los apuntes de la diapositiva (data-teoria), si lo tiene
+    const enlace = pie.querySelector('a');
+    enlace.hidden = !slide.dataset.teoria;
+    if (slide.dataset.teoria) {
+      enlace.href = slide.dataset.teoria;
+      enlace.style.color = color;
+      enlace.querySelector('b').textContent = 'Apuntes ' + slide.dataset.teoriaN;
+    }
   }
   Reveal.on('ready', actualizaPie);
   Reveal.on('slidechanged', actualizaPie);

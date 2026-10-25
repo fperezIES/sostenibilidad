@@ -139,7 +139,14 @@ body { background: #ffffff; }
 /* Pie con la sección actual */
 #pie { position: fixed; left: 22px; bottom: 12px; z-index: 30; font: 500 15px Roboto, sans-serif; color: var(--muted); display: flex; align-items: center; gap: 8px; pointer-events: none; transition: opacity .3s; }
 #pie i { width: 12px; height: 12px; border-radius: 3px; background: var(--g800); display: inline-block; }
-.is-cover #pie { opacity: 0; }
+/* Enlace del pie al apartado de los apuntes que trata la diapositiva (data-teoria) */
+#pie a { pointer-events: auto; display: flex; align-items: center; gap: 5px; color: var(--muted); text-decoration: none; }
+#pie a::before { content: "·"; margin-right: 3px; color: var(--muted); }
+#pie a:hover b { text-decoration: underline; }
+#pie a .ic { width: 17px; height: 17px; }
+#pie a[hidden] { display: none; }
+.is-cover #pie i, .is-cover #pie span, .is-cover #pie a::before { display: none; }
+.is-cover #pie a { color: rgba(255,255,255,.9) !important; }
 #ayuda { position: fixed; right: 190px; bottom: 12px; z-index: 30; font: 400 14px Roboto, sans-serif; color: var(--muted); pointer-events: none; }
 #ayuda kbd { border: 1px solid #b0bec5; border-radius: 4px; padding: 0 5px; font-family: inherit; background: #fff; }
 .is-cover #ayuda kbd { background: transparent; }
@@ -160,6 +167,7 @@ body { background: #ffffff; }
 <symbol id="i-barley" viewBox="0 0 24 24"><path d="M7.33 18.33c-.83-1.16-.83-2.5-.83-3.83 1.67 1 3.33 2 4.17 3.17l.33.56v-2.28c-1.5-.9-2.92-1.82-3.67-2.87-.83-1.16-.83-2.5-.83-3.83 1.67 1 3.33 2 4.17 3.17L11 13v-2.3c-1.5-.9-2.92-1.82-3.67-2.87C6.5 6.67 6.5 5.33 6.5 4c1.67 1 3.33 2 4.17 3.17q.15.21.27.45c-.17-.62-.28-1.2-.29-1.8-.01-1.51.65-3.06 1.31-4.61.69 1.48 1.38 2.97 1.39 4.48.01.63-.1 1.27-.28 1.9.08-.14.16-.28.26-.42C14.17 6 15.83 5 17.5 4c0 1.33 0 2.67-.83 3.83C15.92 8.88 14.5 9.8 13 10.7V13l.33-.58c.84-1.17 2.5-2.17 4.17-3.17 0 1.33 0 2.67-.83 3.83-.75 1.05-2.17 1.97-3.67 2.87v2.28l.33-.56c.84-1.17 2.5-2.17 4.17-3.17 0 1.33 0 2.67-.83 3.83-.75 1.05-2.17 1.97-3.67 2.87V23h-2v-1.8c-1.5-.9-2.92-1.82-3.67-2.87"/></symbol>
 <symbol id="i-battery-charging" viewBox="0 0 24 24"><path d="M16.67 4H15V2H9v2H7.33A1.33 1.33 0 0 0 6 5.33v15.33C6 21.4 6.6 22 7.33 22h9.33c.74 0 1.34-.6 1.34-1.33V5.33C18 4.6 17.4 4 16.67 4M11 20v-5.5H9L13 7v5.5h2"/></symbol>
 <symbol id="i-beach" viewBox="0 0 24 24"><path d="M15 18.54c2.13-.33 4.5-.54 7-.54v4H5c0-.65 3.2-2.14 8-3.1v-6.5c-.84.25-1.55.81-2 1.55a3.495 3.495 0 0 0-6 0c.03-3.58 3.5-6.52 8-6.91V7a1 1 0 0 1 1-1 1 1 0 0 1 1 1v.04c4.5.39 7.96 3.33 8 6.91a3.495 3.495 0 0 0-6 0c-.45-.74-1.16-1.3-2-1.56zM7 2a5 5 0 0 1-5 5V2z"/></symbol>
+<symbol id="i-book-open-variant" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></symbol>
 <symbol id="i-bottle-soda-classic" viewBox="0 0 24 24"><path d="M15 13.77a3 3 0 0 0 0 4.46V20a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2v-1.77a3 3 0 0 0 0-4.46V9a12.3 12.3 0 0 0 1.91-5H10V2h4v2h-.91A12.3 12.3 0 0 0 15 9Z"/></symbol>
 <symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M10 2h4a2 2 0 0 1 2 2v2h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8c0-1.11.89-2 2-2h4V4c0-1.11.89-2 2-2m4 4V4h-4v2z"/></symbol>
 <symbol id="i-bus" viewBox="0 0 24 24"><path d="M18 11H6V6h12m-1.5 11a1.5 1.5 0 0 1-1.5-1.5 1.5 1.5 0 0 1 1.5-1.5 1.5 1.5 0 0 1 1.5 1.5 1.5 1.5 0 0 1-1.5 1.5m-9 0A1.5 1.5 0 0 1 6 15.5 1.5 1.5 0 0 1 7.5 14 1.5 1.5 0 0 1 9 15.5 1.5 1.5 0 0 1 7.5 17M4 16c0 .88.39 1.67 1 2.22V20a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h8v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1.78c.61-.55 1-1.34 1-2.22V6c0-3.5-3.58-4-8-4s-8 .5-8 4z"/></symbol>
@@ -282,7 +290,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-amb" data-seccion="1. Retos ambientales">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #3F7E44 0%, #1b5e20 100%)">
+  <section data-teoria="../UD02/1.Retos-ambientales.html" data-teoria-n="1" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #3F7E44 0%, #1b5e20 100%)">
     <div class="frame cover">
       <div class="num">1</div>
       <h1>Retos ambientales</h1>
@@ -296,7 +304,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/1.Retos-ambientales.html#11-cambio-climatico" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Cambio climático</div>
       <h2>¿Por qué se calienta el planeta?</h2>
@@ -318,7 +326,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/1.Retos-ambientales.html#11-cambio-climatico" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Cambio climático</div>
       <h2>El cambio climático en datos</h2>
@@ -343,7 +351,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/1.Retos-ambientales.html#11-cambio-climatico" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Cambio climático</div>
       <h2>Los efectos ya se miden</h2>
@@ -354,7 +362,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/1.Retos-ambientales.html#11-cambio-climatico" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Cambio climático y TIC</div>
       <h2>Los centros de datos consumen cada vez más</h2>
@@ -370,7 +378,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/1.Retos-ambientales.html#12-contaminacion" data-teoria-n="1.2">
     <div class="frame">
       <div class="kicker">1.2 · Contaminación</div>
       <h2>Contaminación: más residuos de los que la naturaleza puede asimilar</h2>
@@ -387,7 +395,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/1.Retos-ambientales.html#13-perdida-de-biodiversidad" data-teoria-n="1.3">
     <div class="frame">
       <div class="kicker">1.3 · Pérdida de biodiversidad</div>
       <h2>Cada vez hay menos vida silvestre</h2>
@@ -412,7 +420,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/1.Retos-ambientales.html#14-agotamiento-de-recursos" data-teoria-n="1.4">
     <div class="frame">
       <div class="kicker">1.4 · Agotamiento de recursos</div>
       <h2>Usamos recursos más rápido de lo que se renuevan</h2>
@@ -427,7 +435,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/1.Retos-ambientales.html#14-agotamiento-de-recursos" data-teoria-n="1.4">
     <div class="frame">
       <div class="kicker">1.4 · Agotamiento de recursos</div>
       <h2>¿Qué hay dentro de un móvil?</h2>
@@ -444,7 +452,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/1.Retos-ambientales.html" data-teoria-n="1">
     <div class="frame">
       <div class="kicker">Para pensar</div>
       <h2>Tu turno</h2>
@@ -467,7 +475,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-emp" data-seccion="2. Impacto ambiental en la empresa">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD6925 0%, #bf360c 100%)">
+  <section data-teoria="../UD02/2.Impacto-ambiental-empresarial.html" data-teoria-n="2" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD6925 0%, #bf360c 100%)">
     <div class="frame cover">
       <div class="num">2</div>
       <h1>Impacto ambiental en la actividad empresarial</h1>
@@ -481,7 +489,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/2.Impacto-ambiental-empresarial.html#21-sectores-donde-se-generan-los-principales-impactos" data-teoria-n="2.1">
     <div class="frame">
       <div class="kicker">2.1 · Sectores</div>
       <h2>¿Quién emite los gases de efecto invernadero?</h2>
@@ -499,7 +507,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/2.Impacto-ambiental-empresarial.html#21-sectores-donde-se-generan-los-principales-impactos" data-teoria-n="2.1">
     <div class="frame">
       <div class="kicker">2.1 · Sectores</div>
       <h2>Dónde se generan los principales impactos</h2>
@@ -515,7 +523,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/2.Impacto-ambiental-empresarial.html#22-transformacion-necesaria-hacia-modelos-circulares-y-bajos-en-carbono" data-teoria-n="2.2">
     <div class="frame">
       <div class="kicker">2.2 · Transformación necesaria</div>
       <h2>Hacia modelos circulares y bajos en carbono</h2>
@@ -530,7 +538,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/2.Impacto-ambiental-empresarial.html#22-transformacion-necesaria-hacia-modelos-circulares-y-bajos-en-carbono" data-teoria-n="2.2">
     <div class="frame">
       <div class="kicker">2.2 · Ejemplo</div>
       <h2>Economía circular en un móvil</h2>
@@ -551,7 +559,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/2.Impacto-ambiental-empresarial.html#23-gestion-empresarial-medir-planificar-y-rendir-cuentas" data-teoria-n="2.3">
     <div class="frame">
       <div class="kicker">2.3 · Gestión empresarial</div>
       <h2>Medir, planificar y rendir cuentas</h2>
@@ -567,7 +575,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/2.Impacto-ambiental-empresarial.html#23-gestion-empresarial-medir-planificar-y-rendir-cuentas" data-teoria-n="2.3">
     <div class="frame">
       <div class="kicker">2.3 · Medir</div>
       <h2>La huella de carbono: tres alcances</h2>
@@ -588,7 +596,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/2.Impacto-ambiental-empresarial.html#24-beneficios-empresariales" data-teoria-n="2.4">
     <div class="frame">
       <div class="kicker">2.4 · Beneficios</div>
       <h2>¿Qué gana la empresa?</h2>
@@ -612,7 +620,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-med" data-seccion="3. Medidas para minimizar el impacto">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #BF8B2E 0%, #7a5418 100%)">
+  <section data-teoria="../UD02/3.Medidas-minimizar-impacto-ambiental.html" data-teoria-n="3" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #BF8B2E 0%, #7a5418 100%)">
     <div class="frame cover">
       <div class="num">3</div>
       <h1>Medidas para minimizar el impacto</h1>
@@ -624,7 +632,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/3.Medidas-minimizar-impacto-ambiental.html" data-teoria-n="3">
     <div class="frame">
       <div class="kicker">3 · Visión general</div>
       <h2>Estrategias para un futuro sostenible e inclusivo</h2>
@@ -634,7 +642,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/3.Medidas-minimizar-impacto-ambiental.html#31-conceptos-clave" data-teoria-n="3.1">
     <div class="frame">
       <div class="kicker">3.1 · Conceptos clave</div>
       <h2>Vocabulario que vas a usar</h2>
@@ -653,7 +661,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/3.Medidas-minimizar-impacto-ambiental.html#32-cambio-climatico" data-teoria-n="3.2">
     <div class="frame">
       <div class="kicker">3 · Cómo medir</div>
       <h2>Dos tipos de indicadores</h2>
@@ -667,7 +675,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/3.Medidas-minimizar-impacto-ambiental.html#32-cambio-climatico" data-teoria-n="3.2">
     <div class="frame">
       <div class="kicker">3.2 · Cambio climático</div>
       <h2>Cambio climático</h2>
@@ -690,7 +698,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/3.Medidas-minimizar-impacto-ambiental.html#33-contaminacion" data-teoria-n="3.3">
     <div class="frame">
       <div class="kicker">3.3 · Contaminación</div>
       <h2>Contaminación</h2>
@@ -713,7 +721,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/3.Medidas-minimizar-impacto-ambiental.html#34-biodiversidad" data-teoria-n="3.4">
     <div class="frame">
       <div class="kicker">3.4 · Biodiversidad</div>
       <h2>Biodiversidad</h2>
@@ -736,7 +744,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/3.Medidas-minimizar-impacto-ambiental.html#35-desigualdad-y-pobreza" data-teoria-n="3.5">
     <div class="frame">
       <div class="kicker">3.5 · Desigualdad y pobreza</div>
       <h2>Desigualdad y pobreza</h2>
@@ -759,7 +767,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/3.Medidas-minimizar-impacto-ambiental.html#36-migracion-y-discriminacion" data-teoria-n="3.6">
     <div class="frame">
       <div class="kicker">3.6 · Migración y discriminación</div>
       <h2>Migración y discriminación</h2>
@@ -789,7 +797,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-soc" data-seccion="4. Retos sociales">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #DD1367 0%, #880e4f 100%)">
+  <section data-teoria="../UD02/4.Retos-sociales.html" data-teoria-n="4" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #DD1367 0%, #880e4f 100%)">
     <div class="frame cover">
       <div class="num">4</div>
       <h1>Retos sociales</h1>
@@ -803,7 +811,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/4.Retos-sociales.html#41-desigualdad" data-teoria-n="4.1">
     <div class="frame">
       <div class="kicker">4.1 · Desigualdad</div>
       <h2>Desigualdad: entre países y dentro de ellos</h2>
@@ -819,7 +827,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/4.Retos-sociales.html#42-pobreza" data-teoria-n="4.2">
     <div class="frame">
       <div class="kicker">4.2 · Pobreza</div>
       <h2>Pobreza extrema</h2>
@@ -837,7 +845,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/4.Retos-sociales.html#43-migracion" data-teoria-n="4.3">
     <div class="frame">
       <div class="kicker">4.3 · Migración</div>
       <h2>Migración: conflictos, clima y oportunidades</h2>
@@ -857,7 +865,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/4.Retos-sociales.html#44-discriminacion" data-teoria-n="4.4">
     <div class="frame">
       <div class="kicker">4.4 · Discriminación</div>
       <h2>Discriminación: brechas que se pueden medir</h2>
@@ -873,7 +881,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/4.Retos-sociales.html#44-discriminacion" data-teoria-n="4.4">
     <div class="frame">
       <div class="kicker">4.4 · Discriminación</div>
       <h2>¿Por qué existe la brecha salarial?</h2>
@@ -901,7 +909,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-tic" data-seccion="5. Sostenibilidad aplicada a las TIC">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #00689D 0%, #01385a 100%)">
+  <section data-teoria="../UD02/5.Sostenibilidad-Aplicada-a-las-TIC.html" data-teoria-n="5" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #00689D 0%, #01385a 100%)">
     <div class="frame cover">
       <div class="num">5</div>
       <h1>Sostenibilidad aplicada a las TIC</h1>
@@ -914,7 +922,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/5.Sostenibilidad-Aplicada-a-las-TIC.html#51-sostenibilidad-en-infraestructuras-y-sistemas" data-teoria-n="5.1">
     <div class="frame">
       <div class="kicker">5.1 · Sistemas</div>
       <h2>Green IT: informática verde</h2>
@@ -934,7 +942,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/5.Sostenibilidad-Aplicada-a-las-TIC.html#eficiencia-en-el-centro-de-procesamiento-de-datos-cpd" data-teoria-n="5.1">
     <div class="frame">
       <div class="kicker">5.1 · Sistemas</div>
       <h2>Eficiencia en el centro de datos (CPD)</h2>
@@ -949,7 +957,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/5.Sostenibilidad-Aplicada-a-las-TIC.html#politicas-energeticas-en-la-red-corporativa" data-teoria-n="5.1">
     <div class="frame">
       <div class="kicker">5.1 · Sistemas</div>
       <h2>Políticas energéticas en la red de la empresa</h2>
@@ -962,7 +970,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/5.Sostenibilidad-Aplicada-a-las-TIC.html#eficiencia-algoritmica-y-arquitectura" data-teoria-n="5.2">
     <div class="frame">
       <div class="kicker">5.2 · Desarrollo de software</div>
       <h2>El código también consume energía</h2>
@@ -980,7 +988,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/5.Sostenibilidad-Aplicada-a-las-TIC.html#web-sostenible" data-teoria-n="5.2">
     <div class="frame">
       <div class="kicker">5.2 · Desarrollo de software</div>
       <h2>Web sostenible</h2>
@@ -995,7 +1003,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/5.Sostenibilidad-Aplicada-a-las-TIC.html#53-accesibilidad-e-inclusion-digital-transversal" data-teoria-n="5.3">
     <div class="frame">
       <div class="kicker">5.3 · Para todos los ciclos</div>
       <h2>Accesibilidad e inclusión digital</h2>
@@ -1021,7 +1029,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD02/5.Sostenibilidad-Aplicada-a-las-TIC.html" data-teoria-n="5">
     <div class="frame">
       <div class="kicker">Para pensar</div>
       <h2>Tu turno</h2>
@@ -1075,7 +1083,7 @@ body { background: #ffffff; }
 </div>
 </div>
 
-<div id="pie"><i></i><span></span></div>
+<div id="pie"><i></i><span></span><a target="_blank" title="Abrir este apartado en los apuntes" hidden><svg class="ic"><use href="#i-book-open-variant"/></svg><b></b></a></div>
 <div id="ayuda"><kbd>←</kbd> <kbd>→</kbd> avanzar · <kbd>Esc</kbd> vista general</div>
 
 <script src="../reveal/dist/reveal.js"></script>
@@ -1117,7 +1125,16 @@ body { background: #ffffff; }
     const seccion = slide.closest('section[data-seccion]');
     if (!seccion) return;
     pie.querySelector('span').textContent = 'UD2 · ' + seccion.dataset.seccion;
-    pie.querySelector('i').style.background = getComputedStyle(seccion).getPropertyValue('--acc');
+    const color = getComputedStyle(seccion).getPropertyValue('--acc');
+    pie.querySelector('i').style.background = color;
+    // Enlace al apartado de los apuntes de la diapositiva (data-teoria), si lo tiene
+    const enlace = pie.querySelector('a');
+    enlace.hidden = !slide.dataset.teoria;
+    if (slide.dataset.teoria) {
+      enlace.href = slide.dataset.teoria;
+      enlace.style.color = color;
+      enlace.querySelector('b').textContent = 'Apuntes ' + slide.dataset.teoriaN;
+    }
   }
   Reveal.on('ready', actualizaPie);
   Reveal.on('slidechanged', actualizaPie);

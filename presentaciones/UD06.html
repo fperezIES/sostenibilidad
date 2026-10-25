@@ -152,7 +152,14 @@ body { background: #ffffff; }
 /* Pie con la sección actual */
 #pie { position: fixed; left: 22px; bottom: 12px; z-index: 30; font: 500 15px Roboto, sans-serif; color: var(--muted); display: flex; align-items: center; gap: 8px; pointer-events: none; transition: opacity .3s; }
 #pie i { width: 12px; height: 12px; border-radius: 3px; background: var(--g800); display: inline-block; }
-.is-cover #pie { opacity: 0; }
+/* Enlace del pie al apartado de los apuntes que trata la diapositiva (data-teoria) */
+#pie a { pointer-events: auto; display: flex; align-items: center; gap: 5px; color: var(--muted); text-decoration: none; }
+#pie a::before { content: "·"; margin-right: 3px; color: var(--muted); }
+#pie a:hover b { text-decoration: underline; }
+#pie a .ic { width: 17px; height: 17px; }
+#pie a[hidden] { display: none; }
+.is-cover #pie i, .is-cover #pie span, .is-cover #pie a::before { display: none; }
+.is-cover #pie a { color: rgba(255,255,255,.9) !important; }
 #ayuda { position: fixed; right: 190px; bottom: 12px; z-index: 30; font: 400 14px Roboto, sans-serif; color: var(--muted); pointer-events: none; }
 #ayuda kbd { border: 1px solid #b0bec5; border-radius: 4px; padding: 0 5px; font-family: inherit; background: #fff; }
 .is-cover #ayuda kbd { background: transparent; }
@@ -299,7 +306,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/1.plan.estrategia.direccion.html" data-teoria-n="1">
     <div class="frame">
       <div class="kicker">Tu proyecto final</div>
       <h2>El plan de sostenibilidad de una empresa TIC</h2>
@@ -323,7 +330,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-pla" data-seccion="1. Plan, estrategia y Dirección">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #A21942 0%, #5c0d25 100%)">
+  <section data-teoria="../UD06/1.plan.estrategia.direccion.html" data-teoria-n="1" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #A21942 0%, #5c0d25 100%)">
     <div class="frame cover">
       <div class="num">1</div>
       <h1>El plan, la estrategia y el compromiso de la Dirección</h1>
@@ -336,7 +343,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/1.plan.estrategia.direccion.html#11-que-es-un-plan-de-sostenibilidad" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Qué es un plan de sostenibilidad</div>
       <h2>La hoja de ruta de la empresa</h2>
@@ -353,7 +360,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/1.plan.estrategia.direccion.html#los-pasos-del-plan" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Los pasos del plan</div>
       <h2>Nueve pasos, una página de la unidad para cada uno</h2>
@@ -363,7 +370,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/1.plan.estrategia.direccion.html#de-las-tareas-y-los-ejercicios-a-tu-plan" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · De las tareas a tu plan</div>
       <h2>Lo que ya tienes hecho</h2>
@@ -382,7 +389,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/1.plan.estrategia.direccion.html#12-la-estrategia-empresarial" data-teoria-n="1.2">
     <div class="frame">
       <div class="kicker">1.2 · La estrategia empresarial</div>
       <h2>Misión, visión y valores</h2>
@@ -398,7 +405,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/1.plan.estrategia.direccion.html#12-la-estrategia-empresarial" data-teoria-n="1.2">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Misión, visión y valores de tu empresa</h2>
@@ -413,7 +420,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/1.plan.estrategia.direccion.html#13-el-compromiso-de-la-direccion" data-teoria-n="1.3">
     <div class="frame">
       <div class="kicker">1.3 · El compromiso de la Dirección</div>
       <h2>Sin la Dirección, el plan no se cumple</h2>
@@ -433,7 +440,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/1.plan.estrategia.direccion.html#13-el-compromiso-de-la-direccion" data-teoria-n="1.3">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>La carta de compromiso de la Dirección</h2>
@@ -450,7 +457,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/1.plan.estrategia.direccion.html#14-ejemplos-de-planes-reales" data-teoria-n="1.4">
     <div class="frame">
       <div class="kicker">1.4 · Planes reales</div>
       <h2>Analiza el plan de una empresa tecnológica</h2>
@@ -473,7 +480,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-dia" data-seccion="2. Diagnóstico inicial">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #3F7E44 0%, #1b3d1f 100%)">
+  <section data-teoria="../UD06/2.diagnostico.inicial.html" data-teoria-n="2" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #3F7E44 0%, #1b3d1f 100%)">
     <div class="frame cover">
       <div class="num">2</div>
       <h1>Análisis de diagnóstico inicial</h1>
@@ -486,7 +493,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/2.diagnostico.inicial.html#21-como-se-hace" data-teoria-n="2.1">
     <div class="frame">
       <div class="kicker">2.1 · Cómo se hace</div>
       <h2>Tres pasos para el diagnóstico</h2>
@@ -503,7 +510,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/2.diagnostico.inicial.html#22-que-analizar-en-una-empresa-tic" data-teoria-n="2.2">
     <div class="frame">
       <div class="kicker">2.2 · Qué analizar en una empresa TIC</div>
       <h2>Lista de comprobación ASG</h2>
@@ -518,7 +525,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/2.diagnostico.inicial.html#23-resumir-el-diagnostico-el-dafo-de-sostenibilidad" data-teoria-n="2.3">
     <div class="frame">
       <div class="kicker">2.3 · Resumir el diagnóstico</div>
       <h2>El DAFO de sostenibilidad</h2>
@@ -535,7 +542,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/2.diagnostico.inicial.html#23-resumir-el-diagnostico-el-dafo-de-sostenibilidad" data-teoria-n="2.3">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>El diagnóstico de tu empresa</h2>
@@ -562,7 +569,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-gru" data-seccion="3. Grupos de interés">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #19486A 0%, #0b2338 100%)">
+  <section data-teoria="../UD06/3.grupos.interes.html" data-teoria-n="3" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #19486A 0%, #0b2338 100%)">
     <div class="frame cover">
       <div class="num">3</div>
       <h1>Análisis de los grupos de interés</h1>
@@ -576,7 +583,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/3.grupos.interes.html#31-la-cadena-de-valor" data-teoria-n="3.1">
     <div class="frame">
       <div class="kicker">3.1 · La cadena de valor</div>
       <h2>Dónde se producen los impactos</h2>
@@ -591,7 +598,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/3.grupos.interes.html#32-los-grupos-de-interes" data-teoria-n="3.2">
     <div class="frame">
       <div class="kicker">3.2 · Los grupos de interés</div>
       <h2>¿Qué esperan de una empresa TIC?</h2>
@@ -609,7 +616,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/3.grupos.interes.html#33-la-matriz-de-poder-e-interes" data-teoria-n="3.3">
     <div class="frame">
       <div class="kicker">3.3 · La matriz de poder e interés</div>
       <h2>Cómo dialogar con cada grupo</h2>
@@ -628,7 +635,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/3.grupos.interes.html#33-la-matriz-de-poder-e-interes" data-teoria-n="3.3">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Los grupos de interés de tu empresa</h2>
@@ -644,7 +651,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/3.grupos.interes.html#34-del-dialogo-a-la-colaboracion" data-teoria-n="3.4">
     <div class="frame">
       <div class="kicker">3.4 · Del diálogo a la colaboración</div>
       <h2>Con algunos grupos se puede trabajar juntos</h2>
@@ -669,7 +676,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-mat" data-seccion="4. Análisis de materialidad">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #BF8B2E 0%, #7a5418 100%)">
+  <section data-teoria="../UD06/4.materialidad.html" data-teoria-n="4" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #BF8B2E 0%, #7a5418 100%)">
     <div class="frame cover">
       <div class="num">4</div>
       <h1>Análisis de materialidad</h1>
@@ -682,7 +689,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/4.materialidad.html#41-temas-materiales-y-doble-materialidad" data-teoria-n="4.1">
     <div class="frame">
       <div class="kicker">4.1 · Doble materialidad</div>
       <h2>Mirar cada tema desde dos lados</h2>
@@ -696,7 +703,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/4.materialidad.html#42-temas-habituales-en-una-empresa-tic" data-teoria-n="4.2">
     <div class="frame">
       <div class="kicker">4.2 · Temas habituales en TIC</div>
       <h2>Temas materiales y estándares europeos (ESRS)</h2>
@@ -715,7 +722,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/4.materialidad.html#44-la-matriz-de-materialidad" data-teoria-n="4.4">
     <div class="frame">
       <div class="kicker">4.3 · 4.4 · La matriz de materialidad</div>
       <h2>Arriba a la derecha: los temas del plan</h2>
@@ -738,7 +745,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/4.materialidad.html#44-la-matriz-de-materialidad" data-teoria-n="4.4">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>La matriz de materialidad de tu empresa</h2>
@@ -761,7 +768,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-obj" data-seccion="5. Objetivos y responsabilidades">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #DD1367 0%, #8a0b40 100%)">
+  <section data-teoria="../UD06/5.objetivos.responsabilidades.html" data-teoria-n="5" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #DD1367 0%, #8a0b40 100%)">
     <div class="frame cover">
       <div class="num">5</div>
       <h1>Objetivos, metas y responsabilidades</h1>
@@ -775,7 +782,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/5.objetivos.responsabilidades.html#objetivos-smart" data-teoria-n="5.1">
     <div class="frame">
       <div class="kicker">5.1 · Objetivos y metas</div>
       <h2>Objetivos SMART</h2>
@@ -786,7 +793,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/5.objetivos.responsabilidades.html#objetivos-smart" data-teoria-n="5.1">
     <div class="frame">
       <div class="kicker">5.1 · Objetivos y metas</div>
       <h2>De vago a SMART</h2>
@@ -803,7 +810,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/5.objetivos.responsabilidades.html#52-medidas-y-acciones" data-teoria-n="5.2">
     <div class="frame">
       <div class="kicker">5.2 · Medidas y acciones</div>
       <h2>No hace falta inventarlas desde cero</h2>
@@ -832,7 +839,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/5.objetivos.responsabilidades.html#52-medidas-y-acciones" data-teoria-n="5.2">
     <div class="frame">
       <div class="kicker">5.2 · Gobernanza</div>
       <h2>La dimensión que menos has trabajado</h2>
@@ -845,7 +852,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/5.objetivos.responsabilidades.html#53-documentar-cada-objetivo" data-teoria-n="5.3">
     <div class="frame">
       <div class="kicker">5.3 · Documentar cada objetivo</div>
       <h2>La ficha del objetivo</h2>
@@ -864,7 +871,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/5.objetivos.responsabilidades.html#54-asignar-responsabilidades" data-teoria-n="5.4">
     <div class="frame">
       <div class="kicker">5.4 · Asignar responsabilidades</div>
       <h2>La matriz RACI</h2>
@@ -887,7 +894,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/5.objetivos.responsabilidades.html#54-asignar-responsabilidades" data-teoria-n="5.4">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Objetivos y responsables de tu empresa</h2>
@@ -909,7 +916,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-ind" data-seccion="6. Indicadores de desempeño">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD6925 0%, #bf360c 100%)">
+  <section data-teoria="../UD06/6.indicadores.desempeno.html" data-teoria-n="6" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD6925 0%, #bf360c 100%)">
     <div class="frame cover">
       <div class="num">6</div>
       <h1>Indicadores de desempeño</h1>
@@ -923,7 +930,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/6.indicadores.desempeno.html" data-teoria-n="6">
     <div class="frame">
       <div class="kicker">6 · Del tema al indicador</div>
       <h2>Cada objetivo se mide con un indicador</h2>
@@ -934,7 +941,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/6.indicadores.desempeno.html#la-ficha-del-indicador" data-teoria-n="6.1">
     <div class="frame">
       <div class="kicker">6.1 · Qué es un buen indicador</div>
       <h2>La ficha del indicador</h2>
@@ -954,7 +961,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/6.indicadores.desempeno.html#62-estandares-de-referencia" data-teoria-n="6.2">
     <div class="frame">
       <div class="kicker">6.2 · Estándares de referencia</div>
       <h2>Comparables y creíbles</h2>
@@ -971,7 +978,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/6.indicadores.desempeno.html#63-indicadores-asg-en-una-empresa-tic" data-teoria-n="6.3">
     <div class="frame">
       <div class="kicker">6.3 · Indicadores ASG en una empresa TIC</div>
       <h2>Ejemplos por perfil</h2>
@@ -984,7 +991,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/6.indicadores.desempeno.html#64-herramientas-para-obtener-los-datos" data-teoria-n="6.4">
     <div class="frame">
       <div class="kicker">6.4 · Herramientas</div>
       <h2>¿De dónde salen los datos?</h2>
@@ -998,7 +1005,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/6.indicadores.desempeno.html#64-herramientas-para-obtener-los-datos" data-teoria-n="6.4">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>¿Es un buen indicador?</h2>
@@ -1022,7 +1029,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-seg" data-seccion="7. Seguimiento y comunicación">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #00689D 0%, #01385a 100%)">
+  <section data-teoria="../UD06/7.seguimiento.comunicacion.html" data-teoria-n="7" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #00689D 0%, #01385a 100%)">
     <div class="frame cover">
       <div class="num">7</div>
       <h1>Seguimiento, mejora, comunicación e integración</h1>
@@ -1037,7 +1044,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/7.seguimiento.comunicacion.html#71-seguimiento-evaluacion-y-mejora" data-teoria-n="7.1">
     <div class="frame">
       <div class="kicker">7.1 · Seguimiento, evaluación y mejora</div>
       <h2>El ciclo de mejora continua</h2>
@@ -1057,7 +1064,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/7.seguimiento.comunicacion.html#71-seguimiento-evaluacion-y-mejora" data-teoria-n="7.1">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>El calendario de seguimiento</h2>
@@ -1076,7 +1083,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/7.seguimiento.comunicacion.html#normativa" data-teoria-n="7.2">
     <div class="frame">
       <div class="kicker">7.2 · El informe de sostenibilidad</div>
       <h2>¿Quién está obligado a publicarlo?</h2>
@@ -1092,7 +1099,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/7.seguimiento.comunicacion.html#estructura-basica-de-un-informe" data-teoria-n="7.2">
     <div class="frame">
       <div class="kicker">7.2 · El informe de sostenibilidad</div>
       <h2>El informe sale del plan</h2>
@@ -1103,7 +1110,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/7.seguimiento.comunicacion.html#73-certificaciones-asg" data-teoria-n="7.3">
     <div class="frame">
       <div class="kicker">7.3 · Certificaciones ASG</div>
       <h2>Sellos que miran las tres dimensiones</h2>
@@ -1121,7 +1128,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/7.seguimiento.comunicacion.html#comunicar-a-cada-grupo-de-interes" data-teoria-n="7.4">
     <div class="frame">
       <div class="kicker">7.4 · Comunicación</div>
       <h2>Datos verificables, no alegaciones genéricas</h2>
@@ -1136,7 +1143,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/7.seguimiento.comunicacion.html#comunicar-a-cada-grupo-de-interes" data-teoria-n="7.4">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>¿<i>Greenwashing</i> o dato?</h2>
@@ -1152,7 +1159,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/7.seguimiento.comunicacion.html#74-comunicacion-e-integracion" data-teoria-n="7.4">
     <div class="frame">
       <div class="kicker">7.4 · Comunicación e integración</div>
       <h2>Contarlo a cada grupo e integrarlo en la cultura</h2>
@@ -1169,7 +1176,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/7.seguimiento.comunicacion.html#inversion-socialmente-responsable" data-teoria-n="7.5">
     <div class="frame">
       <div class="kicker">7.5 · Los inversores</div>
       <h2>Inversión socialmente responsable</h2>
@@ -1190,7 +1197,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/7.seguimiento.comunicacion.html#analistas-y-agencias-de-calificacion-asg" data-teoria-n="7.5">
     <div class="frame">
       <div class="kicker">7.5 · Los inversores</div>
       <h2>Calificaciones e índices de sostenibilidad</h2>
@@ -1205,7 +1212,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD06/7.seguimiento.comunicacion.html#indices-de-sostenibilidad" data-teoria-n="7.5">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Tu empresa ante un inversor</h2>
@@ -1269,7 +1276,7 @@ body { background: #ffffff; }
 </div>
 </div>
 
-<div id="pie"><i></i><span></span></div>
+<div id="pie"><i></i><span></span><a target="_blank" title="Abrir este apartado en los apuntes" hidden><svg class="ic"><use href="#i-book-open-variant"/></svg><b></b></a></div>
 <div id="ayuda"><kbd>←</kbd> <kbd>→</kbd> avanzar · <kbd>Esc</kbd> vista general</div>
 
 <script src="../reveal/dist/reveal.js"></script>
@@ -1311,7 +1318,16 @@ body { background: #ffffff; }
     const seccion = slide.closest('section[data-seccion]');
     if (!seccion) return;
     pie.querySelector('span').textContent = 'UD6 · ' + seccion.dataset.seccion;
-    pie.querySelector('i').style.background = getComputedStyle(seccion).getPropertyValue('--acc');
+    const color = getComputedStyle(seccion).getPropertyValue('--acc');
+    pie.querySelector('i').style.background = color;
+    // Enlace al apartado de los apuntes de la diapositiva (data-teoria), si lo tiene
+    const enlace = pie.querySelector('a');
+    enlace.hidden = !slide.dataset.teoria;
+    if (slide.dataset.teoria) {
+      enlace.href = slide.dataset.teoria;
+      enlace.style.color = color;
+      enlace.querySelector('b').textContent = 'Apuntes ' + slide.dataset.teoriaN;
+    }
   }
   Reveal.on('ready', actualizaPie);
   Reveal.on('slidechanged', actualizaPie);

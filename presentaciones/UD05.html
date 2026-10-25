@@ -142,7 +142,14 @@ body { background: #ffffff; }
 /* Pie con la sección actual */
 #pie { position: fixed; left: 22px; bottom: 12px; z-index: 30; font: 500 15px Roboto, sans-serif; color: var(--muted); display: flex; align-items: center; gap: 8px; pointer-events: none; transition: opacity .3s; }
 #pie i { width: 12px; height: 12px; border-radius: 3px; background: var(--g800); display: inline-block; }
-.is-cover #pie { opacity: 0; }
+/* Enlace del pie al apartado de los apuntes que trata la diapositiva (data-teoria) */
+#pie a { pointer-events: auto; display: flex; align-items: center; gap: 5px; color: var(--muted); text-decoration: none; }
+#pie a::before { content: "·"; margin-right: 3px; color: var(--muted); }
+#pie a:hover b { text-decoration: underline; }
+#pie a .ic { width: 17px; height: 17px; }
+#pie a[hidden] { display: none; }
+.is-cover #pie i, .is-cover #pie span, .is-cover #pie a::before { display: none; }
+.is-cover #pie a { color: rgba(255,255,255,.9) !important; }
 #ayuda { position: fixed; right: 190px; bottom: 12px; z-index: 30; font: 400 14px Roboto, sans-serif; color: var(--muted); pointer-events: none; }
 #ayuda kbd { border: 1px solid #b0bec5; border-radius: 4px; padding: 0 5px; font-family: inherit; background: #fff; }
 .is-cover #ayuda kbd { background: transparent; }
@@ -199,6 +206,7 @@ body { background: #ffffff; }
 <symbol id="i-arrow-right-bold" viewBox="0 0 24 24"><path d="M4 15V9h8V4.16L19.84 12 12 19.84V15z"/></symbol>
 <symbol id="i-bank" viewBox="0 0 24 24"><path d="M11.5 1 2 6v2h19V6m-5 4v7h3v-7M2 22h19v-3H2m8-9v7h3v-7m-9 0v7h3v-7z"/></symbol>
 <symbol id="i-bike" viewBox="0 0 24 24"><path d="M5 20.5A3.5 3.5 0 0 1 1.5 17 3.5 3.5 0 0 1 5 13.5 3.5 3.5 0 0 1 8.5 17 3.5 3.5 0 0 1 5 20.5M5 12a5 5 0 0 0-5 5 5 5 0 0 0 5 5 5 5 0 0 0 5-5 5 5 0 0 0-5-5m9.8-2H19V8.2h-3.2l-1.94-3.27c-.29-.5-.86-.83-1.46-.83-.47 0-.9.19-1.2.5L7.5 8.29C7.19 8.6 7 9 7 9.5c0 .63.33 1.16.85 1.47L11.2 13v5H13v-6.5l-2.25-1.65 2.32-2.35m5.93 13a3.5 3.5 0 0 1-3.5-3.5 3.5 3.5 0 0 1 3.5-3.5 3.5 3.5 0 0 1 3.5 3.5 3.5 3.5 0 0 1-3.5 3.5m0-8.5a5 5 0 0 0-5 5 5 5 0 0 0 5 5 5 5 0 0 0 5-5 5 5 0 0 0-5-5m-3-7.2c1 0 1.8-.8 1.8-1.8S17 1.2 16 1.2 14.2 2 14.2 3 15 4.8 16 4.8"/></symbol>
+<symbol id="i-book-open-variant" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></symbol>
 <symbol id="i-bottle-wine" viewBox="0 0 24 24"><path d="M10 22a1 1 0 0 1-1-1V11c0-2 1-3.75 2-4V2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5V7c1 .25 2 2 2 4v10a1 1 0 0 1-1 1z"/></symbol>
 <symbol id="i-bus" viewBox="0 0 24 24"><path d="M18 11H6V6h12m-1.5 11a1.5 1.5 0 0 1-1.5-1.5 1.5 1.5 0 0 1 1.5-1.5 1.5 1.5 0 0 1 1.5 1.5 1.5 1.5 0 0 1-1.5 1.5m-9 0A1.5 1.5 0 0 1 6 15.5 1.5 1.5 0 0 1 7.5 14 1.5 1.5 0 0 1 9 15.5 1.5 1.5 0 0 1 7.5 17M4 16c0 .88.39 1.67 1 2.22V20a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h8v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1.78c.61-.55 1-1.34 1-2.22V6c0-3.5-3.58-4-8-4s-8 .5-8 4z"/></symbol>
 <symbol id="i-car-electric" viewBox="0 0 24 24"><path d="M18.92 2c-.2-.58-.76-1-1.42-1h-11c-.66 0-1.21.42-1.42 1L3 8v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1V8zM6.5 12c-.83 0-1.5-.67-1.5-1.5S5.67 9 6.5 9 8 9.67 8 10.5 7.33 12 6.5 12m11 0c-.83 0-1.5-.67-1.5-1.5S16.67 9 17.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5M5 7l1.5-4.5h11L19 7zm2 13h4v-2l6 3h-4v2z"/></symbol>
@@ -324,7 +332,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-med" data-seccion="1. Medir el impacto ambiental">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #3F7E44 0%, #1b3d1f 100%)">
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html" data-teoria-n="1" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #3F7E44 0%, #1b3d1f 100%)">
     <div class="frame cover">
       <div class="num">1</div>
       <h1>Medición del impacto ambiental</h1>
@@ -338,7 +346,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html" data-teoria-n="1">
     <div class="frame">
       <div class="kicker">1 · Las tres huellas</div>
       <h2>Tres formas de medir el impacto</h2>
@@ -348,7 +356,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#el-co2-equivalente" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · La huella de carbono</div>
       <h2>El CO₂ equivalente: no todos los gases calientan igual</h2>
@@ -364,7 +372,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#como-se-calcula" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Cómo se calcula</div>
       <h2>Dato de actividad × factor de emisión</h2>
@@ -379,7 +387,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#como-se-calcula" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · El factor de la electricidad</div>
       <h2>Depende de cómo genera electricidad cada país</h2>
@@ -391,7 +399,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#los-tres-alcances" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Los tres alcances</div>
       <h2>¿De dónde vienen las emisiones de una empresa?</h2>
@@ -402,7 +410,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#los-tres-alcances" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Los tres alcances</div>
       <h2>Los alcances en tu perfil</h2>
@@ -419,7 +427,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#los-tres-alcances" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>¿Qué alcance? Las emisiones de AppBarrio</h2>
@@ -439,7 +447,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#la-huella-de-carbono-personal" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · La huella personal</div>
       <h2>Inventario de tus actividades</h2>
@@ -454,7 +462,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#la-huella-de-carbono-personal" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · En datos</div>
       <h2>Emisiones de CO₂ por persona</h2>
@@ -465,7 +473,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#la-huella-de-carbono-personal" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Calcula la huella de AppBarrio</h2>
@@ -482,7 +490,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#12-la-huella-hidrica" data-teoria-n="1.2">
     <div class="frame">
       <div class="kicker">1.2 · La huella hídrica</div>
       <h2>Agua azul, verde y gris</h2>
@@ -502,7 +510,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#el-dia-de-la-sobrecapacidad-de-la-tierra" data-teoria-n="1.3">
     <div class="frame">
       <div class="kicker">1.3 · La huella ecológica</div>
       <h2>El día de la sobrecapacidad de la Tierra</h2>
@@ -517,7 +525,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#la-mochila-ecologica-de-la-tecnologia" data-teoria-n="1.3">
     <div class="frame">
       <div class="kicker">1.3 · La mochila ecológica</div>
       <h2>Lo que no se ve en el producto</h2>
@@ -537,7 +545,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#la-mochila-ecologica-de-la-tecnologia" data-teoria-n="1.3">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Calcula tu huella ecológica</h2>
@@ -552,7 +560,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/1.Medicion.impacto.ambiental.html#14-otros-indicadores-de-sostenibilidad" data-teoria-n="1.4">
     <div class="frame">
       <div class="kicker">1.4 · Otros indicadores</div>
       <h2>Indicadores concretos de desempeño</h2>
@@ -577,7 +585,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-per" data-seccion="2. Actividades personales">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD9D24 0%, #c25e00 100%)">
+  <section data-teoria="../UD05/2.actividades.personales.sostenibles.html" data-teoria-n="2" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD9D24 0%, #c25e00 100%)">
     <div class="frame cover">
       <div class="num">2</div>
       <h1>Actividades personales sostenibles</h1>
@@ -593,7 +601,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/2.actividades.personales.sostenibles.html#consumo-y-consumismo" data-teoria-n="2.1">
     <div class="frame">
       <div class="kicker">2.1 · Consumo responsable</div>
       <h2>Consumo o consumismo</h2>
@@ -610,7 +618,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/2.actividades.personales.sostenibles.html#comercio-justo" data-teoria-n="2.1">
     <div class="frame">
       <div class="kicker">2.1 · Comercio justo y etiquetas</div>
       <h2>Comprar con criterio</h2>
@@ -638,7 +646,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/2.actividades.personales.sostenibles.html#22-alimentacion-sostenible" data-teoria-n="2.2">
     <div class="frame">
       <div class="kicker">2.2 · Alimentación sostenible</div>
       <h2>Tirar comida es tirar agua, tierra y energía</h2>
@@ -656,7 +664,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/2.actividades.personales.sostenibles.html#22-alimentacion-sostenible" data-teoria-n="2.2">
     <div class="frame">
       <div class="kicker">2.2 · En datos</div>
       <h2>Qué comes importa más que de dónde viene</h2>
@@ -674,7 +682,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/2.actividades.personales.sostenibles.html#separacion-en-origen" data-teoria-n="2.3">
     <div class="frame">
       <div class="kicker">2.3 · Residuos domésticos</div>
       <h2>Separación en origen: los contenedores</h2>
@@ -692,7 +700,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/2.actividades.personales.sostenibles.html#separacion-en-origen" data-teoria-n="2.3">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>¿A qué contenedor?</h2>
@@ -709,7 +717,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/2.actividades.personales.sostenibles.html#24-uso-sostenible-del-agua" data-teoria-n="2.4">
     <div class="frame">
       <div class="kicker">2.4 · Agua · 2.5 · Energía</div>
       <h2>Agua y energía en casa</h2>
@@ -724,7 +732,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/2.actividades.personales.sostenibles.html#25-eficiencia-energetica-y-renovables-en-el-hogar" data-teoria-n="2.5">
     <div class="frame">
       <div class="kicker">2.5 · Energía</div>
       <h2>La energía más limpia es la que no se consume</h2>
@@ -740,7 +748,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/2.actividades.personales.sostenibles.html#26-transporte-y-movilidad-sostenible" data-teoria-n="2.6">
     <div class="frame">
       <div class="kicker">2.6 · Movilidad</div>
       <h2>El transporte, el sector que más emite en España</h2>
@@ -760,7 +768,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/2.actividades.personales.sostenibles.html#26-transporte-y-movilidad-sostenible" data-teoria-n="2.6">
     <div class="frame">
       <div class="kicker">2.6 · En datos</div>
       <h2>Emisiones mundiales por sector</h2>
@@ -771,7 +779,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/2.actividades.personales.sostenibles.html#26-transporte-y-movilidad-sostenible" data-teoria-n="2.6">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Tu plan personal para este mes</h2>
@@ -793,7 +801,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-emp" data-seccion="3. Actividades empresariales">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD6925 0%, #bf360c 100%)">
+  <section data-teoria="../UD05/3.Actividades.empresariales.profesionales.html" data-teoria-n="3" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD6925 0%, #bf360c 100%)">
     <div class="frame cover">
       <div class="num">3</div>
       <h1>Actividades empresariales y profesionales</h1>
@@ -808,7 +816,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/3.Actividades.empresariales.profesionales.html#31-seis-areas-de-actuacion" data-teoria-n="3.1">
     <div class="frame">
       <div class="kicker">3.1 · Seis áreas de actuación</div>
       <h2>Dónde puede actuar una empresa</h2>
@@ -818,7 +826,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/3.Actividades.empresariales.profesionales.html#31-seis-areas-de-actuacion" data-teoria-n="3.1">
     <div class="frame">
       <div class="kicker">3.1 · Seis áreas de actuación</div>
       <h2>Las seis áreas en una empresa TIC</h2>
@@ -836,7 +844,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/3.Actividades.empresariales.profesionales.html#32-eficiencia-energetica-en-ti" data-teoria-n="3.2">
     <div class="frame">
       <div class="kicker">3.2 · Eficiencia energética en TI</div>
       <h2>Prácticas del día a día que se olvidan</h2>
@@ -849,7 +857,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/3.Actividades.empresariales.profesionales.html#33-gestion-de-equipos-al-final-de-su-vida" data-teoria-n="3.3">
     <div class="frame">
       <div class="kicker">3.3 · Fin de vida de los equipos</div>
       <h2>Retirar un equipo de forma segura y trazable</h2>
@@ -860,7 +868,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/3.Actividades.empresariales.profesionales.html#33-gestion-de-equipos-al-final-de-su-vida" data-teoria-n="3.3">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Retirada de 30 portátiles de 6 años</h2>
@@ -874,7 +882,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/3.Actividades.empresariales.profesionales.html#34-cadena-de-suministro-responsable" data-teoria-n="3.4">
     <div class="frame">
       <div class="kicker">3.4 · Cadena de suministro · 3.5 · Trabajo</div>
       <h2>La sostenibilidad también es social</h2>
@@ -888,7 +896,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/3.Actividades.empresariales.profesionales.html#36-la-tecnologia-como-solucion" data-teoria-n="3.6">
     <div class="frame">
       <div class="kicker">3.6 · La tecnología como solución</div>
       <h2>Ayudar a otros sectores a reducir su impacto</h2>
@@ -902,7 +910,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/3.Actividades.empresariales.profesionales.html#36-la-tecnologia-como-solucion" data-teoria-n="3.6">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Plan de acción en seis áreas</h2>
@@ -928,7 +936,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-cer" data-seccion="4. Certificaciones">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #BF8B2E 0%, #7a5418 100%)">
+  <section data-teoria="../UD05/4.certificaciones.html" data-teoria-n="4" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #BF8B2E 0%, #7a5418 100%)">
     <div class="frame cover">
       <div class="num">4</div>
       <h1>Certificación de sostenibilidad</h1>
@@ -940,7 +948,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/4.certificaciones.html#41-etiquetas-ecologicas-de-producto" data-teoria-n="4.1">
     <div class="frame">
       <div class="kicker">4.1 · Etiquetas ecológicas</div>
       <h2>Tipos de etiquetas (familia ISO 14020)</h2>
@@ -950,7 +958,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/4.certificaciones.html#41-etiquetas-ecologicas-de-producto" data-teoria-n="4.1">
     <div class="frame">
       <div class="kicker">4.1 · Etiquetas ecológicas</div>
       <h2>¿Quién lo verifica?</h2>
@@ -965,7 +973,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/4.certificaciones.html#etiquetas-del-sector-tic" data-teoria-n="4.1">
     <div class="frame">
       <div class="kicker">4.1 · Sector TIC</div>
       <h2>Etiquetas que verás al comprar informática</h2>
@@ -982,7 +990,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/4.certificaciones.html#etiquetas-del-sector-tic" data-teoria-n="4.1">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>¿Qué tipo de etiqueta? ¿Te fiarías?</h2>
@@ -997,7 +1005,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/4.certificaciones.html#42-certificaciones-de-la-organizacion" data-teoria-n="4.2">
     <div class="frame">
       <div class="kicker">4.2 · Certificaciones de la organización</div>
       <h2>Cómo gestiona la empresa su impacto</h2>
@@ -1014,7 +1022,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/4.certificaciones.html#42-certificaciones-de-la-organizacion" data-teoria-n="4.2">
     <div class="frame">
       <div class="kicker">4.2 · Vídeo</div>
       <h2>El registro de huella de carbono</h2>
@@ -1025,7 +1033,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/4.certificaciones.html#42-certificaciones-de-la-organizacion" data-teoria-n="4.2">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Elige dos certificaciones</h2>
@@ -1047,7 +1055,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-nor" data-seccion="5. Normativa ambiental">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #00689D 0%, #01385a 100%)">
+  <section data-teoria="../UD05/5.Normativa.html" data-teoria-n="5" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #00689D 0%, #01385a 100%)">
     <div class="frame cover">
       <div class="num">5</div>
       <h1>Normativa ambiental</h1>
@@ -1059,7 +1067,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/5.Normativa.html" data-teoria-n="5">
     <div class="frame">
       <div class="kicker">5 · Niveles de normativa</div>
       <h2>Europa, España y comunidad autónoma</h2>
@@ -1076,7 +1084,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/5.Normativa.html#51-mapa-de-la-normativa-ambiental" data-teoria-n="5.1">
     <div class="frame">
       <div class="kicker">5.1 · Mapa de la normativa</div>
       <h2>Qué normas se aplican en la vida de un CPD</h2>
@@ -1086,7 +1094,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/5.Normativa.html#51-mapa-de-la-normativa-ambiental" data-teoria-n="5.1">
     <div class="frame">
       <div class="kicker">5.1 · Mapa de la normativa</div>
       <h2>Clima, energía y residuos</h2>
@@ -1104,7 +1112,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/5.Normativa.html#51-mapa-de-la-normativa-ambiental" data-teoria-n="5.1">
     <div class="frame">
       <div class="kicker">5.1 · Mapa de la normativa</div>
       <h2>Refrigeración, ruido, aire, agua y daños</h2>
@@ -1124,7 +1132,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/5.Normativa.html#52-como-afecta-a-cada-perfil" data-teoria-n="5.2">
     <div class="frame">
       <div class="kicker">5.2 · Cómo afecta a cada perfil</div>
       <h2>La normativa en tu día a día</h2>
@@ -1138,7 +1146,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/5.Normativa.html#52-como-afecta-a-cada-perfil" data-teoria-n="5.2">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>¿Qué norma se aplica?</h2>
@@ -1154,7 +1162,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD05/5.Normativa.html#52-como-afecta-a-cada-perfil" data-teoria-n="5.2">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Normativa para tu empresa</h2>
@@ -1207,7 +1215,7 @@ body { background: #ffffff; }
 </div>
 </div>
 
-<div id="pie"><i></i><span></span></div>
+<div id="pie"><i></i><span></span><a target="_blank" title="Abrir este apartado en los apuntes" hidden><svg class="ic"><use href="#i-book-open-variant"/></svg><b></b></a></div>
 <div id="ayuda"><kbd>←</kbd> <kbd>→</kbd> avanzar · <kbd>Esc</kbd> vista general</div>
 
 <script src="../reveal/dist/reveal.js"></script>
@@ -1249,7 +1257,16 @@ body { background: #ffffff; }
     const seccion = slide.closest('section[data-seccion]');
     if (!seccion) return;
     pie.querySelector('span').textContent = 'UD5 · ' + seccion.dataset.seccion;
-    pie.querySelector('i').style.background = getComputedStyle(seccion).getPropertyValue('--acc');
+    const color = getComputedStyle(seccion).getPropertyValue('--acc');
+    pie.querySelector('i').style.background = color;
+    // Enlace al apartado de los apuntes de la diapositiva (data-teoria), si lo tiene
+    const enlace = pie.querySelector('a');
+    enlace.hidden = !slide.dataset.teoria;
+    if (slide.dataset.teoria) {
+      enlace.href = slide.dataset.teoria;
+      enlace.style.color = color;
+      enlace.querySelector('b').textContent = 'Apuntes ' + slide.dataset.teoriaN;
+    }
   }
   Reveal.on('ready', actualizaPie);
   Reveal.on('slidechanged', actualizaPie);

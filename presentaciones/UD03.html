@@ -140,7 +140,14 @@ body { background: #ffffff; }
 /* Pie con la sección actual */
 #pie { position: fixed; left: 22px; bottom: 12px; z-index: 30; font: 500 15px Roboto, sans-serif; color: var(--muted); display: flex; align-items: center; gap: 8px; pointer-events: none; transition: opacity .3s; }
 #pie i { width: 12px; height: 12px; border-radius: 3px; background: var(--g800); display: inline-block; }
-.is-cover #pie { opacity: 0; }
+/* Enlace del pie al apartado de los apuntes que trata la diapositiva (data-teoria) */
+#pie a { pointer-events: auto; display: flex; align-items: center; gap: 5px; color: var(--muted); text-decoration: none; }
+#pie a::before { content: "·"; margin-right: 3px; color: var(--muted); }
+#pie a:hover b { text-decoration: underline; }
+#pie a .ic { width: 17px; height: 17px; }
+#pie a[hidden] { display: none; }
+.is-cover #pie i, .is-cover #pie span, .is-cover #pie a::before { display: none; }
+.is-cover #pie a { color: rgba(255,255,255,.9) !important; }
 #ayuda { position: fixed; right: 190px; bottom: 12px; z-index: 30; font: 400 14px Roboto, sans-serif; color: var(--muted); pointer-events: none; }
 #ayuda kbd { border: 1px solid #b0bec5; border-radius: 4px; padding: 0 5px; font-family: inherit; background: #fff; }
 .is-cover #ayuda kbd { background: transparent; }
@@ -201,6 +208,7 @@ body { background: #ffffff; }
 <symbol id="i-alert" viewBox="0 0 24 24"><path d="M13 14h-2V9h2m0 9h-2v-2h2M1 21h22L12 2z"/></symbol>
 <symbol id="i-arrow-right-bold" viewBox="0 0 24 24"><path d="M4 15V9h8V4.16L19.84 12 12 19.84V15z"/></symbol>
 <symbol id="i-bank" viewBox="0 0 24 24"><path d="M11.5 1 2 6v2h19V6m-5 4v7h3v-7M2 22h19v-3H2m8-9v7h3v-7m-9 0v7h3v-7z"/></symbol>
+<symbol id="i-book-open-variant" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></symbol>
 <symbol id="i-car" viewBox="0 0 24 24"><path d="m5 11 1.5-4.5h11L19 11m-1.5 5a1.5 1.5 0 0 1-1.5-1.5 1.5 1.5 0 0 1 1.5-1.5 1.5 1.5 0 0 1 1.5 1.5 1.5 1.5 0 0 1-1.5 1.5m-11 0A1.5 1.5 0 0 1 5 14.5 1.5 1.5 0 0 1 6.5 13 1.5 1.5 0 0 1 8 14.5 1.5 1.5 0 0 1 6.5 16M18.92 6c-.2-.58-.76-1-1.42-1h-11c-.66 0-1.22.42-1.42 1L3 12v8a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h12v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-8z"/></symbol>
 <symbol id="i-cart" viewBox="0 0 24 24"><path d="M17 18c-1.11 0-2 .89-2 2a2 2 0 0 0 2 2 2 2 0 0 0 2-2 2 2 0 0 0-2-2M1 2v2h2l3.6 7.59-1.36 2.45c-.15.28-.24.61-.24.96a2 2 0 0 0 2 2h12v-2H7.42a.25.25 0 0 1-.25-.25q0-.075.03-.12L8.1 13h7.45c.75 0 1.41-.42 1.75-1.03l3.58-6.47c.07-.16.12-.33.12-.5a1 1 0 0 0-1-1H5.21l-.94-2M7 18c-1.11 0-2 .89-2 2a2 2 0 0 0 2 2 2 2 0 0 0 2-2 2 2 0 0 0-2-2"/></symbol>
 <symbol id="i-cash" viewBox="0 0 24 24"><path d="M3 6h18v12H3zm9 3a3 3 0 0 1 3 3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1 3-3M7 8a2 2 0 0 1-2 2v4a2 2 0 0 1 2 2h10a2 2 0 0 1 2-2v-4a2 2 0 0 1-2-2z"/></symbol>
@@ -283,7 +291,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html" data-teoria-n="1">
     <div class="frame">
       <div class="kicker">Empresas de ejemplo</div>
       <h2>Dos empresas que nos acompañarán hasta la UD06</h2>
@@ -304,7 +312,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-emp" data-seccion="1. Sostenibilidad empresarial y profesional">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #A21942 0%, #5c0d25 100%)">
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html" data-teoria-n="1" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #A21942 0%, #5c0d25 100%)">
     <div class="frame cover">
       <div class="num">1</div>
       <h1>La sostenibilidad empresarial y profesional</h1>
@@ -318,7 +326,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#11-mas-alla-del-verde-el-triple-impacto" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Triple impacto</div>
       <h2>Más allá del «verde»: las 3 P</h2>
@@ -339,7 +347,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#11-mas-alla-del-verde-el-triple-impacto" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Triple impacto</div>
       <h2>Triple impacto y criterios ASG: ¿lo mismo?</h2>
@@ -355,7 +363,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#dimension-economica-profit" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Triple impacto</div>
       <h2>Las tres dimensiones en una empresa TIC</h2>
@@ -369,7 +377,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#dimension-ambiental-planet" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · El sector TIC en cifras</div>
       <h2>Los centros de datos y la inteligencia artificial</h2>
@@ -384,7 +392,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#dimension-ambiental-planet" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">1.1 · Vídeo</div>
       <h2>¿Cuánta electricidad consume la IA?</h2>
@@ -395,7 +403,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#dimension-ambiental-planet" data-teoria-n="1.1">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>¿Qué dimensión mejora cada medida?</h2>
@@ -412,7 +420,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#como-se-implanta" data-teoria-n="1.2">
     <div class="frame">
       <div class="kicker">1.2 · Cultura de la sostenibilidad</div>
       <h2>No es una acción aislada: es una cultura</h2>
@@ -434,7 +442,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#ventajas-para-la-empresa" data-teoria-n="1.2">
     <div class="frame">
       <div class="kicker">1.2 · Cultura de la sostenibilidad</div>
       <h2>¿Qué gana la empresa?</h2>
@@ -451,7 +459,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#de-la-rsc-a-la-estrategia-integrada" data-teoria-n="1.2">
     <div class="frame">
       <div class="kicker">1.2 · De la RSC a la estrategia</div>
       <h2>Que la sostenibilidad forme parte del negocio</h2>
@@ -469,7 +477,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#13-el-papel-del-profesional-de-ti" data-teoria-n="1.3">
     <div class="frame">
       <div class="kicker">1.3 · El papel del profesional de TI</div>
       <h2>De «centro de coste» a «centro de impacto»</h2>
@@ -483,7 +491,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#13-el-papel-del-profesional-de-ti" data-teoria-n="1.3">
     <div class="frame">
       <div class="kicker">1.3 · Ejemplo</div>
       <h2>Una decisión técnica, tres impactos</h2>
@@ -498,7 +506,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#14-la-sostenibilidad-en-tu-entorno-personal" data-teoria-n="1.4">
     <div class="frame">
       <div class="kicker">1.4 · Tu entorno personal</div>
       <h2>Tus hábitos digitales también cuentan</h2>
@@ -517,7 +525,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/1.Sostenibilidad-Empresarial-y-Profesional.html#13-el-papel-del-profesional-de-ti" data-teoria-n="1.3">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Formas parte del comité de sostenibilidad</h2>
@@ -539,7 +547,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-ods" data-seccion="2. Cómo funcionan los ODS">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #00689D 0%, #01385a 100%)">
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html" data-teoria-n="2" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #00689D 0%, #01385a 100%)">
     <div class="frame cover">
       <div class="num">2</div>
       <h1>Cómo funcionan los ODS</h1>
@@ -551,7 +559,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#21-objetivos-metas-e-indicadores" data-teoria-n="2.1">
     <div class="frame">
       <div class="kicker">2.1 · Objetivos, metas e indicadores</div>
       <h2>Tres niveles: cada uno concreta el anterior</h2>
@@ -562,7 +570,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#21-objetivos-metas-e-indicadores" data-teoria-n="2.1">
     <div class="frame">
       <div class="kicker">2.1 · Objetivos, metas e indicadores</div>
       <h2>Cómo se leen los códigos</h2>
@@ -581,7 +589,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#22-como-vamos-los-ods-en-2025" data-teoria-n="2.2">
     <div class="frame">
       <div class="kicker">2.2 · Cómo vamos</div>
       <h2>Diez años de Agenda 2030: avances insuficientes</h2>
@@ -599,7 +607,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#espana" data-teoria-n="2.2">
     <div class="frame">
       <div class="kicker">2.2 · España</div>
       <h2>¿Y España?</h2>
@@ -629,7 +637,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-17" data-seccion="3. Los 17 ODS uno a uno">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #4C9F38 0%, #1b5e20 100%)">
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#23-los-17-ods-uno-a-uno" data-teoria-n="2.3" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #4C9F38 0%, #1b5e20 100%)">
     <div class="frame cover">
       <div class="num">3</div>
       <h1>Los 17 ODS uno a uno</h1>
@@ -640,7 +648,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#personas-ods-1-a-6" data-teoria-n="2.3">
     <div class="frame">
       <div class="kicker">3 · Personas</div>
       <h2>ODS 1 a 6: personas</h2>
@@ -658,7 +666,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#prosperidad-ods-7-a-11" data-teoria-n="2.3">
     <div class="frame">
       <div class="kicker">3 · Prosperidad</div>
       <h2>ODS 7 a 11: prosperidad</h2>
@@ -675,7 +683,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#prosperidad-ods-7-a-11" data-teoria-n="2.3">
     <div class="frame">
       <div class="kicker">3 · ODS 7 en datos</div>
       <h2>¿Cuánta electricidad es renovable?</h2>
@@ -686,7 +694,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#planeta-ods-12-a-15" data-teoria-n="2.3">
     <div class="frame">
       <div class="kicker">3 · Planeta</div>
       <h2>ODS 12 a 15: planeta</h2>
@@ -702,7 +710,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#paz-y-alianzas-ods-16-y-17" data-teoria-n="2.3">
     <div class="frame">
       <div class="kicker">3 · Paz y alianzas</div>
       <h2>ODS 16 y 17: paz y alianzas</h2>
@@ -716,7 +724,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#paz-y-alianzas-ods-16-y-17" data-teoria-n="2.3">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>De la meta a la medida</h2>
@@ -741,7 +749,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-tic" data-seccion="4. ODS clave para el sector TIC">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD6925 0%, #bf360c 100%)">
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#24-los-ods-clave-para-el-sector-tic" data-teoria-n="2.4" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #FD6925 0%, #bf360c 100%)">
     <div class="frame cover">
       <div class="num">4</div>
       <h1>Los ODS clave para el sector TIC</h1>
@@ -756,7 +764,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#24-los-ods-clave-para-el-sector-tic" data-teoria-n="2.4">
     <div class="frame">
       <div class="kicker">4 · Visión general</div>
       <h2>Dónde influyen las decisiones técnicas</h2>
@@ -766,7 +774,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#ods-7-y-13-energia-y-clima" data-teoria-n="2.4">
     <div class="frame">
       <div class="kicker">4 · Energía y clima <span class="ods o7 mini">7</span> <span class="ods o13 mini">13</span></div>
       <h2>Cada decisión que ahorra energía cuenta</h2>
@@ -781,7 +789,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#ods-12-hardware-y-residuos" data-teoria-n="2.4">
     <div class="frame">
       <div class="kicker">4 · Hardware y residuos <span class="ods o12 mini">12</span></div>
       <h2>Que los equipos duren más</h2>
@@ -795,7 +803,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#ods-9-y-10-infraestructura-y-acceso" data-teoria-n="2.4">
     <div class="frame">
       <div class="kicker">4 · Infraestructura, personas y datos</div>
       <h2>Más allá de la energía</h2>
@@ -810,7 +818,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#ods-16-datos-y-seguridad" data-teoria-n="2.4">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Tus tres ODS prioritarios</h2>
@@ -832,7 +840,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-rie" data-seccion="5. Riesgos, oportunidades e integración">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #BF8B2E 0%, #7a5418 100%)">
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#25-riesgos-y-oportunidades-de-los-ods" data-teoria-n="2.5" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #BF8B2E 0%, #7a5418 100%)">
     <div class="frame cover">
       <div class="num">5</div>
       <h1>Riesgos, oportunidades e integración</h1>
@@ -845,7 +853,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#25-riesgos-y-oportunidades-de-los-ods" data-teoria-n="2.5">
     <div class="frame">
       <div class="kicker">5 · Riesgos y oportunidades</div>
       <h2>Si no actúa… / Si actúa…</h2>
@@ -863,7 +871,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#sinergias-y-conflictos-entre-ods" data-teoria-n="2.5">
     <div class="frame">
       <div class="kicker">5 · Sinergias y conflictos</div>
       <h2>Los ODS están conectados</h2>
@@ -883,7 +891,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#sinergias-y-conflictos-entre-ods" data-teoria-n="2.5">
     <div class="frame">
       <div class="kicker">5 · Cuidado</div>
       <h2><i>SDG washing</i>: los colores no bastan</h2>
@@ -903,7 +911,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#sinergias-y-conflictos-entre-ods" data-teoria-n="2.5">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Riesgos y oportunidades de Levante Hosting</h2>
@@ -924,7 +932,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#el-metodo-sdg-compass" data-teoria-n="2.6">
     <div class="frame">
       <div class="kicker">5 · Integrar los ODS</div>
       <h2>El método SDG Compass</h2>
@@ -936,7 +944,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#un-ejemplo-real-ebro-foods" data-teoria-n="2.6">
     <div class="frame">
       <div class="kicker">5 · Un ejemplo real</div>
       <h2>Ebro Foods: cifras, no solo iconos</h2>
@@ -953,7 +961,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#un-ejemplo-real-ebro-foods" data-teoria-n="2.6">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Aplica el SDG Compass a AppBarrio</h2>
@@ -977,7 +985,7 @@ body { background: #ffffff; }
 <!-- ============================================================ -->
 <section class="sec-ali" data-seccion="6. Alianzas y trabajo coordinado">
 
-  <section data-state="is-cover" data-background-gradient="linear-gradient(135deg, #19486A 0%, #0b2338 100%)">
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#27-alianzas-y-trabajo-coordinado" data-teoria-n="2.7" data-state="is-cover" data-background-gradient="linear-gradient(135deg, #19486A 0%, #0b2338 100%)">
     <div class="frame cover">
       <div class="num">6</div>
       <h1>Alianzas y trabajo coordinado</h1>
@@ -989,7 +997,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#tipos-de-alianza" data-teoria-n="2.7">
     <div class="frame">
       <div class="kicker">6 · Tipos de alianza</div>
       <h2>Con quién se puede colaborar</h2>
@@ -1007,7 +1015,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#tipos-de-alianza" data-teoria-n="2.7">
     <div class="frame">
       <div class="kicker">6 · Alianzas útiles</div>
       <h2>Firmar y hacerse la foto no es una alianza</h2>
@@ -1023,7 +1031,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#trabajo-transversal-dentro-de-la-empresa" data-teoria-n="2.7">
     <div class="frame">
       <div class="kicker">6 · Trabajo transversal</div>
       <h2>La coordinación también es interna</h2>
@@ -1040,7 +1048,7 @@ body { background: #ffffff; }
     </div>
   </section>
 
-  <section>
+  <section data-teoria="../UD03/2.ODS-Actividad-Empresarial.html#trabajo-transversal-dentro-de-la-empresa" data-teoria-n="2.7">
     <div class="frame">
       <div class="kicker">Tu turno</div>
       <h2>Dos alianzas para tu empresa</h2>
@@ -1098,7 +1106,7 @@ body { background: #ffffff; }
 </div>
 </div>
 
-<div id="pie"><i></i><span></span></div>
+<div id="pie"><i></i><span></span><a target="_blank" title="Abrir este apartado en los apuntes" hidden><svg class="ic"><use href="#i-book-open-variant"/></svg><b></b></a></div>
 <div id="ayuda"><kbd>←</kbd> <kbd>→</kbd> avanzar · <kbd>Esc</kbd> vista general</div>
 
 <script src="../reveal/dist/reveal.js"></script>
@@ -1140,7 +1148,16 @@ body { background: #ffffff; }
     const seccion = slide.closest('section[data-seccion]');
     if (!seccion) return;
     pie.querySelector('span').textContent = 'UD3 · ' + seccion.dataset.seccion;
-    pie.querySelector('i').style.background = getComputedStyle(seccion).getPropertyValue('--acc');
+    const color = getComputedStyle(seccion).getPropertyValue('--acc');
+    pie.querySelector('i').style.background = color;
+    // Enlace al apartado de los apuntes de la diapositiva (data-teoria), si lo tiene
+    const enlace = pie.querySelector('a');
+    enlace.hidden = !slide.dataset.teoria;
+    if (slide.dataset.teoria) {
+      enlace.href = slide.dataset.teoria;
+      enlace.style.color = color;
+      enlace.querySelector('b').textContent = 'Apuntes ' + slide.dataset.teoriaN;
+    }
   }
   Reveal.on('ready', actualizaPie);
   Reveal.on('slidechanged', actualizaPie);
