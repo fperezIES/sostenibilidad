@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Tiempo de antena activa en 24 horas según la forma de pedir datos</title>
+  <desc id="d">Un móvil con batería que emite señal. Con polling cada 5 segundos la antena está activa las 24 horas; agrupando los envíos cada 15 minutos, unos 16 minutos; con notificaciones push, unos 3 minutos. Se supone que la antena queda activa 10 segundos tras cada comunicación.</desc>
+  <defs><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.18"/></filter></defs>
+  <rect width="1000" height="520" rx="16" fill="#ffffff"/>
+  <text x="500.0" y="40.0" font-size="24" font-weight="700" fill="#212121" text-anchor="middle">Cuánto tiempo está activa la antena del móvil en 24 horas</text>
+  <rect x="30" y="64" width="270" height="410" rx="12" fill="#fafafa" stroke="#eeeeee" filter="url(#shadow)"/>
+  <rect x="100" y="172" width="130" height="250" rx="20" fill="#37474f" filter="url(#shadow)"/>
+  <rect x="110" y="194" width="110" height="206" rx="8" fill="#ffffff"/>
+  <circle cx="165" cy="183" r="3" fill="#90a4ae"/>
+  <rect x="130" y="252" width="70" height="38" rx="6" fill="none" stroke="#212121" stroke-width="4"/>
+  <rect x="200" y="263" width="6" height="16" rx="2" fill="#212121"/>
+  <rect x="136" y="258" width="42" height="26" rx="3" fill="#4C9F38"/>
+  <text x="165.0" y="322.0" font-size="15" font-weight="700" fill="#212121" text-anchor="middle">Batería</text>
+  <text x="165.0" y="342.0" font-size="12" font-weight="400" fill="#616161" text-anchor="middle">se gasta al emitir</text>
+  <path d="M144.2,184.4 A26,26 0 0 1 185.8,184.4" fill="none" stroke="#E5243B" stroke-width="5" stroke-linecap="round" opacity="0.9" transform="translate(0,-34)"/>
+  <path d="M129.8,173.6 A44,44 0 0 1 200.2,173.6" fill="none" stroke="#E5243B" stroke-width="5" stroke-linecap="round" opacity="0.6" transform="translate(0,-34)"/>
+  <path d="M115.4,162.8 A62,62 0 0 1 214.6,162.8" fill="none" stroke="#E5243B" stroke-width="5" stroke-linecap="round" opacity="0.35" transform="translate(0,-34)"/>
+  <circle cx="165" cy="166" r="5" fill="#E5243B"/>
+  <text x="165.0" y="447.0" font-size="13" font-weight="700" fill="#E5243B" text-anchor="middle">Cada envío activa la antena</text>
+  <text x="165.0" y="464.0" font-size="12" font-weight="400" fill="#616161" text-anchor="middle">y la deja encendida unos segundos</text>
+  <text x="165.0" y="98.0" font-size="14" font-weight="700" fill="#212121" text-anchor="middle">Un móvil, tres formas de pedir datos</text>
+  <rect x="320" y="64" width="650" height="410" rx="12" fill="#fafafa" stroke="#eeeeee" filter="url(#shadow)"/>
+  <circle cx="388" cy="114" r="18" fill="#E5243B"/>
+  <path transform="translate(376.0,102.0) scale(1.000)" d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2m-7 12h-2v-2h2zm1.8-5c-.3.4-.7.6-1.1.8-.3.2-.4.3-.5.5-.2.2-.2.4-.2.7h-2c0-.5.1-.8.3-1.1.2-.2.6-.5 1.1-.8.3-.1.5-.3.6-.5s.2-.5.2-.7c0-.3-.1-.5-.3-.7s-.5-.3-.8-.3-.5.1-.7.2q-.3.15-.3.6h-2c.1-.7.4-1.3.9-1.7s1.2-.5 2.1-.5 1.7.2 2.2.6.8 1 .8 1.7q.15.6-.3 1.2" fill="#ffffff"/>
+  <text x="416.0" y="112.0" font-size="16" font-weight="700" fill="#212121" text-anchor="start">Polling</text>
+  <text x="416.0" y="130.0" font-size="12" font-weight="400" fill="#616161" text-anchor="start">«¿Ya hemos llegado?» cada 5 s</text>
+  <rect x="370" y="144" width="560" height="30" rx="6" fill="#eceff1"/>
+  <rect x="370" y="144" width="560" height="30" rx="6" fill="#E5243B"/>
+  <text x="370.0" y="196.0" font-size="14" font-weight="700" fill="#E5243B" text-anchor="start">17.280 consultas al día → antena activa las 24 h</text>
+  <circle cx="388" cy="226" r="18" fill="#FD9D24"/>
+  <path transform="translate(376.0,214.0) scale(1.000)" d="M2 10.96a.985.985 0 0 1-.37-1.37L3.13 7c.11-.2.28-.34.47-.42l7.83-4.4c.16-.12.36-.18.57-.18s.41.06.57.18l7.9 4.44c.19.1.35.26.44.46l1.45 2.52c.28.48.11 1.09-.36 1.36l-1 .58v4.96c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18s-.41-.06-.57-.18l-7.9-4.44A.99.99 0 0 1 3 16.5v-5.54c-.3.17-.68.18-1 0m10-6.81v6.7l5.96-3.35zM5 15.91l6 3.38v-6.71L5 9.21zm14 0v-3.22l-5 2.9c-.33.18-.7.17-1 .01v3.69zm-5.15-2.55 6.28-3.63-.58-1.01-6.28 3.63z" fill="#ffffff"/>
+  <text x="416.0" y="224.0" font-size="16" font-weight="700" fill="#212121" text-anchor="start">Agrupación (batching)</text>
+  <text x="416.0" y="242.0" font-size="12" font-weight="400" fill="#616161" text-anchor="start">un envío cada 15 minutos</text>
+  <rect x="370" y="256" width="560" height="30" rx="6" fill="#eceff1"/>
+  <rect x="370.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="375.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="381.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="387.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="393.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="399.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="405.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="410.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="416.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="422.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="428.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="434.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="440.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="445.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="451.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="457.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="463.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="469.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="475.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="480.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="486.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="492.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="498.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="504.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="510.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="515.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="521.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="527.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="533.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="539.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="545.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="550.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="556.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="562.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="568.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="574.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="580.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="585.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="591.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="597.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="603.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="609.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="615.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="620.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="626.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="632.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="638.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="644.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="650.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="655.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="661.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="667.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="673.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="679.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="685.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="690.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="696.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="702.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="708.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="714.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="720.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="725.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="731.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="737.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="743.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="749.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="755.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="760.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="766.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="772.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="778.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="784.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="790.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="795.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="801.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="807.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="813.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="819.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="825.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="830.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="836.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="842.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="848.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="854.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="860.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="865.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="871.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="877.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="883.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="889.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="895.0" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="900.8" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="906.7" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="912.5" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="918.3" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <rect x="924.2" y="256" width="1.6" height="30" fill="#FD9D24"/>
+  <text x="370.0" y="308.0" font-size="14" font-weight="700" fill="#B96F00" text-anchor="start">96 envíos × 10 s ≈ 16 minutos activa</text>
+  <circle cx="388" cy="338" r="18" fill="#4C9F38"/>
+  <path transform="translate(376.0,326.0) scale(1.000)" d="M21 19v1H3v-1l2-2v-6c0-3.1 2.03-5.83 5-6.71V4a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.29c2.97.88 5 3.61 5 6.71v6zm-7 2a2 2 0 0 1-2 2 2 2 0 0 1-2-2m9.75-17.81-1.42 1.42A8.98 8.98 0 0 1 21 11h2c0-2.93-1.16-5.75-3.25-7.81M1 11h2c0-2.4.96-4.7 2.67-6.39L4.25 3.19A10.96 10.96 0 0 0 1 11" fill="#ffffff"/>
+  <text x="416.0" y="336.0" font-size="16" font-weight="700" fill="#212121" text-anchor="start">Notificación push</text>
+  <text x="416.0" y="354.0" font-size="12" font-weight="400" fill="#616161" text-anchor="start">20 avisos al día</text>
+  <rect x="370" y="368" width="560" height="30" rx="6" fill="#eceff1"/>
+  <rect x="400.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="440.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="465.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="510.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="545.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="580.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="620.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="640.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="670.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="700.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="720.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="755.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="780.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="810.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="835.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="860.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="875.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="895.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="910.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <rect x="922.0" y="368" width="1.6" height="30" fill="#4C9F38"/>
+  <text x="370.0" y="420.0" font-size="14" font-weight="700" fill="#4C9F38" text-anchor="start">20 avisos × 10 s ≈ 3 minutos activa</text>
+  <text x="370.0" y="440.0" font-size="12" font-weight="400" fill="#616161" text-anchor="middle">0 h</text>
+  <text x="510.0" y="440.0" font-size="12" font-weight="400" fill="#616161" text-anchor="middle">6 h</text>
+  <text x="650.0" y="440.0" font-size="12" font-weight="400" fill="#616161" text-anchor="middle">12 h</text>
+  <text x="790.0" y="440.0" font-size="12" font-weight="400" fill="#616161" text-anchor="middle">18 h</text>
+  <text x="930.0" y="440.0" font-size="12" font-weight="400" fill="#616161" text-anchor="middle">24 h</text>
+  <text x="650.0" y="462.0" font-size="11" font-weight="400" fill="#616161" text-anchor="middle">Hipótesis: antena activa 10 s tras cada comunicación (valor real variable). Marcas ampliadas para que se vean.</text>
+</svg>
